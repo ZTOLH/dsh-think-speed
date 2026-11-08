@@ -1,0 +1,52 @@
+{
+  "name": "dsh-think-speed",
+  "version": "1.10.3",
+  "description": "ChatGPT 式思考程度调控，把官方的推理等级换成可拖的连续滑条，再加一排 标准 / 快速 / 超级快速 速度档位：选档会真实降低思考档位、让宿主收紧本轮的电脑工具调用预算；超级快速还会把工具表裁到只剩写文本文件 / 网页搜索 / 抓取网页。v1.4 起加入「小组讨论模式」：在侧边栏「更多」里打开设置，让多个模型各自作答后再由当前模型综合，成员观点收在可折叠的思考过程里。改编自 dsh-codex-effort-slider。v1.6 起：小组讨论升级成速度行的第四档「Ultra」（设置里默认开启），选中即进入讨论，切回其它档位立刻停止；普通精度人数上限 20 人。v1.7：装了「智能体团队」插件时，Ultra 档自动交给它接管（Lead 拆活、给 teammate 派共享任务、再汇总），没装就继续用内置多模型讨论。v1.8：内置讨论也先分工 —— 当前模型先给每个成员写一段「你负责什么」，成员只做自己那一块，最后再综合；团队模式同样要求逐个 teammate 写清任务。v1.8.1：修好 Ultra 团队模式的工具探测（tools.get 忘了传 agent 作用域，导致一直被当成「没装团队」而走内置讨论）。v1.8.2：顺手补上超级快速档工具白名单探测里同样的 scope 漏传。v1.9：思考档位自动适配 —— 滑条格数始终照抄模型自己声明的 efforts（3 档就 3 格、5 档就 5 格）；模型没声明 defaultEffort 时，官方菜单里的「Default」也补成一格「默认」，选中它时不发送 reasoningEffort（与官方语义一致），速度预设也不会把档位写到「默认」上。v1.10：Ultra 改成「强制讨论」——每一轮都由宿主直接召唤成员模型讨论，不再等模型自己决定；子智能体 / teammate 的请求直接放行，避免递归再开讨论；想用「智能体团队」可以在设置页关掉强制讨论。 v1.10.1：客户端写入全局标记 __DSH_THINK_SPEED__，供拆分出的独立滑条插件让位。v1.10.2：小组成员整条掉线时，用当前会话模型补座位并在推理块里写明原因，不再只剩「没有产出：error」。v1.10.3：主持人的工具调用不再被吞成正文，工具调用会真的执行；模型把工具调用当文字打印时自动清掉。",
+  "license": "MIT",
+  "author": "Microqian2th (original dsh-codex-effort-slider)",
+  "contributors": [
+    "dsh-think-speed: 在 dsh-codex-effort-slider 基础上改编，新增速度档位与 ChatGPT 档位命名"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "reasoning-effort",
+    "service-tier",
+    "chatgpt",
+    "slider",
+    "ui"
+  ],
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/zh.json",
+    "locale/en.json",
+    "vendor",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node test/client.test.mjs && node test/host.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
