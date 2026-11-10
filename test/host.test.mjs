@@ -11,7 +11,12 @@
  *   · apply() 在任何畸形 ctx 下都不抛
  */
 import { fileURLToPath } from "node:url";
-import plugin, { Config, apply, name } from "../lib/index.js";
+import plugin, { Config, apply, name, __internals } from "../lib/index.js";
+
+/* 每次建假 ctx 前清空成员健康台账：它是模块级状态，跨用例会互相污染。 */
+function resetHealth() {
+  __internals.resetMemberHealth();
+}
 
 let passed = 0;
 let failed = 0;
@@ -39,6 +44,7 @@ function section(title) {
 
 /** 假宿主 ctx：只实现本插件用到的那几个面。 */
 function fakeCtx(options = {}) {
+  resetHealth();
   const sections = [];
   const handlers = new Map();
   const logs = [];
@@ -810,6 +816,92 @@ section("11. Lead 分工：先给每个成员派一段任务，再各自作答")
     const chunks = await collect(handlers.get("scope:llm/stream")(options, fallback));
     eq(memberCalls(llm).length, 2, "[divide] 分工调用抛错不影响成员");
     ok(chunks.some((chunk) => chunk.type === "text-delta" && chunk.index === 1), "[divide] 分工调用抛错仍给出答案");
+  }
+}
+
+section("12. 成员健康台账：失败的模型冷却 10 分钟，全员冷却就这一轮直接正常回答");
+{
+  const collect = async (iterable) => {
+    const chunks = [];
+    for await (const chunk of iterable) chunks.push(chunk);
+    return chunks;
+  };
+  const freeA = { provider: "our-free-model", model: "our-free-model/a", id: "our-free-model/a", name: "免费 A" };
+  const freeB = { provider: "our-free-model", model: "our-free-model/b", id: "our-free-model/b", name: "免费 B" };
+
+  // 12.1 台账基本行为
+  {
+    resetHealth();
+    ok(!__internals.isMemberCooling(freeA), "[health] 初始状态不算冷却");
+    __internals.markMemberFailed(freeA, "上游炸了");
+    ok(__internals.isMemberCooling(freeA), "[health] 失败后进入冷却");
+    ok(!__internals.isMemberCooling(freeA, Date.now() + __internals.MEMBER_COOLDOWN_MS + 1), "[health] 冷却到期后自动恢复");
+    ok(!__internals.isMemberCooling(freeB), "[health] 台账按 provider+model 区分，不误伤别的成员");
+    __internals.markMemberHealthy(freeA);
+    ok(!__internals.isMemberCooling(freeA), "[health] 成功一次就清掉冷却");
+    resetHealth();
+  }
+
+  // 12.2 全员失败过之后，下一轮不再浪费调用：直接普通回答 + 一行说明
+  {
+    resetHealth();
+    // 只有两个可选成员：两个都失败后，第二轮就没有健康成员可排了
+    const freeModels = [freeA, freeB];
+    const calls = [];
+    const llm = {
+      listProviders: () => [{ id: "our-free-model", name: "Our Free Model" }, { id: "deepseek-account", name: "DeepSeek" }],
+      listModels: async (provider) => (provider === "our-free-model" ? freeModels : [{ provider: "deepseek-account", id: "deepseek-flash", name: "Flash" }]),
+      stream(request) {
+        calls.push(request);
+        const system = String(request.system || "");
+        const isModerator = system.indexOf("主持人") >= 0;
+        const isPlan = system.indexOf("先分工") >= 0;
+        if (!isModerator && !isPlan) {
+          return (async function* () {
+            yield { type: "finish", reason: { kind: "error", failure: { message: "upstream request failed: no Bun", code: "TRANSPORT" } } };
+          })();
+        }
+        const text = isPlan ? "[]" : "综合答案";
+        return (async function* () {
+          yield { type: "block-start", index: 0, blockType: "text" };
+          yield { type: "text-delta", index: 0, text };
+          yield { type: "block-end", index: 0, block: { type: "text", text } };
+          yield { type: "finish", reason: { kind: "stop" } };
+        })();
+      },
+    };
+    const { ctx, handlers } = fakeCtx({ llm });
+    apply(ctx, Config({ speedTier: "ultra", discussionEnabled: true, discussionSize: 2, discussionMode: "normal" }));
+    const handler = handlers.get("scope:llm/stream");
+    const optionsA = {
+      provider: "deepseek-account",
+      model: "deepseek-flash",
+      messages: [{ role: "user", content: [{ type: "text", text: "给我一个方案" }] }],
+      sessionId: "session-health-1",
+    };
+    const fallback = async function* () {
+      yield { type: "block-start", index: 0, blockType: "text" };
+      yield { type: "text-delta", index: 0, text: "官方回答" };
+      yield { type: "block-end", index: 0, block: { type: "text", text: "官方回答" } };
+      yield { type: "finish", reason: { kind: "stop" } };
+    };
+
+    const first = await collect(handler(optionsA, fallback));
+    ok(first.some((chunk) => chunk.type === "text-delta" && chunk.index === 1), "[health] 第一轮成员失败后仍有答案");
+
+    calls.length = 0;
+    const second = await collect(handler(optionsA, fallback));
+
+    const memberCalls = calls.filter((call) => {
+      const system = String(call.system || "");
+      return call.provider === "our-free-model" && system.indexOf("主持人") < 0 && system.indexOf("先分工") < 0;
+    });
+    eq(memberCalls.length, 0, "[health] 冷却期内不再把失败的免费成员排进小组");
+    const reasoning = second.filter((chunk) => chunk.type === "reasoning-delta").map((chunk) => chunk.text).join("");
+    ok(reasoning.indexOf("本轮跳过") >= 0, "[health] 推理块写明这一轮为什么没开讨论");
+    ok(reasoning.indexOf("10 分钟内不再重试") >= 0, "[health] 说明里带上冷却时长");
+    ok(second.some((chunk) => chunk.type === "text-delta" && chunk.text === "官方回答"), "[health] 全员冷却时退回官方流（用户仍拿到正常回答）");
+    resetHealth();
   }
 }
 

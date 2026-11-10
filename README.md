@@ -99,6 +99,35 @@ v1.10.2 起不会再只摆一排「（没有产出：error）」：
 
 想彻底查：在 DSH 日志里搜 `[think-speed]`，会看到「本轮讨论全员没有产出：…」或「已用当前模型补位」。
 
+## 免费成员老是掉线怎么办（v1.10.4）
+
+两个原因叠在一起，都处理掉了：
+
+**1. 免费车道需要本机 Bun。** `dsh-our-free-model` 的官方 OpenCode 车道不再走 `fetch`，而是让本机 Bun 发请求；
+找不到 Bun 时每条请求都会直接报
+`OpenCode free inference requires a local Bun executable`。
+装法（Windows，装完**不用重启** DSH，插件是按请求去找的）：
+
+```powershell
+# 下载解压后把 bun.exe 放到默认查找位置
+# https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip
+New-Item -ItemType Directory -Force "$env:USERPROFILE\.bun\bin" | Out-Null
+Copy-Item .\bun-windows-x64\bun.exe "$env:USERPROFILE\.bun\bin\bun.exe" -Force
+```
+
+查找顺序（`dsh-our-free-model/src/bun-fetch.js`）：`OUR_FREE_MODEL_BUN` → `BUN_INSTALL/bin` → **`~/.bun/bin/bun.exe`** → `PATH` → `%APPDATA%\npm\node_modules\bun\bin`。
+
+**2. 失败成员进冷却台账，不再每轮都试。** v1.10.4 起插件会记住哪个模型刚失败过：
+
+| 情况 | 行为 |
+|---|---|
+| 某个成员没产出 | 记进台账，10 分钟内不再排进小组（仍会用当前模型补这一个座位） |
+| 还有 ≥2 个健康成员 | 正常开讨论，只用健康的那几个 |
+| 所有成员都在冷却 | 这一轮**不开讨论**，直接给普通回答，推理块里写一行「小组讨论本轮跳过：…」，不再刷一屏「没有产出」 |
+| 冷却期内它又成功了 | 立刻从台账里清掉 |
+
+冷却时长是 `lib/index.js` 顶部的 `MEMBER_COOLDOWN_MS`（默认 `10 * 60 * 1000`）。
+
 ## 和「智能体团队」联动（v1.7；v1.10 起默认让位给强制讨论）
 
 > v1.10 起，「强制讨论」默认开启，所以 Ultra 默认走下面的**内置讨论**；想用团队后端，去设置页把「强制讨论」关掉。
@@ -162,7 +191,7 @@ plugin_manager install_bundle target "<本目录绝对路径>"
 ## 开发与测试
 
 - 无构建步骤：`lib/client.js`、`lib/index.js` 就是产物。
-- 离线测试：`node test/client.test.mjs`（616 项，假 DOM + 假官方菜单 + 假宿主）与 `node test/host.test.mjs`（218 项，宿主半边）；`npm test` 跑两者。
+- 离线测试：`node test/client.test.mjs`（616 项，假 DOM + 假官方菜单 + 假宿主）与 `node test/host.test.mjs`（231 项，宿主半边）；`npm test` 跑两者。
 
 ## License
 
