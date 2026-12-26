@@ -1,3 +1,5 @@
+**简体中文** · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md)
+
 # dsh-think-speed
 
 ChatGPT 式的「思考程度 + 速度」控件，直接长在 DSH 的模型选择器里。
