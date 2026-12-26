@@ -1,0 +1,36 @@
+[简体中文](README.md) · [English](README.en.md) · [한국어](README.ko.md) · [日本語](README.ja.md) · [Русский](README.ru.md) · [Español](README.es.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Português](README.pt.md) · [Italiano](README.it.md) · [हिन्दी](README.hi.md) · [বাংলা](README.bn.md) · [Bahasa Indonesia](README.id.md) · [اردو](README.ur.md) · [Nigerian Pidgin](README.pcm.md) · [مصرى](README.ar.md) · [मराठी](README.mr.md) · [Tiếng Việt](README.vi.md) · [తెలుగు](README.te.md) · [Kiswahili](README.sw.md) · [Hausa](README.ha.md) · [Türkçe](README.tr.md) · [لہندا پنجابی](README.pa.md) · [தமிழ்](README.ta.md) · [粵語](README.yue.md) · [吳語](README.wuu.md) · [فارسی (ایران)](README.fa.md) · [ไทย](README.th.md) · **ગુજરાતી** · [ಕನ್ನಡ](README.kn.md)
+
+# dsh-think-speed — DSH માટે Reasoning અને ગતિ નિયંત્રણ
+
+DeepSeek Harness મોડેલ પસંદગીમાં જ સીધું ChatGPT-શૈલી વિચાર ઊંડાઈ અને ગતિ નિયંત્રણ. Microqian2th/dsh-codex-effort-slider (MIT) થી અનુકૂલિત, તેનો reasoning સ્લાઇડર અને DOM બ્રિજ જાળવીને વાસ્તવિક વિનંતી બદલતી ગતિ અને Ultra ગ્રૂપ ચર્ચા ઉમેરી છે.
+
+## મુખ્ય સુવિધાઓ
+
+- Reasoning સ્લાઇડર સત્તાવાર મેન્યૂની reasoning.efforts સંખ્યા અને defaultEffort ને પ્રતિબિંબિત કરે છે; reasoning વગરના મોડેલમાં ઇન્જેક્શન નથી (fail-open)
+- ચાર વાસ્તવિક ગતિ સ્તર: Standard, Fast (એક effort નીચે + ટૂલ રિમાઇન્ડર), Super Fast (ન્યૂનતમ effort + ટૂલ્સ write/web_search/web_fetch સુધી મર્યાદિત), Ultra (ગ્રૂપ ચર્ચા)
+- v1.10 થી Ultra ગ્રૂપ ચર્ચા ફરજિયાત કરે છે: Lead ભૂમિકા વહેંચે → સભ્યો સમાનાંતર જવાબ આપે → વર્તમાન મોડેલ સંશ્લેષણ કરે; સભ્ય દૃશ્યો સંકોચનીય reasoning માં રહે
+- બેઝલાઇન effort ક્રમિક વધારો રોકે છે; મેન્યુઅલ સ્લાઇડર ખેંચવાથી ગતિ Standard પર પાછી આવે; નિષ્ફળ સભ્ય બદલાય અને cooldown નોંધાય, સત્તાવાર સ્ટ્રીમ ફોલબૅક સાથે
+
+## ઝડપી શરૂઆત
+
+DSH પ્લગઇન પેનલથી `dsh-think-speed` ઇન્સ્ટોલ કરો અથવા `dsh plugin --profile desktop add dsh-think-speed` ચલાવો.
+reasoning-સક્ષમ મોડેલ મેન્યૂ ખોલો: સ્લાઇડર અને ગતિ લાઇન દેખાશે; Ultra સંખ્યા/ચોકસાઈ સાઇડબાર More → Group Discussion માં ગોઠવો.
+ફ્રી inference લેન માટે Windows પર સ્થાનિક Bun જરૂરી છે (`~/.bun/bin/bun.exe`), DSH રીસ્ટાર્ટ જરૂરી નથી.
+
+## સિસ્ટમ આવશ્યકતાઓ
+
+DeepSeek Harness ડેસ્કટોપ અને reasoning efforts સપોર્ટ કરતું મોડેલ; ફ્રી સભ્ય લેન માટે વૈકલ્પિક સ્થાનિક Bun.
+
+## નોંધો
+
+- ગતિ પસંદગી OpenAI service_tier મોકલતી નથી (DSH એડાપ્ટરમાં આ ક્ષેત્ર નથી); Super Fast ટૂલ્સ મર્યાદિત કરે છે, તેથી ફાઈલ વાંચવા કે શેલ આદેશ માટે પાછું બદલો.
+- Microqian2th/dsh-codex-effort-slider (MIT) થી અનુકૂલિત.
+
+## લાઇસન્સ અને ક્રેડિટ
+
+[MIT](LICENSE); અપસ્ટ્રીમ Microqian2th/dsh-codex-effort-slider MIT.
+
+---
+
+સંપૂર્ણ વિગતો, સ્ક્રીનશોટ અને તકનીકી ટિપ્પણીઓ માટે જુઓ [સંપૂર્ણ ચીની દસ્તાવેજીકરણ](README.md)
+
