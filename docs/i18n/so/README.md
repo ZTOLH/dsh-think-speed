@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Sababta & Xawaaraha xawaaraha ee DSH
+# dsh-think-speed ⁇ Saadaasha & Xakamaynta Xawaaraha ee DSH
 
-ChatGPT-style fikirka qoto dheer iyo xawaaraha xakamaynta si toos ah ugu rakibay DeepSeek Harness model picker. Adapted ka Microqian2th / dsh-codex-effort-slider (MIT), haysta ay dhaleeceyn iyo DOM bridge halka ku daraya heerarka xawaaraha in dhab ahaantii beddelaya codsiyada iyo wada hadal koox Ultra.
+ChatGPT-style fikirka qoto dheer iyo xakamaynta xawaaraha si toos ah loogu dhex daray DeepSeek Harness model picker. Waxaa laga soo qaatay Microqian2th/dsh-codex-effort-slider (MIT), iyadoo la ilaalinayo qulqulka sababaynta iyo buundada DOM iyadoo lagu darayo heerarka xawaaraha ee runtii beddelaya codsiyada oo lagu daray doodda kooxda Ultra.
 
 ## Muuqaalada
 
-- Qalabka lagu dhigo mid la isku xigtay wuxuu ka tarjumayaa fikirka menu-ga rasmiga ah. dadaalka waxaa loo tiriyaa iyo defaultAkhrigan; ma jiro wax durugsan marka qaabka uusan jirin sabab (aan la furin)
-- Afar heer oo xawaare dhab ah: Standard, Fast (hal dadaal ka yar + xusuusin qalab), Super Fast (dadaalka ugu hooseeya + qalabka lagu xaddido qoraalka / web_search/web_fetch), Ultra (gala hadal kooxda)
-- Tan iyo markii v1.10 Ultra ay fulisay wada hadal koox: Lead waxay u qoondeysaa doorashooyin → xubnaha ka jawaabaya si siman → model hadda synthesizes; aragtida xubnaha sii joogaan in fikirka la isku duubnaado
-- dadaalka aasaasiga ah ayaa ka hortagaya in la dhigo; dhaqdhaqaaqa jiidashada ee gacanta lagu soo celiyo xawaaraha caadiga ah; xubnaha guuldareystay waa la beddelaa oo waxaa la raacaa qaboojinta, iyadoo dib loo celinayo qulqulka rasmiga ah
+- Sawirka saxda ah wuxuu ka tarjumayaa saxaafada rasmiga ah. dadaal tirinta iyo defaultEffort; ma jiraan wax cirbadeyn ah marka qaabku uusan lahayn sabab (fail-open)
+- Afar heer oo xawaare dhabta ah: Standard, Fast (hal dadaal ka yar + qalabka xusuusinta), Super Fast (dadaalka ugu hooseeya + aaladaha ku xaddidan qorista / web_search / web_fetch), Ultra (wadahadalka kooxda)
+- Tan iyo markii v1.10 Ultra lagu dhaqmo doodda koox: Hogaanka ayaa u xilsaaran doorarka → xubnaha ka jawaabaan si isku mid ah → model hadda synthesizes; aragtida xubnaha sii joogo sababaynta collapsible
+- Isku dayga aasaasiga ah wuxuu ka hortagayaa barkinta; jiidista qulqulka gacanta ayaa xawaaraha dib ugu soo celisa heerka caadiga ah; xubnaha fashilmay waa la beddelaa oo waxaa la raacaa qaboojinta, iyadoo dib loogu laabto durdurka rasmiga ah
 
 ## Bilowga degdegga ah
 
-Ku rakib `dsh-think-speed` ka guddiga DSH plugin ama `dsh plugin --profile desktop add dsh-think-speed`.
-Fur menu-ka qaabka lagu furo si aad u aragto barta jiidashada iyo xawaaraha; qaabeynta cabirka / saxnaanta Ultra ee ku yaal sidebar More → Wadahadalka Kooxda.
-Wadada soo jeedinta bilaashka ah waxay u baahan tahay Bun maxalli ah Windows (`~/.bun/bin/bun.exe`), iyada oo aan dib loo bilaabin DSH.
+Ku rakib `dsh-think-speed` qaybta wax lagu daro ee DSH ama `dsh plugin --profile desktop add dsh-think-speed`.
+Furo liiska moodeelka ku habboon sababaynta si aad u aragto dhajinta iyo safka xawaaraha; qaabee Ultra size/precision hoosta sidebar More → Group Discussion.
+Wadada xor u ah waxay u baahan tahay Bun-ka Windows (`~/.bun/bin/bun.exe`), iyada oo aan dib loo bilaabin DSH.
 
 ## Shuruudaha
 
-DeepSeek Harness desktop iyo qaab taageera dadaallada fikirka; Bun maxalliga ah ikhtiyaari ah ee xubin xor ah.
+DeepSeek Harness desktop iyo moodeel taageera dadaallada sababaynta; Bun maxalli ah oo ikhtiyaari ah wadada xubinta bilaashka ah.
 
 ## Xogta
 
-- Xulashada xawaaraha ma dirto OpenAI service_tier (adapter DSH ma laha aag noocaas ah); Super Fast waxay xaddideysaa aaladaha, sidaa darteed dib u beddela akhriska faylasha ama amarrada shell.
-- Waxaa laga beddelay Microqian2th/dsh-codex-effort-slider (MIT).
+- Xulashada xawaaraha ma soo dirto OpenAI service_tier (adapter-ka DSH ma laha goobtan oo kale); Super Fast waxay xaddideysaa qalabka, markaa dib ugu noqo akhrinta faylka ama amarrada qolofka.
+- Waxaa laga soo qaatay Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Liisanka & Lacagta
 
-[MIT](../../../LICENSE); kor u socota Microqian2th / dsh-codex-effort-slider waa MIT.
+[MIT](../../../LICENSE); kor u qaadida Microqian2th/dsh-codex-effort-slider waa MIT.
 
 ---
 
