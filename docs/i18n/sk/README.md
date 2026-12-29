@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Rozum a rýchlosť riadenia DSH
+# dsh-think-speed — Ovládanie úsudku a rýchlosti pre DSH
 
-Kontrola hĺbky a rýchlosti myslenia v štýle ChatGPT priamo zabudovaná do vyberateľa modelu DeepSeek Harness. Adaptovaný z Microqian2th / dsh-codex-effort-slider (MIT), zachováva svoj rozumujúci slizák a DOM most pri pridaní úrovní rýchlosti, ktoré skutočne menia požiadavky plus Ultra skupinové diskusie.
+Ovládanie hĺbky a rýchlosti myslenia v štýle ChatGPT integrované priamo do výberu modelu DeepSeek Harness. Adaptované z Microqian2th/dsh-codex-effort-slider (MIT), zachováva jeho škálu úsudku a DOM prenos, pričom pridáva rýchlosti, ktoré skutočne ovplyvňujú požiadavky, aj skupinové diskusie Ultra.
 
 ## Vytváranie
 
-- Rozumný posun odráža rozumu oficiálneho menu.Súsilie sa počítajú a nepovinná Úsilie; žiadne injekcie, keď vzorku chýba rozumu (neotvorené)
-- Štyria skutočné stupne rýchlosti: Standard, Fast (jedna snaha nižšia + pripomienky na nástroje), Super Fast (najnižší úsilie + nástroje obmedzené na písanie/web_search/web_fetch), Ultra (grupová diskusia)
-- Odkiaľ v1.10 Ultra presadzuje skupinové diskusie: Lead prideľuje úlohy → členovia odpovedajú paralelne → súčasný model syntézuje; názory členov zostávajú vo zložiteľnom rozumu
-- Výsledky sú:
+- Škála úsudku zodpovedá počtu hodnôt reasoning.efforts a defaultEffort of oficálneho menu; bez injekcie pri modeloch, ktoré neobsahujú úsilie (zabezpečené ovládanie)
+- Štyri skutočné rýchlosti: Standard, Rýchle (o jednu úroveň nižšia úroveň + upozornenia na nástroje), Super Rýchle (najnižšia úroveň + nástroje obmedzené na napísanie/web_search/web_fetch), Ultra (skupinová diskusia)
+- Od verzie v1.10 je Ultra založený na skupinovej diskusii: Hlavný člen priradí roly → členi odpovedajú súčasne → aktuálny model syntetizuje; zobrazenie členov zostáva v zohľadnení zhrnutia úsudku
+- Základná úroveň úsudku zabráni rastu; ručné pohybom škály obnoví rýchlosť na Standard; chybné členy sú nahradené a sledované v časovom odstave, s automatickým prechodom k oficiálnej stream
 
 ## Rýchly začiatok
 
-Nainstalovať `dsh-think-speed` z panelu doplnkov DSH alebo `dsh plugin --profile desktop add dsh-think-speed`.
-Otvorte menu modelov, ktoré sú schopné uvažovať, aby ste videli reťazce prehľadávača a rýchlosti; nastaviť veľkosť / presnosť Ultra v vedľajšej časti More → Diskusia skupiny.
-V rámci voľného vyvodenia je potrebný lokálny Bun na Windows (`~/.bun/bin/bun.exe`), bez restartovania DSH.
+Inštalujte `dsh-think-speed` z panelu pluginov DSH alebo `dsh plugin --profile desktop add dsh-think-speed`.
+Otvoríte menu modelu s schopnosťou rozumovania, aby ste videli škálu a riadok rýchlosti; nastavte veľkosť alebo presnosť Ultra v sekcií "Ďalšie" → "Skupina diskusie".
+Bezplatná cesta pre inferečné úlohy vyžaduje lokálny Bun na Windows (`~/.bun/bin/bun.exe`), bez restartu DSH.
 
 ## Požiadavky
 
-DeepSeek Harness desktop a model podporujúci úsilí rozumu; lokálny Bun je voliteľný pre voľné členské uličky.
+DeepSeek Harness desktop a model, ktorý podporuje úsudkové úlohy; lokálny Bun je voľný pre bezplatnú cestu člena.
 
 ## Poznámky
 
-- Výber rýchlosti neposiela OpenAI service_tier (adapter DSH nemá takéto pole); Super Fast obmedzuje nástroje, takže prečítanie súborov alebo príkazy shell sa vráti späť.
-- Pripôsobený z Microqian2th/dsh-codex-effort-slider (MIT).
+- Výber rýchlosti neodosielá službu OpenAI service_tier (adapter DSH nemá tento políčko); Super Fast obmedzuje nástroje, takže sa vráťte na čítanie súborov alebo spustenie príkazov.
+- Adaptované z Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencia a kreditné prostriedky
 
-[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-effort-slider je MIT.
+[MIT](../../../LICENSE); pôvodný Microqian2th/dsh-codex-effort-slider je pod MIT licenciou.
 
 ---
 
