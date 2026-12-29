@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ DSH üçin pikiri we tizligi kontrol
+# dsh-think-speed — DSH üçün mənfiyyət və sürət nəzəriyyatı
 
-ChatGPT-syklamly pikir çuňlugy we tizligi kontrolleri DeepSeek Harness modeli saýlap aljagyna bejerilen. Microqian2th / dsh kodeks-ýagtalma-sliderinden (MIT) üýtgedilen, pikiriň sürgünçini we DOM köprüsini saklap, talaplary we Ultra topar gürrüňini has-da özgerden tizligi düzewi goşýar.
+ChatGPT-stilində mənfiyyət və sürət nəzəriyyatı DeepSeek Harness model seçici içində doğrudan yerləşdirilir. Microqian2th/dsh-codex-effort-slider (MIT)dan əsaslanır, mənfiyyət slider və DOM köməkçisi saxlanılır və sürət səviyyələri əlavə edilir ki, onlar istifadə etdiyi reqestləri dəyişdirsin və Ultra qrup müzakirəsini əlavə edin.
 
 ## Öňki aýratynlyklar
 
-- Esasy esasy esasy menüde pikirlenmegiň nusgasyny görkezýän pikiri.Sagatlar sanalýar we öňkilikEjbirligi; mysal üçin nädogry pikir edilende (ýapylmaýan) injeksiýa ýok
-- Dört sany hakyky tizligi: Standart, Fast (bir tagalla az + esbap ýatlatmalary), Super Fast (ogullyk az + esvaplar ýazmaga çäkli/webb_search/web_fetch), Ultra (grupy gürrüň)
-- Ultra v1.10-da topar gürrüňini mejbur edýär: Öňki rolalar → agzalar parallel jogap berýär → häzirki modeli sünteşleýär; agzalaryň pikirleri ýykylýan pikire görä galýar
-- Başlanýan ýükde işlemä garşy gelýär; el tarapyndan sürgün edýän süpüriş sürini Standarda goýýar; çykyş eden agzalar ýerine geçirilýär we sowuklama-da yzalanýar, resmi serişde gaýd edýär
+- Mənfiyyət slider, ofisial menyunun mənfiyyət.efforts sayını və defaultEffort-ni tək bir nöqtədə nəzərdə tutur; model mənfiyyətini təmin etməyən haldaysa (qeyri-çalışma) daxil olmur.
+- Dörd real sürət səviyyəsi: Standart, Hızlı (bir əməliyyat aşağı + əməliyyat qaydaları), Super Hızlı (en aşağı əməliyyat + yazma/WEB_axtarış/WEB_çəkilməyə məhdudlaşdırılmış), Ultra (qrup müzakirəsi)
+- v1.10-dan sonra Ultra qrup müzakirəsini tələb edir: Başqa tərəf rolü təyin edir → üzvlər paralel şəkildə cavab verir → hazır model ümumiyyətləri birləşdirir; üzv görənləri qısa qurulmuş mənfiyyət əməliyyatında qalır.
+- Asosiyat əməliyyatı, tək bir əməliyyatı artırmağa imkan vermir; eləcə də, eləcə sliderın təsiri ilə sürət Standart-a qaytarılır; qeyri-çalışan üzvlər yerinə yetirilir və əməliyyat zamanı qaydaları təyin edilir, ofisial akşamla əvəz olunur.
 
 ## Tizden başlamak
 
-DSH plugini panelinden ýa-da `dsh plugin --profile desktop add dsh-think-speed`-den `dsh-think-speed` goýuň.
-Slide we süret satyryny görer ýaly, pikirlenmäge ukyply nusga menyüni aç; Ultra ölçegi/mähsuslygy köşe çaryndaky More → Group Discussion bölüginde düzäň.
-Özgür netije ýoluna DSH-ni täzeden başlatmaýan Windowsda ýerli Bun (`~/.bun/bin/bun.exe`) gerek.
+DSH plugin panalından yoki `dsh plugin --profile desktop add dsh-think-speed`-dən `dsh-think-speed` yüklənin.
+Tətbiq edilən model menyusuna baxmağın, sliderni və sürət sırasını görə: "Daha çox" qruplaşdırmada "Guruh Sozlaşması" → "Guruh Sozlaşması" üzrə Ultra ölçüsü/üçün təsirli olmaq üçün təyin edin.
+Sürətli tətbiq yolu Windows üçün yerli Bun (`~/.bun/bin/bun.exe`) əlaqəsindədir, DSH yenidən başlamadan keçirilir.
 
 ## Çykgytlar
 
-DeepSeek Harness stoly we pikirlenmek çalyşlaryny goldaýan nusga; ýerli Bun erkin agza ýoly üçin saýlap-seçen.
+DeepSeek Harness istifadəçi və tətbiq edilən model tətbiq edilir; yerli Bun yerinə yetirilməsi beşli üsul üçün məlumat verilir.
 
 ## Ýapyklamalar
 
-- Garawul diňi serhesi OpenAI service_tier (DSH adapterinde şeýle meýdan ýok) ibermeýär; Super Fast esbaplary çäkleýär, şol sebäpli faýl okamak ýa-da şell tabşyryklary üçin yzyna geç.
-- Microqian2th/dsh-codex-effort-sliderden (MIT) üýtgedilen.
+- Sürət seçimi OpenAI service_tier (DSH adapterında bu sahə yoxdur) göndərmir; Super Fast əməliyyatları qısdır, fayllar və shell komandalar üçün geri dövüş üçün dəyişdirin.
+- Microqian2th/dsh-codex-effort-slider (MIT) köməkçisindən adaptasiya edildi.
 
 ## Lisans we kreditler
 
-[MIT](../../../LICENSE); ýokarky Microqian2th/dsh-codex-effort-slider MIT.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider üstünə qoyulmuş versiya MIT ilə təyin edilir.
 
 ---
 
