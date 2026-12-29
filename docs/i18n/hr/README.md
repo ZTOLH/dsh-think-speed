@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-think-speed ⁇ Razumiranje i kontrole brzine za DSH
+# dsh-think-speed — Kontrola razmišljanja i brzine za DSH
 
-ChatGPT-stila kontrole dubine razmišljanja i brzine ugrađene direktno u DeepSeek Harness model pickera. Adaptiran iz Microqian2th / dsh-codex-effort-slider (MIT), održava svoj razumski slider i DOM most dok dodaju brzine razine koje stvarno mijenjaju zahtjeve plus Ultra grupne rasprave.
+Kontrole duboke razmišljanja i brzine u stilu ChatGPT ugrađene direktno u izbornik za odabir modela DeepSeek Harness. Adaptirano iz Microqian2th/dsh-codex-effort-slider (MIT), sa očuvanjem slajdera za razmišljanje i DOM mosta, a dodatno sa brzinskim nivoima koji stvarno utječu na zahtjeve te grupnim diskusijama.
 
 ## Označenja
 
-- U slideru razuma prikazuje raspravu službenog menija.Spremnje se broje i podrazumijevaju Napore; nema injekcije kada model nema razuma (ne otvara)
-- Četiri realna brzina: Standard, Fast (jedan napora manje + alat podsjeća), Super Fast (najniži napora + alata ograničeni na pisanje / web_search/web_fetch), Ultra (grupne rasprave)
-- Od v1.10 Ultra primjenjuje grupnu raspravu: Voditelj dodjeljuje uloge → članovi odgovore paralelno → sadašnji model sintetizira; članovi pogledi ostaju u kolabilnom razumu
-- U skladu s člankom 4. stavkom 1. točka 3..
+- Slajder za razmišljanje odgovara broju razmišljanja u originalnom izborniku (reasoning.efforts count i defaultEffort); bez injekcije ako model ne podržava razmišljanje (neusmjereno odbijanje)
+- Četiri stvarna brzinska nivoa: Standard, Brzo (jedan nivo manji + upozorenja o alatima), Superspredisno (najniži nivo + alati ograničeni samo na pisanje/web_search/web_fetch), Ultra (grupna diskusija)
+- Od verzije v1.10 Ultra zahtjevuje grupnu diskusiju: Voditelj daje uloge → članovi odgovaraju paralelno → trenutni model sintetizira; pogledi članova ostaju u skraćenom razmišljanju
+- Osnovni nivo razmišljanja sprečava rastavljanje; ručni pomeranje slajdera vraća brzinu na Standard; neuspešni članovi se zamjenjuju i praću hladnoće, s padom na originalnu struju
 
 ## Brz početak
 
-Ugrađite `dsh-think-speed` iz DSH-a ili `dsh plugin --profile desktop add dsh-think-speed`.
-Otvorite meni za modele koji mogu razmotriti kako biste vidjeli gledanje i red brzine; konfigurirajte Ultra veličinu/točnost u stranici Više → Grupa rasprave.
-Slobodno inferencijska staza zahtijeva lokalnu Bun na Windows-u (`~/.bun/bin/bun.exe`), bez restartiranja DSH.
+Instalirajte `dsh-think-speed` iz panela dodataka DSH ili `dsh plugin --profile desktop add dsh-think-speed`.
+Otvorite meni sa modelom koji ima mogućnost razmišljanja da biste vidjeli slajder i red za brzinu; konfigurirajte veličinu i preciznost Ultra u dijelu "Više" → "Grupni razgovor".
+Slobodna linija inferencije zahtjeva lokalnu Bun na Windowsu (`~/.bun/bin/bun.exe`), bez ponovnog pokretanja DSH.
 
 ## Zahtjevi
 
-DeepSeek Harness desktop i model koji podržava raspravljanje; lokalni Bun opcionalno za besplatan član.
+DeepSeek Harness desktop i model koji podržava razmišljanje; lokalna Bun je opcionalna za slobodnu članstvo liniju.
 
 ## Unimka
 
-- Odabira brzine ne šalje OpenAI service_tier (DSH adapter nema takvo polje); Super Fast ograničava alate, pa se prebaci natrag za čitanje datoteka ili zapovijedi shella.
-- Prilagodno iz Microqian2th/dsh-codex-effort-slider (MIT).
+- Izbora brzine ne šalje OpenAI service_tier (adapter DSH nema takvu polju); Super Brz ograničava alate, pa se vratite za čitanje datoteka ili izvršavanje komandi shella.
+- Adaptirano s Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-uspešni slider je MIT.
+[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider je MIT.
 
 ---
 
