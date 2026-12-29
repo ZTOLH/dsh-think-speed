@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-think-speed ⁇ Reasoning & Speed Controls për DSH
+# dsh-think-speed — Kontrolli i afatës së përfshirjes dhe shpejtësisë për DSH
 
-Kontrollet e thellësisë dhe shpejtësisë të mendimit në stil ChatGPT të integruar drejtpërdrejt në zgjedhësin e modelit DeepSeek Harness. Adaptuar nga Microqian2th / dsh-codex-effort-slider (MIT), duke mbajtur rrëshqitësin e arsyetimit dhe urën DOM ndërsa shtonni nivele të shpejtësisë që vërtet ndryshojnë kërkesat plus diskutimin e grupit Ultra.
+Kontrolli i shpejtsisë dhe afatës së përfshirjes në stil ChatGPT, i integruar direkte në zgjedhjen e modelit të DeepSeek Harness. Adaptuar nga Microqian2th/dsh-codex-effort-slider (MIT), duke mbështetur sliderin e afatës së përfshirjes dhe bridge-in DOM, duke shtuar nivela shpejtësie që ndryshojnë realisht pyetjet plus grupin e diskutimit të Ultrap.
 
 ## Karakteristikat
 
-- Shtresa e arsyetimit pasqyrohet me arsyetimin e menut zyrtar.Spërndjekjet llogariten dhe defaultFortesa; asnjë injeksion kur modeli nuk ka arsyetim (nuk është i hapur)
-- Katër nivele të shpejtësisë reale: Standard, Fast (një përpjekje më pak + kujtime për mjetet), Super Fast (përpjekje më e ulët + mjete të kufizuar në shkrim/shiktim/mjetet e internetit), Ultra (diskrimin e grupeve)
-- Që nga v1.10 Ultra forcohet diskutimi grup: Lead assigns roles → anëtarët përgjigjen në paralel → model aktual sintetizes; pikëpamjet e anëtarëve qëndrojnë në arsyetim kolapssible
-- Përdorimi i linjës bazë parandalon rratchimin; rrëshqitja manual e rrëshqitjes së shkarkatës rikonfigurohet në shpejtësi standard; anëtarët e dështuar zëvendësohen dhe ndjekin qetësimin, me kthim në rrjedhën zyrtare
+- Slideri i afatës së përfshirjes mirëpërshtet numrin e afatës së përfshirjes nga menyja oficiale dhe vlera defaultEffort; nuk aplikohet injektimi kur modeli nuk mbahet afatës (kthehesh i mëdhenj)
+- Quatro nivela reale të shpejtësisë: Standard, Shpejt (në një nivel më i ulët + thjeshtime të veprave), Super Shpejt (nivel i ulët + veprimet e rrezikuar të limitohen tek shkruar/web_search/web_fetch), Ultra (diskutimi grupi)
+- nga v1.10, Ultra forcon diskutimin e grupit: Kryezi zëvendëson rolët → mbështetësit përgjithmonë përgjegjen në paralel → modeli aktual synetizon; vizatimet e mbështetësit që kanë të dhëna janë në formën e kollapsues së afatës së përfshirjes
+- Niveli i bazë i afatës së përfshirjes rritje; dragu i shkruar i sliderit rikthehet tek Standard; mbështetësit që më shumë janë zëvendësuar dhe janë trazuar me kohë, me përshtatje në fluturimin oficiale
 
 ## Filloni shpejt
 
-Instalo `dsh-think-speed` nga paneli i shtojcës DSH ose `dsh plugin --profile desktop add dsh-think-speed`.
-Hapni një menu model të aftë për arsyetim për të parë rradhën e shkarkimit dhe shpejtësinë; konfiguroni madhësinë / saktësinë Ultra nën barrën anësore Më shumë → Diskusione në grup.
-Linja e inferimit të lirë ka nevojë për Bun lokal në Windows (`~/.bun/bin/bun.exe`), pa rifilluar DSH.
+Instalo `dsh-think-speed` nga paneli i pluginit të DSH ose `dsh plugin --profile desktop add dsh-think-speed`.
+Hyni një menyë e modelit me kapacitet të rrethimit për të shihur skalerin dhe rreshtin e shpejtsisë; konfiguro ni Ultrap në "Më shumë" → "Grupi i Diskutimit".
+Rruga e inferencës së lirë nevojitet Bun lokal në Windows (`~/.bun/bin/bun.exe`), pa rikthim të DSH.
 
 ## Kërkesat
 
-DeepSeek Harness desktop dhe një model që mbështet përpjekjet e arsyetimit; lokal Bun optional për linjën e lirë të anëtarëve.
+DeepSeek Harness desktop dhe një model që mbështet rrethimin; Bun lokal është opcional për rrjen e mbështetjes së lirë.
 
 ## Notat
 
-- Zgjedhja e shpejtësisë nuk dërgon OpenAI service_tier (adapter DSH nuk ka një fushë të tillë); Super Fast kufizon mjetet, kështu që ktheheni përsëri për leximet e skedarëve ose urdhrat shell.
-- Adaptuar nga Microqian2th/dsh-codex-effort-slider (MIT).
+- Seleksioni i shpejtsisë nuk transmeton nivelin e serbisit të OpenAI (adapteri i DSH nuk ka këtë fushë); Super Fast mësohet nga veprimet, prandaj shkëndrohuni për leximin e skedarëve apo komandat e shell-it.
+- Përdorur nga Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licenca & Kredite
 
-[MIT](../../../LICENSE); sipër-shtri Microqian2th /dsh-codex-effort-slider është MIT.
+[MIT](../../../LICENSE); versioni i lëndës Microqian2th/dsh-codex-effort-slider është MIT.
 
 ---
 
