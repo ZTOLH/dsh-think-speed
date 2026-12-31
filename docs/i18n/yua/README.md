@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — Razonamiento yéetel controles velocidad utia'al DSH
 
- ⁇ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
+ChatGPT-estilo pensamiento profundidad yéetel velocidad controles integrados directamente en el selector de modelos DeepSeek Harness.Adaptado desde Microqian2th/dsh-codex-effort-slider (MIT), manteniendo su razonamiento slider y DOM bridge mientras agrega niveles velocidad que realmente cambian solicitudes más discusión grupo Ultra.
 
 ## Características
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
--  ⁇ 4 real speed levels: Standard, Fast (one effort lower + tool reminders), Super Fast (lowest effort + tools restricted to write/web_search/web_fetch), Ultra (group discussion)
--  ⁇ Since v1.10 Ultra enforces group discussion: Lead assigns roles → members answer in parallel → current model synthesizes; member views stay in collapsible reasoning
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 
+- Le deslizador razonamiento refleja le cuenta u esfuerzos yéetel defaultEffort ti' le menú oficial; no injection cuando el modelo carece de razonamento (fail-open)
+- Cuatro niveles velocidad real: estándar, rápido (uno esfuerzo inferior + recordatorios herramienta), Super Fast (menor esfuerzo + herramientas restringidas a escribir / web_search / web _fetch), Ultra (discusión grupo)
+- Le versión 1.10 Ultra ku ts'áabal le discusión ti' grupo: Lead asigna roles → miembros responden en paralelo → el modelo actual se sintetiza; vistas u miembro permanecen en razonamiento plegable
+- Le esfuerzo baseline evita le ratcheting; arrastrar u deslizador manual restablece velocidad a estándar; los miembros fallidos son sustituidos y cooldown-tracked, con fallback al flujo oficial
 
 ## Inicio rápido
 
- ⁇ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
- ⁇ ️ Open a reasoning-capable model menu to see the slider and speed row; configure Ultra size/precision under sidebar More → Group Discussion.
- ⁇ The free inference lane needs local Bun on Windows (`~/.bun/bin/bun.exe`), without restarting DSH.
+Instalar `dsh-think-speed` ti' le panel plugin DSH wa `dsh plugin --profile desktop add dsh-think-speed`.
+Abra un menú modelo capaz u razonamiento utia'al u ver el control deslizante yéetel le fila velocidad; configure Ultra tamaño/precisión ti' la barra lateral Más → Discusión Grupo.
+Le carril inferencia libre necesita Bun local ti' Windows (`~/.bun/bin/bun.exe`), sin reiniciar DSH.
 
 ## Requisitos
 
- ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
+DeepSeek Arnese le escritorio yéetel un modelo ku apoya u esfuerzos razonamiento; Bun local opcional utia'al a carril libre.
 
 ## Notas
 
--  ⁇ Speed selection doesn't send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands.
--  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT).
+- Le selección velocidad ma' envía le service_tier OpenAI (el adaptador DSH no tiene tal campo); Super Rápido restringe herramientas, por lo que cambia de nuevo para leer archivos o comandos shell.
+- Adaptado ti' Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencia & Créditos
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); le deslizador esfuerzo código fuente Microqian2th/dsh-codex jach MIT.
 
 ---
 

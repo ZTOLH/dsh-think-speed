@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed - Cuntrolli di ragiunamentu è di velocità per DSH
 
- ⁇ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
+Cuntrolli di prufundità è velocità di pensamentu in stile ChatGPT integrati direttamente in u selettore di mudelli DeepSeek Harness. Adattatu da Microqian2th/dsh-codex-effort-slider (MIT), mantenendu u so slider di ragiunamentu è u ponte DOM mentre aghjunghjenu livelli di velocità chì cambianu veramente e richieste più discussioni di gruppu Ultra.
 
 ## Carattiristichi
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
--  ⁇ 4 real speed levels: Standard, Fast (one effort lower + tool reminders), Super Fast (lowest effort + tools restricted to write/web_search/web_fetch), Ultra (group discussion)
--  ⁇ Since v1.10 Ultra enforces group discussion: Lead assigns roles → members answer in parallel → current model synthesizes; member views stay in collapsible reasoning
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 
+- Ragionamentu slider mirrors u menu ufficiale di ragiunamentu.efforts count è defaultEffort; senza iniezione quandu u mudellu ùn manca di ragiunamentu (fail-open)
+- Quattru livelli di velocità reale: Standard, Veloce (un sforzu più bassu + ricordi di l'uttellu), Super Veloce (sforzu più bassu + arnesi limitati à scrive/web_search/web_fetch), Ultra (discussione di gruppu)
+- Dapoi v1.10 Ultra impone a discussione di u gruppu: Lead assigns roles → i membri rispundenu in parallelu → u mudellu attuale sintetizza; I punti di vista di i membri restanu in ragiunamentu colapsibile
+- U sforzu di basa impedisce u ratcheting; Drag slider manuale resetta a velocità à Standard; I membri falluti sò rimpiazzati è rinfriscati-tracciati, cù fallback à u flussu ufficiale
 
 ## Avviu rapidu
 
- ⁇ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
- ⁇ ️ Open a reasoning-capable model menu to see the slider and speed row; configure Ultra size/precision under sidebar More → Group Discussion.
- ⁇ The free inference lane needs local Bun on Windows (`~/.bun/bin/bun.exe`), without restarting DSH.
+Installa `dsh-think-speed` da u pannellu di plugin DSH o `dsh plugin --profile desktop add dsh-think-speed`.
+Apertura un menù di mudellu capace di ragiunamentu per vede u slider è a fila di velocità; cunfigurà Ultra size / precisione sottu sidebar More → Group Discussion.
+A corsia di inferenza libera necessita Bun locale in Windows (`~/.bun/bin/bun.exe`), senza riavvia DSH.
 
 ## Riquisiti
 
- ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
+DeepSeek Harness desktop è un mudellu chì sustene i sforzi di ragiunamentu; Bun locale opzionale per a corsia di i membri gratuiti.
 
 ## Note
 
--  ⁇ Speed selection doesn't send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands.
--  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT).
+- A selezzione di velocità ùn manda micca OpenAI service_tier (l'adattatore DSH ùn hà micca tali campu); Super Fast restringe l'utensili, cusì torna per letture di file o cumandamenti di shell.
+- Adattatu da Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licenza e crediti
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-effort-slider hè MIT.
 
 ---
 

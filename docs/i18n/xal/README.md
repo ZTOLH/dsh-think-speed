@@ -13,9 +13,9 @@ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSee
 
 ## Хоhн-хаҗа
 
-Системн гигант
+Си `dsh-think-speed` стемн гиг `dsh plugin --profile desktop add dsh-think-speed` ант
 Ҹәнн кеҗ, модель-менюд үзәд, слайдер болн хурдасх мөрәнәс; Ultra size/precision under sidebar More → Group Discussion.
-Windows NT 4.0 (Windows NT) болҗ ирсн, эннь Windows NT-н ик хувилгдснд бәәнә.
+Windows NT 4.0 (Windows NT) болҗ ирсн, эннь Wind `~/.bun/bin/bun.exe` ows NT-н ик хувилгдснд бәәнә.
 
 ## Нууцла
 

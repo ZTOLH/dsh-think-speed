@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — Okulowooza & Okufuga Sipiidi ku DSH
 
-ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Yakyusibwa okuva ku Microqian2th/dsh-codex-effort-slider (MIT), ng'ekuuma reasoning slider ne DOM bridge ate ng'eyongeramu amangu ebisale ebikyusa okusaba awamu n'okukubaganya ebirowoozo mu kibinja kya Ultra.
+ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Ekyusiddwa okuva ku Microqian2th/dsh-codex-effort-slider (MIT), nga ekwata ku reasoning slider ne DOM bridge ate ng'eyongerako amangu ebisale ebiyinza okukyusa okusaba awamu n'okukubaganya ebirowoozo mu kibinja kya Ultra.
 
 ## Ebintu
 
-- Ekikondo ky'okulowooza kiyoleka enkola y'omutindo gw'ekika kya menu.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
-- Ebitundu ebina eby'obwangu: Standard, Fast (okufuba okukendeezebwako + obujjukizi bw'ekintu), Super Fast (okugezaako okutonotono ennyo + ebikozesebwa okuwandiisa/web_search/web_fetch), Ultra (okukubaganya ebirowoozo mu kibinja)
-- Okuva v1.10 Ultra bw'etandikawo okukubaganya ebirowoozo mu kibinja: Omukulembeze awa obuvunaanyizibwa → ab'oluganda baddamu mu ngeri y'emu → enkola y'omu kiseera kino eyongeramu; endowooza z'ab'oluganda zibeera mu ndowooza eyinza okusaanuusibwa
-- Ekigendererwa ky'omugaso kiziyiza okubuukabuuka; ekikugu eky'omukono kiddira sipiidi ku mutindo; ebitundu ebyesudde bizzibwawo era ne bikwatagana n'ebbugumu, nga baddayo mu mugendo gw'obwannannyini
+- Ekikondo ky'okulowooza kiyoleka ekiragiro kya menu.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
+- Emitendera ena egy'obwangu: Standard, Fast (okufuba okukendeezebwako + ebyuma ebijjukiza), Super Fast (okufubanga okutonotono + ebikozesebwa ebyomutindo okuwandiika/web_search/web_fetch), Ultra (okukubaganya ebirowoozo mu kibinja)
+- Okuva v1.10 Ultra yassaawo okukubaganya ebirowoozo mu kibinja: Omukulembeze awa obuvunaanyizibwa → ab'oluganda baddamu nga bali wamu → ekyokulabirako ekiriko kati kikwatagana; endowooza z'ab'oluganda zibeera mu ndowooza ez'enjawulo
+- Okufuba kw'omugaso okuziyiza okukankana; ekirobozo ky'ekikondo eky'omukono kizzaawo sipiidi ku Mutindo; ebitundu ebyesudde bizzibwawo era ne bikeberebwa nga bikola cooldown, n'okudda mu mugendo gw'obwannannyini
 
 ## Okutandika Amangu
 
-Teekawo `dsh-think-speed` okuva mu pulogini ya DSH oba `dsh plugin --profile desktop add dsh-think-speed`.
-Ggulawo emmeeza ey'ekika ekirina obusobozi bw'okulowooza okulaba olunyiriri lw'omutambuzi n'olw'obunnyogovu; teeka Ultra size/precision wansi wa sidebar More → Group Discussion.
-Oluguudo lw'okulowooleza olutongole lwetaaga Bun w'omu kitundu ku Windows (`~/.bun/bin/bun.exe`), awatali kutandika DSH.
+Yingiza `dsh-think-speed` okuva mu ppaaka ya DSH plug-in oba `dsh plugin --profile desktop add dsh-think-speed`.
+Ggulawo omutindo gw'empisa oguyamba okuteesa okulaba olunyiriri lw'ekikondo n'olugambo olw'obunnyogovu; teeka obugazi/obutuufu bwa Ultra wansi w'omuggo ogw'ebbali More → Group Discussion.
+Ekkubo ly'okuteebereza ery'eddembe lyetaaga Bun w'omu kitundu ku Windows (`~/.bun/bin/bun.exe`), nga terina kutandikawo DSH.
 
 ## Ebisaanyizo
 
-DeepSeek Harness desktop n'omuze oguyamba okuteesa; Bun w'omunda wa kyeyagalire eri omubaka ow'eddembe.
+DeepSeek Harness desktop ne model eyamba mu kunnyonnyola; Bun w'omu kitundu wa ddembe eri omubaddewo.
 
 ## Ebimu ku byo
 
-- Obunyonyi bw'obutonde tebutuma OpenAI service_tier (adapta ya DSH terina ttaka ng'eryo); Super Fast eremesa ebyuma, n'olw'ensonga eyo kkakkanya okudda ku fayiro ezisoma oba ebiragiro bya shell.
-- Ekyusiddwa okuva ku Microqian2th/dsh-codex-effort-slider (MIT).
+- Obunyonyi bw'obutonde tebutuma OpenAI service_tier (ekikugu kya DSH tekirina kitundu ekyo); Super Fast ekugira ebyuma, kale kiddamu okuzannya fayiro oba ebiragiro bya shell.
+- Ekigobererwa okuva mu Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## License & Credits
 
-[MIT](../../../LICENSE); waggulu Microqian2th/dsh-codex-effort-slider ye MIT.
+[MIT](../../../LICENSE); waggulu wa Microqian2th/dsh-codex-effort-slider ye MIT.
 
 ---
 

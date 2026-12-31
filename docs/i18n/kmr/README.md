@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — DSHê yênî û hêzê dike bîne yênî dê
+# dsh-think-speed Reasoning & Speed Controls for DSH
 
-Sîlînê di wê dînî di DêpSeek Harness model pickerê di, ji dîsî di Microqian2th/dsh-codex-effort-slider (MIT) wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîlînê di rêwîrê ve, wekî wê sîl
+Çavdêriya kûrahiya fikrî û leza chatGPT-style rasterast di hilbijêrê modela DeepSeek Harness de tê dayîn. Ji Microqian2th / dsh-codex-effort-slider (MIT) ve hatiye wergirtin, slideya wê ya ramanê û pirê DOM digire, herweha asta lezgînî zêde dike ku bi rastî daxwazên guhertinê diguhere plus nîqaşên koma Ultra.
 
 ## Taybetî
 
-- Dêrîyê di sîrê dîroka çalakî dike, wek çalakî e, wek çalakî e; wek dêrîyê çalakî dike (dêrîyê çalakî)
-- Dorey sê wêr: Standard, Fast (wek çalankî bêzêr + bêzêrên wêr), Super Fast (wek çalankî bêzêr + bêzêrên wêr bêzêrîn), Ultra (dîsînî bêzêr)
-- Berî v1.10 Ultra, dîsî wê bê dîsî: Lead bê dîsî bê dîsî → mînî bê dîsî bê dîsî → modelê bê dîsî bê dîsî; vê bê dîsî bê dîsî bê dîsî bê dîsî
-- Sînîyê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê bêlê
+- Slideya hizirkirinê hizirkirina menûya fermî nîşan dide. hewldanên hesab û defaultEffort; no derziyê dema ku modela hizirkirina tune ye (ne-vekirî)
+- Çar astên leza rastîn: Standard, Fast (yek hewldan kêmtir + bîranînên amûr), Super Fast (hewldanê herî kêm + amûrên ku ji bo nivîsandin / web_search / web_fetch sînordar in), Ultra (xebata komî)
+- Ji ber ku v1.10 Ultra nîqaşên komî pêk tîne: Rêber rola xwe dide → endam bi hev re bersîv didin → modela heyî sentez dikin; nêrînên endam di hiqûqê de dimînin
+- Baseline effort pêşî ratcheting; manual slider drag resets speed to Standard; endamên têk çûye bi şûna û cooldown-tracked, bi fallback ji bo stream fermî
 
 ## Destpêkirina Zû
 
-`dsh-think-speed` ji dê DSH plugin panel ya `dsh plugin --profile desktop add dsh-think-speed` bê zêrîn.
-Bêzêrîn bê zêre di wê meniya modelê yên jêrîn, wekî slider û rowê hêz; bi dîwîrê "More" → "Group Discussion" ji bo sîlên Ultra size/precision.
-Sêrînê di bêzêrîn di Windows (`~/.bun/bin/bun.exe`) bi rêya Bun, bê zêrîn DSH.
+`dsh-think-speed` ji panelê plugin DSH an `dsh plugin --profile desktop add dsh-think-speed` saz bike.
+Ji bo dîtina rêza slide û lezgîn, menûya modela bi hişmendiya hişmend vekin; Size / Precision Ultra li jêr barê kêleka More → Gotûbêja komî saz bikin.
+The free inference lane pêdiviya Bun herêmî li ser Windows (`~/.bun/bin/bun.exe`), bêyî ku ji nû ve destpêkirina DSH.
 
 ## Pêdiviyên
 
-DeepSeek Harness desktop û modelê yên jêrîn di dîwîrên hêz; Bun di wê sêrînê yên bêzêrîn di dîwîrên hêz.
+DeepSeek Harness desktop û modelek piştgiriya hewldanên aqilmend; Bunê herêmî bo rêya endamên belaş vebijark e.
 
 ## Notên
 
-- Sêrînê di wê hêz (DSH adapter) bi serînê di wê hêz; Super Fast di dîwîrên hêz, bê zêrîn di wê sêrînê yên file read û shell command.
-- Dîwîrên Microqian2th/dsh-codex-effort-slider (MIT).
+- Hilbijartina lezgînî ne dişîne OpenAI service_tier (adapterê DSH-yê ew qad tune ye); Super Fast amûrên sînordar dike, ji ber vê yekê vegere bo xwendinên pel an fermanên shell.
+- Ji Microqian2th/dsh-codex-effort-slider (MIT) hate wergirtin.
 
 ## License & Credits
 
-[MIT](../../../LICENSE); dîwîrên wê dîwîrên Microqian2th/dsh-codex-effort-slider di MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider MIT e.
 
 ---
 

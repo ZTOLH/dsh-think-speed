@@ -13,9 +13,9 @@ Iэмалхэр
 
 ## ПIалъэ кIэщIым и щыхьэт
 
-Файлхэр
+Ф `dsh-think-speed` айлх `dsh plugin --profile desktop add dsh-think-speed` эр
 ЩIытелъхьэ-фIэщыгъэцIэ ныкъуэм и менюр къызэщIигъэувэж, IуэрыIуатэрэ телъыджэхэмрэ къэдгъэлъэгъуэн папщIэ; къызэрагъэпэщ Ultra size/precision sidebar More → Group Discussion.
-IэщIагъэлIым и лэжьэкIэм я фIыгъэкIэ, Windows-м (Windows NT) щыхьэт техъуэ программэр щагъэхьэзыращ.
+IэщIагъэлIым и лэжьэкIэм я фIыгъэкIэ, Windows-м (Windows NT) щ `~/.bun/bin/bun.exe` ыхьэт техъуэ программэр щагъэхьэзыращ.
 
 ## Iэмалхэр
 

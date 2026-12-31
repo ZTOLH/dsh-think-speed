@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — DSH-ын өйрәтәләр һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм
+# dsh-think-speed — Reasoning & Speed Controls for DSH — Размышление и управление скоростью для ДШ
 
-Дипсей Сикт Дэпсей Харнесс модел кирилларында чылгын һәм төшәнгән үзенә күрсәтәләр. Микроqian2th/dsh-codex-effort-slider (MIT) аркылы үзгәртә, үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә үзенә ү
+ChatGPT-style thinking depth and speed controls inbed directly into the DeepSeek Harness model picker.Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
 
 ## Функции
 
-- Ettar-ee kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb kereb k
-- Төрөк өйрәт һәм үзәк: Стандарт, Фаст (бәрәк һәм үзәк үзәк), Супер Фаст (күп үзәк һәм үзәк үзәк), Ултра (груп үзәк)
-- Ултра v1.10-да күләм үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк үзәк
-- База илтәр күтәрмәләр күтәрмәләрне күтәрмәгән; һәм күтәрмәләрне һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һәм һә
+- Reasoning slider mirrors the official menu's reasoning.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open) - 10.04.2016
+- Четири реални нива на брзина: Стандартен, Фаст (еден напор понизок + алат напомнувања), Супер-Фаст (најмаленко напор + инструменти ограничено да пишува/web_search/web _fetch), Ultra (група дискуссия)
+- Since v1.10 Ultra enforces group discussion: Lead assigns roles → members answer in parallel → current model synthesizes; member views stay in collapsible reasoning
+- Baseline effort prevents ratcheting; manual slider drag reset speed to Standard; failed members are substituted and cooldown-tracked, with fallback to the official stream
 
 ## Quick Start
 
-`dsh-think-speed` `dsh plugin --profile desktop add dsh-think-speed` DSH plugin panel а ялгыз атта атта.
-Н: Дәвәр үзән өчен һәм үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзә үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзән үзә
-Илчэне тэлэгэдэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйлэ җәйл
+Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
+Ahwa a ra'yin-kapabl model menu da wa'i slider and speed row; configure Ultra size/precision under sidebar More → Group Discussion.
+La libre inferencia lane necesita local Bun on Windows (`~/.bun/bin/bun.exe`), sin reiniciar DSH.
 
 ## Рекомендации
 
-DeepSeek Harness desktop и модель, кой азан өрәнә, локальнын Bun өйрәнә, бирән күтәрә.
+DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
 
 ## Ноты
 
-- Илтәр күтәрмәләр күрсәтмәләр күрсәтмәләр (DSH адаптерында бу күрсәтмәләр булып күрсәтмәләр булмәй) булмәй; Супер Фаст үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәтмәләрне үзәк күрсәт
-- Адаптиро үз үзәт Microqian2th/dsh-codex-effort-slider (MIT).
+- Speed selection no send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands.
+- Adapted from Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licence & Credits
 
-[MIT](../../../LICENSE); упстрейм Microqian2th/dsh-codex-effort-slider и MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
 
 ---
 

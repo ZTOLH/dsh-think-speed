@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — DSH-гай онсо бодолгын болон хурда зохидтолгын хэрэгсэлнүүд
 
- ⁇ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
+ChatGPT-Style ойдохо гүн ба хурдан хэдэг дүримүүд DeepSeek Harness загалмайн сонгогшодо шууд ородог. Microqian2th/dsh-codex-effort-slider (MIT)һаа дансалан, түүнийой логик болон DOM Bridge хадгалжа, хурдан хэмжээнүүд нэмээд, үнэндээ хүсэлтэнүүдые hайнаар хубилуулдаг, мүн Ultra бүлэгэй хэлэлцэгүүд.
 
 ## Түнхэнэй
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ 🏼 ⁇ ️ ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ 🏼 ⁇ ♀️ ⁇ 🏼 ⁇ 🏼 ⁇ ♂️ ⁇ 🏼
--  ⁇ 4 real speed levels: Standard, Fast (one effort lower + tool reminders), Super Fast (lowest effort + tools restricted to write/web_search/web_fetch), Ultra (group discussion)
--  ⁇ Since v1.10 Ultra enforces group discussion: Lead assigns roles → members answer in parallel → current model synthesizes; member views stay in collapsible reasoning
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 
+- Арга барюулгын слайдер хододоо аргумент.efforts болон defaultEffort-ые харуулна; инъекцион үгы, хэрвээ загварда аргумент бэшэ байгаа һаа (файл-охин)
+- Дүртэ үнэн үргэнэй хэмжээ: Стандарт, Хурамхаан (нэ оролдолго бага + хэрэгсэл дурасхаал), Супер хурамхаана (хамгаалаа ехэгүй + хэрэгсэлнүүд бэшэхэ/Web_search/Web _fetch-дэ хоригдоно), Ультра (группын хэлэсэ)
+- V1.10-һаа хойшо Ultra бүлэгэй хэлэсэһэные сахидаг: Лидер үүргэнүүдые тогтооно → гэшүүд хариулалдаа → мүнөө үеын загалмай синтез; гэшүүдэй үзэмжэнүүд ойлгогшогүйгоор ябана
+- Базисна оролдолго гүйсэдхэхэ; гараараа слайдер татажа, хурда барижа, стандарт руу оруулдаг; бүтэхгүй байгаа элементнүүд залгагдаад, сэргэхэ үеэрнь дагасаалдаг.
 
 ## Шэнэхээн
 
- ⁇ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
- ⁇ ️ Open a reasoning-capable model menu to see the slider and speed row; configure Ultra size/precision under sidebar More → Group Discussion.
- ⁇ The free inference lane needs local Bun on Windows (`~/.bun/bin/bun.exe`), without restarting DSH.
+Захиха `dsh-think-speed` DSH plugin panel-һаа эсвэл `dsh plugin --profile desktop add dsh-think-speed`.
+Хаанашье нээгдэхэ, ойлгогшохой модель меню харуулха болон хурда ба абарга; Ultra size/precision дээшэ → Group Discussion дороһоо тохируулгын.
+Free inference lane хэрэгтэй Windows (`~/.bun/bin/bun.exe`) дээрэ, DSH-гай дахин нээлгэгүйгээр.
 
 ## Бүтэгдэл
 
- ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
+DeepSeek Harness desktop ба модель дэмжэдэг; local Bun optional for free member lane.
 
 ## Номууд
 
--  ⁇ Speed selection doesn't send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands.
--  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT).
+- Шэнэхэй сонгохо OpenAI service_tier эльгээдэггүй (DSH адаптерта иимэ тала үгы); Super Fast онсо хэрэгсэлнүүдые хязгаарлана, тиимэһээ файл уншаха ба shell командын түлөө буусада шилжэнэ.
+- 2013 онһоо - Д.Д.Содномпилович (МХТ).
 
 ## Лиценз ба шагналнууд
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
 
 ---
 

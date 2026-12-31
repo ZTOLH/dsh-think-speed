@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Rechneverschäffnëng & Geschwindegkeitskontroll fir DSH
+# dsh-think-speed - Begrënnung & Geschwindegkeetskontrolle fir DSH
 
-ChatGPT-stilleg Rechneverschäffnëngs- an Geschwindegkeitskontroll, direkt in der DeepSeek Harness Modellwëll. Aangepasst vun Microqian2th/dsh-codex-effort-slider (MIT), mat der Rechneverschäffnëngs-Slider an DOM Bridge, wärend Geschwindegkeitsniveaus, déi e Wäschter verändern, an Ultra-Gruppendiskussion hinzugefügt ginn.
+ChatGPT-Stil Denken Déift a Geschwindegkeet Kontrollen direkt am DeepSeek Harness Modell Picker agebaut. Adaptéiert vum Microqian2th/dsh-codex-effort-slider (MIT), hält seng Begrënnungsschieber an DOM Bréck wärend d'Geschwindegkeetsniveauen bäidroen déi wierklech Ufroe änneren plus Ultra Grupp Diskussioun.
 
 ## Features
 
-- D'Rechneverschäffnëngs-Slider spëlt d'Zähler vun der officiellen Menü "reasoning.efforts" an "defaultEffort"; kee Injektion, wann d'Modell Rechneverschäffnëngen lack (fail-open)
-- Vier echte Geschwindegkeitsniveaus: Standard, Schnell (ein Niveau nieder + Werkzeuge-Reminders), Super Schnell (niedrigste Verschäffnëng + Werkzeuge beschränkt op Schreiben/web_search/web_fetch), Ultra (Gruppendiskussion)
-- Säit v1.10: Ultra erzëngt Gruppendiskussion: Lead weist Rëll zu → Mitglieder antwéieren parallele → aktuell Modell sinnert; Mitgliedsersehungen bleiwen in der kollapsiblen Rechneverschäffnëng
-- Baseline Verschäffnëng verhinderet Ratcheting; manueler Slider-Dräi resetzt Geschwindegkeitsniveau zu Standard; fehlende Mitglieder sinn ersetz, koult-geprüft, mat Fallback an der officiellen Stream
+- Reasoning slider mirrors the official menu's reasoning.efforts count and defaultEffort; keng Injektioun wann de Modell Begrënnung feelt (fail-open)
+- Véier richteg Geschwindegkeetsniveauen: Standard, Schnell (een Effort méi niddereg + Tool Erënnerungen), Super Schnell (niddregsten Effort + Tools limitéiert op Schreiwen/Web_Search/Web_fetch), Ultra (Gruppdiskussioun)
+- Zënter v1.10 Ultra erzwéngen Gruppediskussioun: Lead verdeelt Rollen → Memberen äntweren parallel → aktuelle Modell synthetiséiert; Member Meenung bleiwen am zesummeklappbare Begrënnung
+- Baseline Effort verhënnert ratcheting; manuelle Schieber Drag setzt d'Geschwindegkeet op Standard zréck; gescheitert Membere ginn ersat a cooldown-verfollegt, mat Réckfall op den offiziellen Stream
 
 ## Schnell Start
 
-Installéiert `dsh-think-speed` vun der DSH Pluginpanel oder `dsh plugin --profile desktop add dsh-think-speed`.
-Öffne e Model-Menu mat Rechne-Vermögen, fir d'Gliderei an d'Geschwënnegszeile ze sehe; kënscht Ultra Gréisse/Präzision an der Sidebar "More → Group Discussion".
-D'kéier Inferenzstrecke braucht lokal Bun an Windows (`~/.bun/bin/bun.exe`), wéi d'DSH net neie gestart gëtt.
+Installéiert `dsh-think-speed` vum DSH Plugin Panel oder `dsh plugin --profile desktop add dsh-think-speed`.
+Öffnen e Begrënnungsfäeg Modellmenü fir de Schieber a Geschwindegkeetsrei ze gesinn; konfiguréieren Ultra Gréisst / Präzisioun ënner Sidebar Méi → Grupp Diskussioun.
+Déi gratis Inferenzbunn brauch lokal Bun op Windows (`~/.bun/bin/bun.exe`), ouni DSH nei ze starten.
 
 ## D'Erfuerderunge
 
-DeepSeek Harness Desktop an e Model wat Rechne-Vermögen supportéiert; lokal Bun ass optional fir d'kéier Mitgliedstrecke.
+DeepSeek Harness Desktop an e Modell ënnerstëtzt Begrënnung Efforten; lokal Bun fakultativ fir gratis Member Lane.
 
 ## Notzen
 
-- D'Geschwënnegsselection sendt kee OpenAI service_tier (d'DSH-Adapter huet d'Field net); Super Fast beschränkt d'Wëssenschaft, d'Wäert fir File-Lesungen oder Shell-Befehle wäert d'Geschwënnegszeile wäert.
-- Adaptéiert vun Microqian2th/dsh-codex-effort-slider (MIT).
+- Speed ​​Auswiel schéckt net OpenAI service_tier (den DSH Adapter huet keen esou Feld); Super Fast beschränkt Tools, also schalt zréck fir Dateieliesen oder Shellbefehl.
+- Adaptéiert vum Microqian2th / dsh-codex-effort-slider (MIT).
 
 ## Lizenz & Kreditt
 
-[MIT](../../../LICENSE); d'Ursprung vun Microqian2th/dsh-codex-effort-slider ass MIT.
+[MIT](../../../LICENSE); upstream Microqian2th / dsh-codex-effort-slider ass MIT.
 
 ---
 

@@ -15,7 +15,7 @@ ChatGPT- алъ хIалтIизе бугеб гIумруялъул ва цIикI�
 
 Установите `dsh-think-speed` с панели DSH-плагина или из `dsh plugin --profile desktop add dsh-think-speed`.
 КIвечIого гIуцIизе рес бугеб моделалъул меню рагьун, цIикIкIараб ва тезгаяб хIалтIи кквеялъе; Ultra size/precision бахчабазул панелалда Бищунго → Группаялъул суал.
-ГIемераб гIарацги биччачIого, Windows 95-алда (Windows NT) ва Windows ME-ялда (Windows 2000), DSH-да репроцессорал рук1уна.
+ГIемераб гIарацги биччачIого, Windows 95-алда (Windows NT) ва Windows ME-ялда `~/.bun/bin/bun.exe` (Windows 2000), DSH-да репроцессорал рук1уна.
 
 ## Требования
 
