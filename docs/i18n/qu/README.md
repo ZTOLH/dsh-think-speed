@@ -2,33 +2,33 @@
 
 # dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
 
-ChatGPT-style yuyaymanayqa, ukhunta qhawachin, raphipi ima, DeepSeek Harness model picker nisqapi. Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta jap'iqasqa, chaymantapas, razonamiento slider nisqawan DOM puente nisqawan, aswan raphipi t'ikrasqa, mayqinchus chiqaptapuni cambianku, jinallataq Ultra grupopi parlaypas.
+ChatGPT-jina yuyaymanayqa, ukhunta t'ikraspa, usqhayta qhawachin DeepSeek Harness modelo akllaypi. Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta jap'iqasqa, yuyaymanay k'uskiywan DOM puente nisqawan ima, chaymantapis pisiyachin kay raphikunata, mayqinchus chiqaptapuni chaninchanku mañakuykunata, jinallataq Ultra grupopi parlayta.
 
 ## Imaynatan
 
-- Kaypi qhaway: " 'Rasonamiento deslizante " ' nisqaqa, oficial menúpa razonamiento-ninta rikuchin.
-- Tawa real velocidad nivel: Standard, Fast (huk esfuerzo menos + herramienta yuyarinapaq), Super Fast (manchay esfuerzo + herramientas qillqasqa/web_search/web_fetch), Ultra (grupopi rimanakuy)
-- Ultra 1.10mantapachaqa, grupopi rimanakuymanmi churan: Uma kamayuqtaqmi huk ruwaykunata churakun → kaqninkunañataqmi kikinpi kutichinku → kunan tiempopi modeloqa tupan; kaqninkunapa yuyayninqa mana t'aqanapaqchu.
-- Ruraqpa kallpanqa mana ch'aqwayta atinchu; manual kayllapi k'itiyqa norma nisqaman kutichin; mana allin kaqkuna churakun, hinaspataq ch'aqwayninman kutichin, oficial kayman kutichin
+- Rasonamiento sliderqa oficial menúpa razonamiento-ta rikuchin. esfuerzos cuenta y por defecto esfuerzo; mana inyección kanchu modelopi razonamiento mana kaptin (fallo abierto)
+- Tawa real velocidad nivelkuna: Standard, Fast (mayk'a llamk'ay aswan pisi + herramienta yuyarichiykuna), Super Fast (manchay llamk'ay + herramientas qillqay/web_search/web_fetch), Ultra (grupopi rimanakuy)
+- V1.10 Ultra nisqamantapachaqa, qutuchakunap rimanakuymi allinpuni: Uma kamayuqmi ruwaykunata churaykun → kaqninkunaqa kikinmantapunin kutichinku
+- Ruraq kayninqa mana ch'aqwayta atinchu; manual kayninqa raphikunata allichan Standardman; mana allin kaqkunawan t'ikrasqa kanku, hinallataq junt'a kayninman kutimunku.
 
 ## Imaynatataq qallariy
 
-`dsh-think-speed` nisqamanta DSH nisqa panelpi icha `dsh plugin --profile desktop add dsh-think-speed` nisqamanta churay.
-Kaypi qhaway: "Special" (A) → "Group Discussion" (Runallapi rimanakuy).
-Kay libre inferencia llankayka munan local Bun Windows (`~/.bun/bin/bun.exe`) kan, mana DSH kutin kallarishkamanta.
+`dsh-think-speed` DSH plugin panelmanta icha `dsh plugin --profile desktop add dsh-think-speed`-manta churay.
+Kaypi qhaway: Imaynatataq kay wakichiykunata ruwanki?
+Kay libre inferencia llankayka munan local Bun Windows (`~/.bun/bin/bun.exe`), mana DSH kutin kallarinachu.
 
 ## Imaynanchus
 
-DeepSeek Harness desktop, huk modelo ima yuyaychaykunata yanapaq; local Bun opcional libre miembro llankaypi.
+DeepSeek Harness qillqa wasiwan, yuyaymananapaq llamk'aykunata yanapanapaq modelo; local Bun opcional libre miembro carrilpaq.
 
 ## Qelqasqa
 
-- Speed selection mana OpenAI service_tier (DSH adapterqa manan chay campota churanchu); Super Fast nisqaqa llamk'aykunata jark'an, chayraykutaq archivokunata ñawinchay utaq shell kamachiykunata kutichiy.
-- Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta t'ikrasqa.
+- Speed selection manataq OpenAI service_tier (DSH adapterqa mana chay chakrayuqchu); Super Fast nisqaqa llamk'aykunata pisiyachin, chayraykutaq archivokunata ñawirinapaq utaq shell kamachikuykunapaq kutimuy.
+- Microqian2th/dsh-codex-effort-slider (MIT) nisqamanta tikray.
 
 ## Licenciakuna & Creditos
 
-[MIT]{\displaystyle {MIT}{LICENSE} }; upstream Microqian2th/dsh-codex-effort-slider nisqaqa MIT nisqam.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider nisqaqa MITmi.
 
 ---
 

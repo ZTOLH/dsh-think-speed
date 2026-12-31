@@ -2,33 +2,33 @@
 
 # dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
 
-ChatGPT-style amuyun ch'allxtayata, jank'aki apnaqawinaka DeepSeek Harness model picker ukankaña. Microqian2th/dsh-codex-effort-slider (MIT) uksat apkatata, amuyt'aw k'achacht'awimp DOM pirqamp chikt'ata, juk'ampirus jank'ak mayitanak mayjt'ayiri ukhamarak Ultra taman aruskipäwimp yapxatata.
+DeepSeek Harness model picker uksanw mä amuyun ch'allxtayir ukhamarak jank'a apnaqañ apnaqäwix utji. Microqian2th/dsh-codex-effort-slider (MIT) ukat apst'atawa, amuyt'aw k'achacht'äwimp DOM puente ukampirus juk'amp jank'ak mayt'äwinakax mayjt'ayatarakiwa, ukjamarus Ultra taman aruskipt'awiparakiwa.
 
 ## Características
 
-- Arsuta slider ukax menu oficial ukan amuyt'awinakap uñachayi. esfuerzos cuentan y por defectoEffort; janiw kuna injección ukas utjkiti kunapachati modelox jan amuyt'awinak utjkan ukhaxa (fallo abierto).
-- Pusi chiqpach jank'a chani: Estándar, Jank'aki (mä juk'a ch'ama + herramienta amtawinaka), Súper Jank'ak (jan sinti ch'ama+ herramientas qillqaña/web_search/web_fetch ukatak jark'at), Ultra (tantachäwi)
-- V1.10 Ultra uksatx tamanakan aruskipañapax ch'amanchasiskiwa: P'iqinchirix luräwinak churani → mayacht'asirinakax jaysapxiwa → jichha modelox sumpach uñakipt'ayi; mayacht'at amuyunakax mä amtar puriñjamakiw qhiparani
-- Jan walt'awinakas janiw utjañapakiti; jan walt'ayata ch'amanchirinakax askichatäpxiwa, ukatx mäkiw chiqpach saräwipar kutt'xapxaraki
+- Aruskipt'äwix sillp'ichiw menú oficial uksan amuyt'äwipa. ch'amachawinakax jakhthapitawa ukatxa predeterminado ukhamawa; jan kuna inyección ukas utjkanti kunapachati modelox jan amuykipt'aw utjkan ukhaxa (jan jist'arata)
+- Pusi chiqpach jank'awinakapa: Estándar, Jank'ak (mä ch'ama juk'ampi + herramienta amtawinaka), Súper Jank'aki (k'achat ch'ama + herramientas qillqañataki / web_search/web_fetch ukatak jark'ata), Ultra (tantachäwi)
+- V1.10 ukjatpach Ultra ukax taman aruskipt'awinakarux ch'amancht'awayi: P'iqinchirix luräwinak churawi → mayacht'asirinakax jaysawiyapxiwa → jichha modelox sintetiza; mayacht'at amuyunakax amuyt'awinakampikiw qhiparapxi
+- Jan walt'awinakax jan walt'ayatawa, ukatx junt'ucht'asïwinakaw utji.
 
 ## Inicio Rápido
 
-`dsh-think-speed` ukx DSH plugin panel ukat `dsh plugin --profile desktop add dsh-think-speed` uksatpachw uskt'añama.
-Mä wakichäwi uñachayiri uñachayirimpi, jank'a sarantañampi uñjañataki; Ultra tama/precisión ukamp wakt'ayaña.
-Jan kuna k'añaskunak apnaqir (inferencia libre) ukax Windows ukan Bun local ukaruw munasi (`~/.bun/bin/bun.exe`), DSH jan mayamp qalltañampi.
+`dsh-think-speed` ukx DSH Plugin Panel-at jan ukax `dsh plugin --profile desktop add dsh-think-speed` uksat apkatama.
+Mä wakichäw uñstayaña, ukatx mä liwiru ukatx jank'a sarnaqañ uñjañataki; Ultra tama/precisión ukamp chikancht'ama.
+Uka libre inferencia thakhix local Bun on Windows (`~/.bun/bin/bun.exe`) ukaruw munasi, DSH ukar jan mayamp qalltkasa.
 
 ## Requerimientos
 
-DeepSeek Harness desktop ukat mä modelo ukamp yanapt'asisaw amuyt'añatak ch'amachasi; local Bun ukax libre miembro ukanakatakix opcional ukhamawa.
+DeepSeek Harness escritorio ukat mä modelo ukamp yanapt'asisa amuyt'awinakat; local Bun ukax libre miembro ukanakatakix opcional ukhamawa.
 
 ## Nota
 
-- Selección de velocidad ukax janiw OpenAI service_tier (adaptor DSH ukax janiw ukham uraqix utjkiti) apaykiti; Super Fast ukax herramientas ukaruw jark'i, ukatx archivos ullañatakis jan ukax shell kamachinakas mayamp mayamp turkakipt'añataki.
+- Selección de velocidad ukax janiw OpenAI service_tier (adaptor DSH ukanx janiw uka campo utjkiti) apaykiti; Super Fast ukax herramientas ukaruw jark'i, ukatx archivos ullart'añataki jan ukax shell kamachinak turkakipañataki.
 - Microqian2th/dsh-codex-effort-slider (MIT) ukat apst'atawa.
 
 ## Licencia & Créditos
 
-[MIT]{\displaystyle {\\mathcal {MIT} }LICENSE}; nayrjax Microqian2th/dsh-codex-effort-slider ukax MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ukax MIT ukankiwa.
 
 ---
 
