@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — DSH އަށްޓަކައި ހީކުރުމާއި، ބާރުކަން ކޮންޓްރޯލްކުރުން
+#  ⁇ Reasoning & Speed Controls for DSH
 
-ChatGPT-style ވިސްނުމުގެ ފުންމިނާއި ސްޕީޑް ކޮންޓްރޯލްތައް DeepSeek Harness ނަމޫނާ ހޮވާގައި ސީދާ ވަޅުލާފައެވެ. Microqian2th/dsh-codex-effort-slider (MIT) އިން ބަދަލުކޮށް، އޭގެ ތަހުލީލުކުރުމުގެ ސްލައިޑަރު އަދި DOM ބުރިޖު ބަހައްޓައިދޭއިރު އެއަށް އެދުންތައް ހަމަހަމަކަމާއެކު ބަދަލުކުރާ ސްޕަގުރޫޕް ވާހަކަދައްކައިގެނެސްދިނުމުގެ ބާރުމިންވަރު އިތުރުކުރެއެވެ.
+ ⁇ ️ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
 
 ## ސިފަތައް
 
-- ރުޖޫޢަކުރުމުގެ ސްލައިޑަރ އިން ރަސްމީ މެނުއުގެ reasoning.efforts އަދި defaultEffort ގެ އަދަދު ފާޅުކުރެއެވެ; ރެސިޔޮނިން ނުހުންނަނަމަ މިނެކިރެއް ނުވެއެވެ (ފަށުން-ފެއިލްވުން)
-- ހަތް ސްޕީޑް ދަރަޖަ: ސްޓޭންޑަރޑް، އަވަސް (އެއް މަސައްކަތް ކުޑަ + މިސާލު ހަނދާންކޮށްދިނުމު)، ސުޕަ އަވަސް( އެންމެ ކުޑަ މަސައްކަތާއި ލިޔުމަށް/ވެބް_ސަލްޗް/ވެބު_ފެޓްޗަށް ހުރަސްއަޅާ މިސާލެއް)، އައުޓްރަލް (ގުރޫޕް ވާހަކަ)
-- v1.10 އިން ފެށިގެން ގުރޫޕްގެ މަޝްވަރާތައް އަލުން ހިންގަނީ: ލީޑް ދައުރު ކަނޑައަޅައެވެ → މެންބަރުން އެއްފަހަރާ ޖަވާބުދެއެވެ → މިހާރުގެ ނަމޫނާ އެކުލަވާލެއެވެ; މެންބަރުންގެ ވިސްނުންތައް ކޮމްޕްލެކްސް ރިޒަލްޓްގައި ދެމިހުރެ އެވެ
-- ބެސިލްލައިން މަސައްކަތްތައް ރޭޗޭޓިންގ ހުއްޓުވައެވެ. އަމިއްލަޔަށް ސްލޭޑަރު ދަމައިގަތުމުން ސްޕީޑްގެ މިންވަރު އާއްމު ހާލަތަށް އަނބުރާ ގެންދެއެވެ. ނާކާމިޔާބުވި މެންބަރުން ބަދަލުކޮށް އަދި މަޑުޖައްސާލާފައިވާއިރު، ރަސްމީ ސްޓީމްއަށް އެނބުރި އައުމަށްޓަކައި
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ‬ ⁇ 🇪 ⁇ ￼ ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 👉 ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
 
 ## އަވަސް ފެށުން
 
-DSH ޕްލެގްއިން ޕެނަލް ނުވަތަ `dsh plugin --profile desktop add dsh-think-speed` އިން `dsh-think-speed` ހަރުކުރާށެވެ.
-ސްލައިޑަރު އަދި ބާރުމިނުގެ ސަފުތައް ފެނުމައްޓަކައި، ވިސްނުމަށް ކުޅަދާނަ މަންޒަރުގެ މެނޫއެއް ހުޅުވާށެވެ; އިތުރު → ގުރޫޕް ވާހަކަދައްކާ ބައިގެ ދަށުން އެންމެބޮޑު/އިތުރަށް ސާފު މިންވަރު ކޮންފިއުޒްކުރާށެވެ.
-DSH އަލުން ފަށައިނުލާ، ވައިންޑޯސް (`~/.bun/bin/bun.exe`) ގައި ހުންނަ ލޯކަލް ބުން ބޭނުންވެއެވެ.
+ ⁇ ️ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
+ ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ 
+ ⁇ ⁇ ⁇ 
 
 ## ބޭނުންތެރިކަން
 
-DeepSeek Harness ޑިސްކްޓޮޕް އަދި ހީކުރުމުގައި އެހީތެރިވުމަށް ބޭނުންކުރާ ނަމޫނާއެއް؛ މިނިވަން މެމްބަރުން ގެންގުޅޭ މަގަކަށް ދޫކުރެވޭ ބީނު
+ ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
 
 ## ލިއުންތައް
 
-- ސްޕީޑް ޗެކުކުރުމުން OpenAI service_tier ފޮނުވާކަށް ނުވެއެވެ. (DSH އެޑަޕްޓަރުގައި އެފަދަ ބިމެއް ނެތެވެ); ސުޕަފްލައިޓްގެ ސަބަބުން ބޭނުންކުރެވޭ ވަސީލަތްތައް މަނާކުރެއެވެ. ފަހެ، ފައިލްކިޔެވުން ނުވަތަ ޝެލް އަމުރުތަކަށް އަނބުރާ ބަދަލުކުރާށެވެ.
-- މިކްރޯކިއަން2ވަނަ/ޑީއެސްއެޗް-ކޮޑެކްސް-ފެއަރ-ސްލައިޑަރު (އެމްއައިޓީ) އިން ބަދަލުކުރިއެވެ.
+-  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ Speed selection does not send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands. ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 
+-  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT) ⁇ 
 
 ## ހުއްދައާއި، ޘަވާބު
 
-[MIT](../../../LICENSE); މަތީގެ Microqian2th/dsh-codex-effort-slider އަކީ MIT އެވެ.
+ ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
 
 ---
 
