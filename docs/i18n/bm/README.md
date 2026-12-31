@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
+# Dsh-think-speed ⁇ Hakililali ni teliya kɔlɔsilikɛcogow DSH
 
-ChatGPT-style hakilila donni kɔsɔbɛ ani a teliyala min bɛ bila DeepSeek Harness model picker kɔnɔ. A bɔra Microqian2th/dsh-codex-effort-slider (MIT) la, ka a ka miirili slider ni DOM bridge to yen ka teliya hakɛw fara o kan minnu bɛ deliliw yɛlɛma kosɛbɛ ka fara Ultra jɛkulu kumaɲɔgɔnya kan.
+ChatGPT-style ka miirili jaɲa ni teliya kɔlɔsi minnu bɛ don DeepSeek Harness modɛli pikɛtɔ la. O yɛlɛmana Microqian2th/dsh codex-effort-slider (MIT) fɛ, a bɛ a ka kumaɲɔgɔnya slide ani DOM bridge mara ka taa ni teliya hakɛ dɔ ye min bɛ deliliw yɛlɛma tiɲɛn na fara Ultra jɛkulu lajɛ kan.
 
 ## Fɛɛrɛw
 
-- Hakililabana slider bɛ jateminɛ kɛ ni menu ka hakilila ye.efforts count and defaultEffort; injection tɛ kɛ ni model la hakilina ma sɔrɔ (fail-open)
-- Teliya hakɛ naani bɛ yen: Standard, Fast (baara kelen dɔgɔya + baarakɛminɛn hakili jigin), Super Fast (baarakɛminɛn dɔgɔya + baara minɛnw dantigɛlen don sɛbɛnni/web_search/web_fetch ma), Ultra (jɛkulu ka baro)
-- Kabini v1.10 Ultra bɛ jɛkulu ka baro sigi sen kan: Ɲɛmɔgɔ bɛ jɔyɔrɔw di → tɔndenw bɛ jaabi ɲɔgɔn fɛ → sisan modɛli bɛ lajɛ; tɔndenw ka hakilina bɛ to hakilijagabɔ la
-- Baseline effort bɛ ratcheting bali; manual slider drag bɛ vitesse segin ka kɛ Standard ye; fan tɔrɔlenw bɛ nɔnabila ani cooldown-tracked, ni fallback ka kɛ officiel stream ye
+- Hakilila-sira ɲɔgon bɛ sababu kɛ ka mɔgɔ kalan.
+- Fanga hakɛ naani: Standard, Fast (kɛ baara kɛcogo dɔ dɔgɔyara + baarakɛminanw hakili jiginli), Super Fast (kɛrɛkɛ baara kɛ cogo dɔ dɔgɔyara+ baarakɛminɛnw bɛ sɛbɛn/web_search/web_fetch dɔrɔn de kan), Ultra (ko lajɛ jɛkuluw kɔnɔ)
+- Kabi v1.10 Ultra bɛ jɛkulu ka baro bila sen kan: ɲɛfɛla bɛ jɔyɔrɔw di → mɔgɔ minnu bɛ segin ɲɔgɔn kan → sisanma modɛli bɛ sintezi; mɔgɔ minnu bɛ u lajɛ olu bɛ to ka kɛ sababu ye
+- Fanga bɛ kɛ ka a sɔrɔ ko a tɛ se ka a bali ka a tali kɛ; a bɛ to ka a ta ka taa yɔrɔ wɛrɛ la.
 
 ## Aw bɛ aw ka baara daminɛ joona
 
-`dsh-think-speed` sigi ka bɔ DSH plugin paneli la walima `dsh plugin --profile desktop add dsh-think-speed`.
-I ka modèle miniw kônô, i na slider ni vitès tchogow sôrô; i na Ultra size/precision gnini sidebar la More → Group discussion.
-Sigiyɔrɔ t'a laɲini ka Bun sigi Windows kan (`~/.bun/bin/bun.exe`), ka sɔrɔ DSH ma daminɛ kokura.
+Aw bɛ `dsh-think-speed` Sɔrɔ DSH plugin panel walima `dsh plugin --profile desktop add dsh-think-speed` la.
+Aw bɛ ɲɛfɛfɛfɛfɛrɛ minɛn dɔ yɛlɛ ka kɔnɔni ni a jaɲa ye; aw bɛ a sigi yɔrɔ wɛrɛ la: Dɔɔnin → Jɛkulu lajɛ.
+Fɛɛrɛ min bɛ fɔli bilalen kɛ, o mako b'a la ka yɔrɔ Bun sɔrɔ fenɛtɛnɛ kan (`~/.bun/bin/bun.exe`), n'o tɛ DSH bila kokura.
 
 ## Kanw ni kanw
 
-DeepSeek Harness baara kɛyɔrɔ ani misali min bɛ hakilila dɛmɛ; Bun sigida la o ye sugandili ye forobaciyɛn ma.
+DeepSeek Harness talikɛyɔrɔ ani ɲɛjira min bɛ daliluw dɛmɛ; Bun yɔrɔ la, o tɛ sugandi ka kɛ mɔgɔ bilalen ye.
 
 ## Fɛɛrɛ min bɛ fɔ
 
-- Speed selection tɛ OpenAI service_tier ci (DSH adaptɛri tɛ nin yɔrɔ in na); Super Fast bɛ baarakɛminɛnw bali, o kama yɛlɛma kɔfɛ ni i b'a fɛ ka file kalan walima shell commands.
-- A tara ka bɔ Microqian2th/dsh-codex-effort-slider (MIT) la.
+- Fanga sugandili tɛ OpenAI service_tier ci (DSH adaptɛri tɛ o yɔrɔ la); Super Fast bɛ baarakɛminanw bali, o de la a bɛ yɛlɛma ka taa ɲɛ ni sɛbɛnni ye walima ka shɛli ciw ye.
+- O bɛ yɛlɛma ka bɔ Microqian2th/dsh-codex-effort-slider (MIT) la.
 
 ## Lisiɛnsi ni juruw
 
-[MIT](../../../LICENSE); sanfɛ Microqian2th/dsh-codex-effort-slider ye MIT ye.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider min bɛ sanfɛ, o ye MIT ye.
 
 ---
 

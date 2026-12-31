@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Kontrola razmišljanja i brzine za DSH
+# dsh-think-speed ⁇ Razmišljanje i kontrola brzine za DSH
 
-Kontrole duboke razmišljanja i brzine u stilu ChatGPT ugrađene direktno u izbornik za odabir modela DeepSeek Harness. Adaptirano iz Microqian2th/dsh-codex-effort-slider (MIT), sa očuvanjem slajdera za razmišljanje i DOM mosta, a dodatno sa brzinskim nivoima koji stvarno utječu na zahtjeve te grupnim diskusijama.
+Kontrola dubine razmišljanja i brzine u stilu ChatGPT ugrađena je izravno u DeepSeek Harness modelni odabirnik.
 
 ## Označenja
 
-- Slajder za razmišljanje odgovara broju razmišljanja u originalnom izborniku (reasoning.efforts count i defaultEffort); bez injekcije ako model ne podržava razmišljanje (neusmjereno odbijanje)
-- Četiri stvarna brzinska nivoa: Standard, Brzo (jedan nivo manji + upozorenja o alatima), Superspredisno (najniži nivo + alati ograničeni samo na pisanje/web_search/web_fetch), Ultra (grupna diskusija)
-- Od verzije v1.10 Ultra zahtjevuje grupnu diskusiju: Voditelj daje uloge → članovi odgovaraju paralelno → trenutni model sintetizira; pogledi članova ostaju u skraćenom razmišljanju
-- Osnovni nivo razmišljanja sprečava rastavljanje; ručni pomeranje slajdera vraća brzinu na Standard; neuspešni članovi se zamjenjuju i praću hladnoće, s padom na originalnu struju
+- Slider razmatranja odražava razmatranje službenog menija. napori se računaju i podrazumijevaju; nema ubrizgavanja kada model nema razmatranje (neuspješno otvoreno)
+- Četiri stvarne razine brzine: Standard, Fast (jedan napor manje + podsjetnici alata), Super Fast (najmanji napor + alati ograničeni na pisanje/web_search/web_fetch), Ultra (grupna rasprava)
+- Od verzije 1.10 Ultra primjenjuje grupnu raspravu: vodstvo dodjeljuje uloge → članovi odgovaraju paralelno → trenutni model sintetizira; stavovi članova ostaju u složenom razmišljanju
+- Osnovni napor sprječava kretanje; ručni klizač vuče resets brzinu na standardnu; propali članovi su zamijenjeni i cooldown-tracked, s fallback na službenom struji
 
 ## Brz početak
 
-Instalirajte `dsh-think-speed` iz panela dodataka DSH ili `dsh plugin --profile desktop add dsh-think-speed`.
-Otvorite meni sa modelom koji ima mogućnost razmišljanja da biste vidjeli slajder i red za brzinu; konfigurirajte veličinu i preciznost Ultra u dijelu "Više" → "Grupni razgovor".
-Slobodna linija inferencije zahtjeva lokalnu Bun na Windowsu (`~/.bun/bin/bun.exe`), bez ponovnog pokretanja DSH.
+Instaliraj `dsh-think-speed` iz DSH ploče ili `dsh plugin --profile desktop add dsh-think-speed`.
+Otvorite meni modela koji je sposoban za razmatranje kako biste vidjeli klizač i red brzine; konfigurirajte Ultra veličina / preciznost pod bočnom trakama Više → Grupna rasprava.
+Besplatna linija zaključivanja zahtijeva lokalni Bun na Windows (`~/.bun/bin/bun.exe`), bez restarta DSH-a.
 
 ## Zahtjevi
 
-DeepSeek Harness desktop i model koji podržava razmišljanje; lokalna Bun je opcionalna za slobodnu članstvo liniju.
+DeepSeek Harness desktop i model koji podržava napore razmatranja; lokalni Bun opcionalno za besplatne članove.
 
 ## Unimka
 
-- Izbora brzine ne šalje OpenAI service_tier (adapter DSH nema takvu polju); Super Brz ograničava alate, pa se vratite za čitanje datoteka ili izvršavanje komandi shella.
-- Adaptirano s Microqian2th/dsh-codex-effort-slider (MIT).
+- Odabir brzine ne šalje OpenAI service_tier (DSH adapter nema takvo polje); Super Fast ograničava alate, tako da se prebacite natrag za čitanje datoteka ili naredbe oklopa.
+- Adaptiran iz Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); izvorni Microqian2th/dsh-codex-effort-slider je MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je MIT.
 
 ---
 
