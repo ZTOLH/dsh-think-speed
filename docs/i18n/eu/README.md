@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — DSHren "reasoning" eta "speed" kontrolak
+# dsh-think-speed ⁇ Arrazoiketa eta abiadura kontrolak DSHrentzat
 
-ChatGPT-estilako "thinking depth" eta "speed" kontrolak, DeepSeek Harness modeloaren aukeratze menuan egiten dira. Microqian2th/dsh-codex-effort-slider (MIT) bidez sortua da, "reasoning slider" eta DOM bridge mantentzen du, baina "speed levels" gehiago gehitzen ditu, eta "Ultra group discussion" ere.
+ChatGPT estiloko pentsamendu sakonera eta abiadura kontrolak zuzenean DeepSeek Harness eredu hautaketan txertatuta. Microqian2th/dsh-codex-effort-slider (MIT) -tik egokitua, bere arrazoimendu irristagailua eta DOM zubia mantenduz, benetan eskaerak aldatzen dituzten abiadura mailak gehituz eta Ultra taldeko eztabaida.
 
 ## Berezitasunak
 
-- "Reasoning slider" erabiltzailearen menurako "reasoning.efforts" edo "defaultEffort" balioa egiten du; modeloa ez du "reasoning" ondo egingo baldin bada (fail-open).
-- Zerrendan zehaztutako lau "speed level": Standard, Fast (erabiltzailearen "effort" bat gutxiago + tool reminder), Super Fast (gutxienez "effort" + toolak ez dute esku egiten, web_search/web_fetch), Ultra (group discussion).
-- v1.10 batean, Ultra "group discussion" egiten du: Lead zerbait erabiltzailea sortu → besteak paralelak erantzun → modeloa sinergia egiten du; erabiltzaileen ikuspenak ez dira zehaztutako "reasoning" bidez.
-- Baseline effort ez du ratcheting-ekin; manualeko sliderren zatia "Standard" balioa aldatzen du; huts dagoen erabiltzaileak aldatu eta "cooldown" aztertuta, ordezkatuz "official stream" bidez.
+- Arrazoitze irristagailuak menu ofizialaren arrazoibidea islatzen du. ahaleginak zenbatu eta ezarritako ahalegina; injekziorik ez dago ereduari arrazoibiderik falta zaionean (ez-ireki)
+- Lau benetako abiadura maila: Standard, Fast (ahalegin bat gutxiago + erremintak gogorarazten ditu), Super Fast (ahalik eta ahalik eta gutxienekoa + idazteko / web_search / web_fetch mugatuta dauden tresnak), Ultra (talde eztabaida)
+- 1.10tik aurrera Ultra talde-eztabaida indartzen du: liderrak rolak esleitzen ditu → kideek paraleloan erantzuten dute → egungo eredua sintetizatzen da; kideen iritziak arrazoibide tolesgarrian geratzen dira
+- Oinarrizko esfortzua ratcheting saihesten du; eskuzko deslizatzaile erakarpena abiadura berriz ezartzen da Standard; huts egindako kideak ordezkatu eta cooldown-tracked dira, fallback stream ofiziala
 
 ## Azkar hasi
 
-DSH plugin panela edo `dsh plugin --profile desktop add dsh-think-speed` bidez `dsh-think-speed` instalatu.
-Zerbitzua egiten duen modeloa erabili, zuzenean zehaztutako slider eta azalpena ikusteko; Ultra tamaina/ingurumena konfiguratu sidebarren "Hautatu" → "Gertaera Zerbitzua" bidez.
-Liburua egiten duen zerbitzua Windowsetan Bun lokalak behar du (`~/.bun/bin/bun.exe`), DSH ezin da bereziki aldatu.
+Instalatu `dsh-think-speed` DSH plugin panel edo `dsh plugin --profile desktop add dsh-think-speed`.
+Ireki arrazoitzeko gaitasuna duen eredu-menua irristagailua eta abiadura lerroa ikusteko; Ultra tamaina / zehaztasuna konfiguratzea alboko barran gehiago → Talde eztabaida.
+Inferentziako ibilbide askeak Windows-en Bun lokala behar du (`~/.bun/bin/bun.exe`), DSH berrabiarazi gabe.
 
 ## Beharrezkoak
 
-DeepSeek Harness desktop eta modeloa egiten duen azalpena; liburua egiteko zerbaita, Bun lokalak behar ez dago.
+DeepSeek Harness mahaigain eta arrazoiketa ahaleginak laguntzeko eredu bat; Bun lokala aukerako da bazkideen ibilbide askeetarako.
 
 ## Oharrak
 
-- Herrerik ez duen OpenAI service_tier (DSH adaptatzaileak hau ez daukazu); Super Fast eskuak zehaztuta dago, hauen ondoren fitxategiak edo shell komandoak erabili behar ditu.
-- Microqian2th/dsh-codex-effort-slider (MIT) deskonposatua da.
+- Abiadura aukeraketa ez du bidaltzen OpenAI service_tier (DSH egokitzaileak ez du horrelako eremua); Super Azkarrak tresnak mugatzen ditu, beraz aldatu fitxategi irakurketak edo shell aginduak.
+- Microqian2th/dsh-codex-effort-slider (MIT) -tik egokitua
 
 ## Lizentzia eta kredituak
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider ezberdina MIT da.
+[MIT] ((LICENSE); eta hortik gora Microqian2th/dsh-codex-effort-slider MIT da.
 
 ---
 

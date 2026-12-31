@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Controles de raciocinio e velocidade para DSH
+# Dsh-think-speed ⁇ Razoñamento e control de velocidade para DSH
 
-Controles de profundidade e velocidade de pensamento estilo ChatGPT incorporados directamente no selector de modelo do DeepSeek Harness. Adaptado de Microqian2th/dsh-codex-effort-slider (MIT), mantendo o deslizador de raciocinio e o puente DOM, engadindo niveis de velocidade que realmente modifícan as solicitudes e o grupo de discusión Ultra.
+Control de profundidade e velocidade no estilo ChatGPT incorporados directamente na selector de modelos DeepSeek Harness. Adaptado a partir do Microqian2th / dsh-codex-effort-slider (MIT), mantendo o seu deslizador de razonamento e ponte DOM ao mesmo tempo que engade niveis de velocidade que realmente cambian solicitudes máis Ultra discusión en grupo.
 
 ## Características
 
-- O deslizador de raciocinio reflexiona o número de esforzos de raciocinio e o defaultEffort do menú oficial; non se inyecta cando o modelo non ten raciocinio (abertura de fallo).
-- Cadea de niveis reais de velocidade: Estándar, Rápido (un esforzo menor + recordacións de ferramentas), Super Rápido (menor esforzo + ferramentas limitadas a escribir/web_search/web_fetch), Ultra (discusión en grupo).
-- Desde v1.10 o Ultra forza unha discusión en grupo: o líder asigna roles → os membros responden paralelamente → o modelo actual sintetiza; as vistas dos membros permanecen en raciocinio collapsible.
-- O esforzo base prevén o acelerado; un arrastre manual do deslizador resetea a velocidade ao Estándar; os membros que fallan son substituídos e seguen unha traxectoria de espera, con caída ao fluxo oficial.
+- O deslizador de razonamento reflicte o raciocinio do menú oficial.
+- Cuatro niveis reais de velocidade: estándar, rápido (un esforzo menor + recordatorios de ferramentas), súper rápido (o menor esforzo + ferramentas restrinxidas a escribir/web_search/web_fetch), ultra (discusión en grupo)
+- Desde que a versión 1.10 Ultra impón o debate de grupo: Lead asigna roles → membros responden en paralelo → o modelo actual síntesis; as opinións dos membros permanecen no razonamento colable
+- O esforzo de referencia impide a aceleración; o arrastrador manual restablece a velocidade á norma; os membros fallidos son substituídos e seguen o proceso de refrixeración, coa retroceso ao fluxo oficial
 
 ## Comezo rápido
 
-Instale `dsh-think-speed` no panel de plugins do DSH ou `dsh plugin --profile desktop add dsh-think-speed`.
-Abre un menú de modelo con capacidade de razonamento para ver o deslizador e a fila de velocidade; configura o tamaño ou precisión Ultra no menú "Máis → Grupo de Discusión".
-A vía de inferencia gratuita necesita Bun local en Windows (`~/.bun/bin/bun.exe`), sen reiniciar DSH.
+Instala `dsh-think-speed` desde o panel de plugins DSH ou `dsh plugin --profile desktop add dsh-think-speed`.
+Abre un menú de modelos con capacidade de razonamento para ver o deslizador e a fila de velocidade; configure Ultra tamaño/precisión na barra lateral Máis → Discución en grupo.
+O carril de inferencia libre necesita Bun local en Windows (`~/.bun/bin/bun.exe`), sen reiniciar DSH.
 
 ## Requisitos
 
-DeepSeek Harness desktop e un modelo que soporte esforzos de razonamento; Bun local opcional para a vía de miembro gratuito.
+DeepSeek Harness desktop e un modelo que apoia os esforzos de razoamento; local Bun opcional para membro libre.
 
 ## Notas
 
-- A selección de velocidade non envía o service_tier da OpenAI (o adaptador DSH non ten este campo); Super Fast restringe as ferramentas, por iso volvedes para lecturas de ficheiros ou comandos de shell.
-- Adaptado de Microqian2th/dsh-codex-effort-slider (MIT).
+- A selección de velocidade non envía OpenAI service_tier (o adaptador DSH non ten tal campo); Super Fast restrinxe as ferramentas, polo que volve para ler ficheiros ou comandos shell.
+- Adaptado a partir de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencias e créditos
 
-[MIT](../../../LICENSE); o código fonte original Microqian2th/dsh-codex-effort-slider é MIT.
+[MIT](../../../LICENSE); río arriba Microqian2th / dsh-codex-effort-slider é MIT.
 
 ---
 

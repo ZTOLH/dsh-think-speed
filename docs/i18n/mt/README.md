@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Il-karatteri tal-ħajt u il-karatteri tal-ħajt għal DSH
+# dsh-think-speed ⁇ Reasoning & Speed Controls għal DSH
 
-Kontrolli tal-ħajt u ħajt tal-ħajt kif il-ChatGPT, imħarġa dirett f’ il-karatteristika tal-Model li jikkunċi DeepSeek Harness. Iktar minn Microqian2th/dsh-codex-effort-slider (MIT), jikbru il-slider tal-ħajt u il-bridge tal-DOM, u jikbru ħajt li jikkunċi l-ġewwa, plus il-ġewwa tal-ħajt Ultra.
+ChatGPT-style ħsieb fil-fond u l-veloċità kkontrollati inkorporati direttament fil DeepSeek Harness picker mudellu. Adattat minn Microqian2th / dsh-codex-effort-slider (MIT), iżżomm ir-raġunament slider u DOM pont filwaqt li jżid livelli tal-veloċità li verament jinbidlu talbiet flimkien Ultra diskussjoni tal-grupp.
 
 ## Karatteristiċi
 
-- Il-slider tal-ġieħ il-karatteristika jkunu ħajt il-karatteristika tal-menu u il-karatteristika tal-ġieħ; m’għandha injekżjoni kien il-model li jgħidu il-ġieħ (fail-open)
-- Kierri tal-ħajt li jibqgħu: Standard, Quick (ħajt minn 1 + ġewwa tal-ħajt), Super Quick (ħajt minn 1 + ġewwa tal-ħajt), Ultra (dawk il-kar)
-- Il-karatteristika tal-ġieħ tal-1.10 Ultra jikbru l-ġieħ tal-ġieħ: Il-ġieħ jikbru il-rujji → il-ħajt jikbru f’kumpli → il-model li jikbru il-karatteristika; il-ġieħ tal-ħajt jikbru f’ġieħ tal-ġieħ
-- Il-karġa baslini jibbukkja l-ġewwa; il-klik manual tal-ġewwa jirriżet il-ġewwa f’Standard; il-membru li jikbru jikbru u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’koll, u jikbru f’
+- L-islider tar-raġunament jirrifletti r-raġuniment tal-menu uffiċjali. l-isforzi jgħaddu u depożitu; ebda injezzjoni meta l-mudell ma jkollux raġunament (fal-open)
+- Erba' livelli reali ta' veloċità: Standard, Fast (is-saħħa waħda inqas + tifkira tal-għodda), Super Fast (is -saħħa aktar baxxa + għodod ristretti għall-kitba/web_search/web_fetch), Ultra (diskussjoni fil-grupp)
+- Minn v1.10 Ultra timplimenta diskussjoni tal-grupp: Lead assenja rwol → membri jwieġbu parallel → mudellu kurrenti sintetiċi; ħarsa membru jibqgħu fil-raġunament kolabbli
+- L-isforz tal-linja bażi jipprevjeni l-għamla; is-slider tar-rabju manwali jirreseta veloċità għal Standard; il-membri falliti jiġu sostitwiti u jittraċċjaw it-tkessiħ, b'waqfien lura għall-fluss uffiċjali
 
 ## Bidu malajr
 
-Installaw `dsh-think-speed` minn il-panel tal-plugin DSH jew `dsh plugin --profile desktop add dsh-think-speed`
-Jekk jekk il-karatteristika tal-modell li jkunu jkunu jekk il-ġewwa tal-ġewwa, il-karatteristika tal-ġewwa, u il-ġewwa tal-ġewwa; ġieħ il-ġewwa tal-ġewwa fil-ġewwa “More → Group Discussion”.
-Il-baħar tal-inferenza jkunu jkunu jekk il-Bun lokal fil-Window (`~/.bun/bin/bun.exe`), f’kun kif il-DHS jkunu jkunu jekk il-DHS jkunu jkunu jekk il-DHS.
+Installa `dsh-think-speed` mill-panew tal-plugin DSH jew `dsh plugin --profile desktop add dsh-think-speed`.
+Ftaħ menu ta ' mudell li jista ' jirraġuna biex tara l- slider u r- riga tal- veloċità; ikkontaminaw id-daqs Ultra / preċiżjoni taħt il- barra laterali Aktar → Diskussjoni fil- Grupp.
+Il-linja ta' inferenza ħielsa teħtieġ Bun lokali fuq Windows (`~/.bun/bin/bun.exe`), mingħajr ma tibda mill-ġdid DSH.
 
 ## Rekwiżiti
 
-DeepSeek Harness desktop u modell li jkunu jekk il-ġewwa tal-ġewwa; il-Bun lokal jkunu jekk jekk il-baħar tal-ġewwa.
+DeepSeek Harness desktop u mudell li jappoġġja l-isforzi ta' raġunament; Bun lokali fakultattiv għal linja tal-membri ħielsa.
 
 ## Noti
 
-- Il-selezzjoni tal-ġewwa jkunu jkunu jekk il-service_tier tal-OpenAI (il-adapter tal-DHS jkunu jkunu jekk il-ġewwa); il-ġewwa “Super Fast” jkunu jekk il-ġewwa tal-ġewwa, jekk jkunu jekk il-ġewwa tal-ġewwa.
-- Malti minn Microqian2th/dsh-codex-effort-slider (MIT).
+- Is-soluzzjoni tal-veloċità ma tibgħatx OpenAI service_tier (l-addattur DSH m'għandux tali qasam); Super Fast jirrestrinġi l-għodod, għalhekk imorru lura għal qari ta 'fajls jew kummenti ta' shell.
+- Adattat minn Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Il-liċenzja u l-krediti
 
-[MIT](../../../LICENSE); il-karatteristika tal-Microqian2th/dsh-codex-effort-slider jkunu jekk MIT.
+[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-isfort-slider huwa MIT.
 
 ---
 
