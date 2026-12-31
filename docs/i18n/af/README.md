@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Redenering en spoedbeheer vir DSH
+# dsh-think-speed — Redeneer- en Snelheidbestuur vir DSH
 
-ChatGPT-styl dink diepte en spoed beheer direk ingebed in die DeepSeek Harness model picker. Aangepas van Microqian2th/dsh-codex-moeite-skuifbalk (MIT), hou sy redenasie skuifbalk en DOM brug terwyl die toevoeging van spoed vlakke wat werklik verander versoeke plus Ultra groep bespreking.
+ChatGPT-stilte diepte en snelheidbestuur ingebou in die DeepSeek Harness modelkeuzes. Aangepas vanaf Microqian2th/dsh-codex-effort-slider (MIT), met behoud van sy redeneerskal en DOM-brug, maar met verskille in snelheidsniveaus wat daadwerksaam veranderinge aan vrae veroorsaak en Ultra-groepbesprekings.
 
 ## Kenmerke
 
-- Rede skakelaar weerspieël die amptelike spyskaart se rede. pogings tel en standaard inspanning; geen inspuiting wanneer die model ontbreek redenering (mislukte oop)
-- Vier werklike spoedvlakke: Standard, Fast (een poging laer + gereedskap herinneringe), Super Fast (laaste poging + gereedskap beperk tot skryf / web_search / web_fetch), Ultra (groepbespreking)
-- Sedert weergawe 1.10 dwing Ultra groepsbespreking: Leierskap ken rolle toe → lede antwoord in parallel → huidige model sintetiseer; lid se sienings bly in opvoubare redenasie
-- Basiese inspanning voorkom ratcheting; handmatige skuifdrag stel spoed terug na Standard; gebrekkige lede word vervang en afkoel-getraceer, met fallback na die amptelike stroom
+- Die redeneerskala spieël die aantal redeneerings.efforts en defaultEffort van die offisiële menu; geen inplasing as model redeneeringsondersteun nie (val op mislukking)
+- Vier werklike snelheidsniveaus: Standaard, Snel (één effort laagere + hulpmiddelherinneringe), Super Snel (laagste effort + hulpmiddels beperk tot skryf/web_search/web_fetch), Ultra (groepbespreking)
+- Sinds v1.10 is Ultra verplicht om groepbesprekings te hou: Leier toewys rolle → lede antwoord parallel → huidige model versamel; ledebesprekingsbalks bly in kollapsibele redeneer
+- Baseline-effort voorkom ratcheting; handmatige skaalverplasing herstel snelheid na Standaard; mislukte lede word vervang en koeltyd gevolg, met valt terug na die offisiële stroom
 
 ## Vinnige begin
 
-Installeer `dsh-think-speed` van die DSH plugin paneel of `dsh plugin --profile desktop add dsh-think-speed`.
-Maak 'n model-menu oop om die skuifknoppie en snelheidsreël te sien; stel Ultra grootte/presisie op onder sybalk Meer → Groepbespreking.
-Die vrye gevolgtrekking baan vereis plaaslike Bun op Windows (`~/.bun/bin/bun.exe`), sonder die herlaai van DSH.
+Installeer `dsh-think-speed` vanaf die DSH pluginpaneel of `dsh plugin --profile desktop add dsh-think-speed`.
+Oop ‘n modelmenu met redesvermogen om die skaal en spoedreeks te sien; konfigureer Ultra grootte/nuutheid onder sidebar Meer → Groepbespreking.
+Die gratis inferenselane vereis lokaal Bun op Windows (`~/.bun/bin/bun.exe`), sonder herstart van DSH.
 
 ## Vereistes
 
-DeepSeek Harness lessenaar en 'n model ondersteunende redenasie pogings; plaaslike Bun opsioneel vir gratis lid lane.
+DeepSeek Harness desktop en ‘n model wat redesvermogen ondersteun; lokaal Bun is optioneel vir die gratis lidlane.
 
 ## Notas
 
-- Spoed seleksie stuur nie OpenAI service_tier (die DSH adapter het nie so 'n veld); Super Fast beperk gereedskap, dus skakel terug vir lêer lees of dop opdragte.
-- Aangepas uit Microqian2th/dsh-codex-effort-slider (MIT).
+- Spoedkeuze stuur nie OpenAI service_tier (die DSH adapter het geen veld soos dit nie); Super Snel beperk tools, dus keer terug vir bestelle lees of skelsbevels.
+- Aangepas van Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisensie en krediete
 
-[MIT](../../../LICENSE); stroomop Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); die oorspronglike Microqian2th/dsh-codex-effort-slider is MIT.
 
 ---
 

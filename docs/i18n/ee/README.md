@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Susuɖeɖe & Speed Controls for DSH
+# dsh-think-speed ⁇ Nuŋububu Kple Ʋu ƒe Kɔmpiutawo na DSH
 
-ChatGPT-mɔ̃ si me wobuna be yewoate ŋu awɔ nu ɖe dɔmenyo kple mɔ̃ dzi la ƒe ŋusẽkpɔɖeamedziwo le DeepSeek Harness ƒe kpɔɖeŋufɔla la me tẽ. Wowɔ wo tso Microqian2th/dsh-codex-effort-slider (MIT) me, eye woléa susuɖemɔ̃a kple DOM-tsoƒe la me ɖe asi hedzɔa mɔ̃ dziƒonu siwo trɔna ŋutɔŋutɔ kple Ultra ƒuƒoƒo me numedzodzrowo la ɖe asi.
+ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Etrɔ tso Microqian2th/dsh-codex-effort-slider (MIT), eye eƒe reasoning slider kple DOM bridge kpɔtɔ li, evɔ tsɔtsimɔ ƒe towo si trɔa nyawo ŋutɔŋutɔ kpakple Ultra ƒuƒoƒo me dzeɖoɖo hã le eme.
 
 ## Nɔnɔmeawo
 
-- Susuɖodzia ƒe dzedzeme ɖea alesi woɖoa nu me le numekukua me fiana.Tsɔdzedzewo nɔa xexlẽme eye wometea ŋu wɔa nu oTsɔdzedzea; womezãa nu siwo me susu mele o (meka ɖe edzi o)
-- Dzɔdzɔmeɖeanyi ene: Tameɖoɖo, Ʋuʋã (dzidodo ɖeka le sue wu + dɔwɔnu siwo dzi woɖoa ŋkui), Super Vũ (dzidede ʋɛ wu + dɔwɔnuwo si ŋu woaƒo asa na ŋlɔ/dɔdrɔ̃/tameɖeɖe) kple Ultra (haƒoƒo me numedzodzro)
-- Esi v1.10 Ultra de dzi ƒo na ƒuƒoƒo me numedzodzrowo ta: Kplɔlaa naa dɔdeasiwo → ame siwo ɖoa ŋu le ɣeyiɣi ɖeka me → nuɖoanyi si li fifia la ƒoa ƒu; ame siwo kpɔa gome le nuwɔna sia me nɔa susu nyui aɖe me
-- Ne wowɔ ɖoɖo ɖe nu siwo le edzi yim la ŋu la, woɖea mɔ na nu siwo le eme be woagate ŋu awɔ dɔ o.
+- Nuŋububu ƒe ʋuʋu le nuŋububu si le menu la me. agbagbadzedzewo xlẽna eye woɖenɛ koŋEffect; wometsɔa nuŋɔŋlɔa dea eme ne nuŋububua mele nɔnɔmetata me o (fail-open)
+- Nudzɔdzɔ ene li: Standard, Fast (dada ɖeka dzi kpɔtɔ + dɔwɔnu ƒe ŋkuɖodzinyawo), Super Fast (dadaa dzi ɖe kpɔtɔ + dɔwɔnuwo ƒe ŋɔŋlɔ/web_search/web_fetch), Ultra (ha me dzeɖoɖo)
+- Tso esime v1.10 Ultra te gbe ɖe ƒuƒoƒo me numedzodzro dzi: Kplɔla dea dɔwo asi na → hameviwo ɖoa nya ŋu le ɖekawɔwɔ me → Egbegbe model synthesizes; hameviwo ƒe nukpɔsusuwo nɔa nuŋububu si woate ŋu atrɔ asi le me
+- Kpekpeme si le teƒeteƒewo xea mɔ na tsotso; asiɖenu ƒe ʋeʋẽ nana wotrɔna zua Standard; woɖɔa akpa siwo gblẽ la ɖo eye wodzea mɔ to cooldown dzi, eye wogbugbɔna yia ɖoɖo si li la dzi
 
 ## Dze egɔme kaba
 
-Tsɔ `dsh-think-speed` ɖo ɖe DSH plugin panel alo `dsh plugin --profile desktop add dsh-think-speed` dzi.
-Ʋu nuŋububu ƒe kpɔɖeŋumenu aɖe be nàkpɔ dzodzoɖenua kple du si me wotɔna ɖo; wɔ ɖoɖo ɖe Ultra lolome/dɔdzenuwo ŋu le axaɖegbe More → Ƒomewo Ƒe Dzeɖoɖo te.
-Free inference lane hiã local Bun le Windows dzi (`~/.bun/bin/bun.exe`), evɔ megadze DSH gɔme o.
+Dzra `dsh-think-speed` ɖo tso DSH plugin panel alo `dsh plugin --profile desktop add dsh-think-speed`.
+Ʋu nuŋububu ƒe ɖoɖowɔɖi si le mɔ̃a dzi be nàkpɔ slider kple speed row; ɖo Ultra size/precision ɖe akpa dzi More → Group Discussion.
+Free inference lane hiã local Bun le Windows dzi (`~/.bun/bin/bun.exe`), eye mehiã be woaɖo DSH gɔme o.
 
 ## Ele be woawɔ nu
 
-DeepSeek Harness dɔtakpɔ kple kpɔɖeŋu aɖe si kpena ɖe susuwo ŋu; Bun-bɔa le afi ma nye nu si wolɔ̃na be woawɔ na ame siwo le ablɔɖe me.
+DeepSeek Harness dɔwɔƒegã kple model si kpe ɖe tamebubu ƒe agbagbadzedzewo ŋu; Local Bun le tiatiawɔƒe hena hadomevi siwo le ablɔɖe me.
 
 ## Ŋɔŋlɔwo
 
-- Dzɔdzɔmeŋusẽti ƒe tiatia meɖoa OpenAI service_tier (DSH adapter la meɖea mɔ alea o); Super Fast tsia dɔwɔnuwo dzi, eya ta trɔna ɖe megbe ne wole nuŋlɔɖi xlẽm alo le gbeɖegbeƒãɖeɖe wɔm.
-- Wotsɔ ɖe asi le Microqian2th/dsh-codex-effort-slider (MIT) ŋu.
+- Speed tiatia meɖoa OpenAI service_tier o (DSH adapter la mele teƒe sia o); Super Fast xea mɔ na dɔwɔnuwo, eyata trɔ yi megbe le file xexlẽ alo shell ƒe sededewo ŋu.
+- Etrɔ tso Microqian2th/dsh-codex-effort-slider (MIT) me.
 
 ## Mɔɖeɖe & Gaɖenɔnɔ
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider si le ŋgɔ gbɔna nye MIT.
+[MIT](../../../LICENSE); si tso Microqian2th/dsh-codex-effort-slider gbɔ la nye MIT.
 
 ---
 

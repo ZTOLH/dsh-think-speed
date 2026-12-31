@@ -2,33 +2,33 @@
 
 # dsh-think-speed ⁇ Raasoning & Speed Controls ngir DSH
 
-Xalaat yu xóot ak yu gaaw yi ci ni ChatGPT, ñu ngi ko dugal ci DeepSeek Harness model picker.
+Jëfandikoo nañu ko ci Microqian2th/dsh-codex-effort-slider (MIT), di sàmm ay njàqareem ak DOM bridge te yokk nijaay yu gaaw yuy soppi laaj yi, booleek waxtaane bu Ultra bi.
 
 ## Xët yi ci wàll gi
 
-- Sëriñ bi di ko seetal, mooy wone li mu gis ci menu bi.
-- ñeenti wàll yu dëgër: Standard, Fast ( benn jéem-néeg bu gën a néew + ay fàttali tool), Super Fast ( jéem-náeg bu gën àttan + ay jumtukaay yu ñu tëral/web_search/web_fetch), Ultra (xalaat ci mbooloom)
-- Ci wàllu v1.10 Ultra, dañ koo jëlee ci waxtaan wu am solo: Njiitu jëfandikukat yi di jox ay roy → bokk yi di tontu ci benn yoon → modil bi ñu nekkal di jële ay xalaat yu mu mën a soppi
-- Jëfandikoo njàqare bi ngir bañ a tàggat; jëfekaay bu ñu def ci loxo bi dafay delloosi taxawaay bi ci Standard; ay cér yuy defeet dañuy soppi ak di topple, te am na lu ñuy jëfandikoo ci wàllu mbëj
+- Jëfandikukat:Rasoning slider mirrors the official menu's reasoning.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
+- ñeenti taxawaay yu dëgër: Standard, Fast (ñenn jéem-néeg bu gën a néew + ay fàttali tool), Super Fast (ñépp jéem-náeg + ay jumtukaay yu am solo ci bind/web_search/web_fetch), Ultra (xalaat ci mbooloo)
+- Li dale ci v1.10 Ultra dafay sàkku ay waxtaan yu am solo ci mbootaayu jëfandikukat yi: Sëriñ bi dafay joxe ay wàll → ñi bokk ci mbootaay mi di tontu ci lu ànd ak moom → modil bu mu nekk di dajale; xalaat yi bokk ci mboot mi di sax ci xalaat bu ñu mën a soppi
+- Jëfekaay bu njëkk bi dafay bañ a rëy; jëfekaay bu ñuul bi defal ko ci tànneef yi, dina delloo taxawaay bi Standard; jëfekaayi yu mucc yi dañu koy soppi ak di leen topp ci cool-down, te ñu mën a delluwaat ci yoon wi
 
 ## Jëfandikukat bu mucc
 
-Jëfandikoo `dsh-think-speed` ci panel bi DSH di ko boole walla `dsh plugin --profile desktop add dsh-think-speed`.
-Jëfandikoo ab menu bu am solo ngir gis ay coow ak taxawaay; def Ultra size/precision ci wàllug sidebar bi More → Group Discussion.
-Wàll wi ñu mën a tekki soxla na Bun bu nekk ci Windows (`~/.bun/bin/bun.exe`), te du ko soppi DSH.
+Jëfandikoo `dsh-think-speed` ci panel plug-in DSH walla `dsh plugin --profile desktop add dsh-think-speed`.
+Jëfandikoo ab menu bu ñuy wax model ngir gis slider bi ak xët wi di speed; boole Ultra size/precision ci sidebar bi More → Group Discussion.
+Jëfandikukat bii di Free Inference lane dafa soxla Bun bu nekk ci Windows (`~/.bun/bin/bun.exe`), te bañ a soppi DSH.
 
 ## Yëfandikukat yi
 
-DeepSeek Harness desktop ak ab misaal buy dimbali jéem-néeg yi; local Bun bu ñu mën a tànn ngir jëfandikukat yu amul njariñ.
+DeepSeek Harness desktop ak ab misaal buy dimbali jéem-jéem yi; local Bun mu ngi ci tànneef ngir jëfandikukat bu ñuul.
 
 ## Xët yi ci wàll gi
 
-- Njiitu tànneef du yónnee service_tier ci OpenAI (adapteer DSH amul ab àll); Super Fast daal di dimbale ay jumtukaay, kon soppiwaat ca gannaaw ngir jàngu fayil walla ndigal yuy def.
+- Njiitu tànneef du yónnee OpenAI service_tier (adapteur DSH amul benn wàll); Super Fast dafay dimbale ay jumtukaay, kon soppiwaat ci lees di jàngal fayil yi walla ndigal yi.
 - Jëfandikoo nañu ko ci Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisans ak cox-cox
 
-[MIT]{\displaystyle {ZTP} }); lu jiitu Microqian2th/dsh-codex-effort-slider mooy MIT.
+[MIT](../../../LICENSE); ba ca kanam Microqian2th/dsh-codex-effort-slider mooy MIT.
 
 ---
 
