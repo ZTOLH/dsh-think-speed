@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Razumevanje in krmiljenje hitrosti za DSH
+# dsh-think-speed — Nastavitve razmišljanja in hitrosti za DSH
 
-Poglavitne globine razmišljanja in hitrosti v stilu ChatGPT, nameščene neposredno v DeepSeek Harness modelni izbiralnik.
+Nastavitve globine in hitrosti razmišljanja v stilu ChatGPT vključene neposredno v izbor modela DeepSeek Harness. Povezana s Microqian2th/dsh-codex-effort-slider (MIT), ohranja razmišljanje glasovnika in DOM vezavo, vendar dodaja ravni hitrosti, ki resno spremembo zahtevev, ter skupino Ultra za razpravo.
 
 ## Značilnosti
 
-- Vklopnik razlogi odseva razloge uradnega menija. prizadevanja štejejo in privzeto prizadevanje; ni vbrizgavanja, če model nima utemeljitve (neodprto)
-- Štirje realni nivoji hitrosti: Standard, Fast (en napor manj + opomniki orodja), Super Fast (najmanjši napor + orodja omejena na pisanje/web_search/web_fetch), Ultra (skupinska razprava)
-- Od različice 1.10 Ultra uveljavlja skupinsko razpravo: vodja dodeli vloge → člani odgovarjajo vzporedno → trenutni model sintetizira; pogledi članov ostanejo v sklopljivem razmišljanju
-- Izhodiščna moč preprečuje krčenje; ročna drsnost drsnika ponovno nastavi hitrost na standardno; okvarjeni elementi se zamenjajo in sledijo za hlajenje, s pripravo na uradni tok
+- Glavni glasovnik razmišljanja sledi številu razmišljanja v oficialnem meniju (reasoning.efforts) in defaultEffort; ne vstavlja, če model ne podpira razmišljanja (neuspešno odprto).
+- Četrti resni ravni hitrosti: Standard, Hitro (en krat višji nivo + opombe o orodjih), Super Hitro (najnižji nivo + orodja omejena na pisati/web_search/web_fetch), Ultra (skupna razprava).
+- Od v1.10 je Ultra zahteval skupno razpravo: Vodilni določi vsebine → članovi odgovarjajo paralelno → trenutni model združuje; pogledi članov ostanejo v zaviranih razmišljanjih.
+- Osnovni nivo razmišljanja preprečuje napredovanje; ročno premikanje glasovnika ponovno nastavi hitrost na Standard; neuspešni članovi so zamenjani in sledijo vremenskih intervalov, s prednostjo priključenega tokovnega protoka.
 
 ## Hitro začetek
 
-Namestite `dsh-think-speed` iz plošče dodatkov DSH ali `dsh plugin --profile desktop add dsh-think-speed`.
-Odprite meni modela, ki je sposoben razmišljanja, da si ogledate drsnik in vrstico hitrosti; nastavite Ultra velikost / natančnost v stranski vrstici Več → Skupinska razprava.
-Brezplačna inferenca potrebuje lokalno Bun na Windows (`~/.bun/bin/bun.exe`), brez ponovne zagona DSH.
+Namestite `dsh-think-speed` iz panela dodatkov DSH ali `dsh plugin --profile desktop add dsh-think-speed`.
+Odpri meni z modelom, ki ima sposobnost razmišljanja, da vidite glavni glasnik in vrstico hitrosti; nastavite velikost/preciznost Ultra v meniju "Povezava → Skupina razmišljanja".
+Bezplačna pot za razmišljanje zahteva lokalno Bun na Windowsu (`~/.bun/bin/bun.exe`), brez ponovnega starta DSH.
 
 ## Zahteve
 
-DeepSeek Harness namizje in model, ki podpira prizadevanja za razmišljanje; lokalni Bun izbirno za brezplačno člansko stezo.
+DeepSeek Harness za računalnik in model, ki podpira razmišljanje; lokalni Bun je nepotreben za pot bezplačne članstva.
 
 ## Opombe
 
-- Izbira hitrosti ne pošlje OpenAI service_tier (DSH adapter nima takega polja); Super Fast omejuje orodja, zato preklopite nazaj za branje datotek ali ukaze lupine.
-- Prilagoditev iz Microqian2th/dsh-codex-effort-slider (MIT).
+- Izbor hitrosti ne pošilja OpenAI service_tier (adapter DSH ne ima takve polje); Super Fast omejuje orodja, zato se vrnite za branje datotek ali izvedbe komand.
+- Pridobljeno iz Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licenca in krediti
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je MIT.
+[MIT](../../../LICENSE); izvorno Microqian2th/dsh-codex-effort-slider je pod MIT licenco.
 
 ---
 

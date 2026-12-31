@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Razonament i controls de velocitat per a DSH
+# dsh-think-speed — Controls de raonament i velocitat per a DSH
 
-Controls de profunditat i velocitat de pensament d'estil ChatGPT incorporats directament en el selector de models DeepSeek Harness. Adaptat des del Microqian2th / dsh-codex-effort-slider (MIT), mantint el seu slider de racionalització i pont DOM mentre s'afegeixen nivells de velocitat que realment canvien les sol·licituds més la discussió grup Ultra.
+Controls de profunditat i velocitat de pensament en estil ChatGPT integrats directament al selector de model del DeepSeek Harness. Adaptat de Microqian2th/dsh-codex-effort-slider (MIT), manté el seu controlador de raonament i el pont DOM, afegeix nivells de velocitat que realment canven les sol·licituds més un grup de discusió Ultra.
 
 ## Característiques
 
-- El slider de raons reflecteix el raonsament del menú oficial. els esforços contaran i es fa a la prova d'impuls; no hi ha injecció quan el model no té raons (no s'obre)
-- Quatre nivells de velocitat reals: Standard, Fast (un esforç inferior + recordatori d'eines), Super Fast (most effort + tools restringit a escriure/web_search/web_fetch), Ultra (discussió en grup)
-- Des de la versió 1.10 Ultra enforça el discurs grup: Lead assigna rols → els membres responden en paral·lel → el model actual sintetiza; les opinions dels membres es mantenen en un raonsament collapsible
-- L'esforç de la línia de base impedeix el ratcheting; el arrastre manual restabeleix la velocitat a Standard; els membres fallits són substituïts i es refregiten, amb un retorn al flux oficial
+- El controlador de raonament reflecteix el nombre de comptes de raonament.efforts i defaultEffort del menú oficial; no s'injecta quan el model no té raonament (funcionament per defecte).
+- Quatre nivells reals de velocitat: Estàndard, Ràpid (un nivell d'esforç més baix + recordatoris de eines), Molt ràpid (esforç més baix + eines limitades a escriure/web_search/web_fetch), Ultra (discusió en grup).
+- Des de la versió v1.10, l'Ultra obliga a una discusió en grup: el lider assigna roles → els membres responden en paral·lel → el model actual sintetitza; les vises dels membres es mantenen dins del raonament collapsible.
+- L'esforç de base impedeix el ratcheting; un desplaçament manual del controlador resetea la velocitat a Estàndard; els membres que fallin són substituïts i es segueixen amb un sistema de refresc, amb una opció de tornar al flux oficial.
 
 ## Un començament ràpid
 
-Installa `dsh-think-speed` des del panel de plugins DSH o `dsh plugin --profile desktop add dsh-think-speed`.
-Obre un menú de models capaços de racionalització per veure el slider i la fila de velocitat; configureu mida/precisió Ultra sota la barra lateral Més → Discussió en grup.
-El cors de inferència lliure necessita Bun local en Windows (`~/.bun/bin/bun.exe`), sense reiniciar DSH.
+Instal·leu `dsh-think-speed` des del panel de plugins de DSH o `dsh plugin --profile desktop add dsh-think-speed`.
+Obre un menú de model amb capacitat de raonament per veure el deslitzador i la fila de velocitat; configura la mida o precisió Ultra a través de "Més → Grup de discussió" al costat.
+La línia d'inferència gratuïta necessita Bun local en Windows (`~/.bun/bin/bun.exe`), sense reiniciar DSH.
 
 ## Requisits
 
-DeepSeek Harness escritori i un model que dóna suport als esforços de raonsament; local Bun opcional per a la banda dels membres lliure.
+DeepSeek Harness per a desktop i un model que suporti esforços de raonament; Bun local opcional per a la línia gratuïta del membre.
 
 ## Notes
 
-- La selecció de velocitat no envia OpenAI service_tier (l'adapter DSH no té aquest camp); Super Fast restringeix les eines, així que tornem a canviar per llegir arxius o comandos de shell.
-- Adaptat a partir de Microqian2th/dsh-codex-effort-slider (MIT).
+- La selecció de velocitat no envia el service_tier d'OpenAI (l'adaptador DSH no té aquest camp); Super Fast restringeix les eines, per tant, canvia per llegir fitxers o executar ordres de shell.
+- Adaptat de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licència i crèdits
 
-[MIT](../../../LICENSE); en alta afluència Microqian2th/dsh-codex-effort-slider és MIT.
+[MIT](../../../LICENSE); l'origen Microqian2th/dsh-codex-effort-slider és MIT.
 
 ---
 

@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Verstandung & Geschwindegkeetskontrollen fir DSH
+# dsh-think-speed — Rechneverschäffnëng & Geschwindegkeitskontroll fir DSH
 
-ChatGPT-Stil Denken Doudheet a Geschwindegkeet Kontrollen direkt an der DeepSeek Harness Modell Picker integréiert. Adaptéiert aus Microqian2th / dsh-codex-Effort-slider (MIT), halen hir Argumentatioun Slider an DOM Bréck während et Geschwindegsniveauen addéiert déi wierklech Ufroen änneren plus Ultra Grupp Diskussioun.
+ChatGPT-stilleg Rechneverschäffnëngs- an Geschwindegkeitskontroll, direkt in der DeepSeek Harness Modellwëll. Aangepasst vun Microqian2th/dsh-codex-effort-slider (MIT), mat der Rechneverschäffnëngs-Slider an DOM Bridge, wärend Geschwindegkeitsniveaus, déi e Wäschter verändern, an Ultra-Gruppendiskussion hinzugefügt ginn.
 
 ## Features
 
-- Den Argumentationsslide spiegelt d'Rasonation vum offiziellen Menü.Aufgaben ugesinn an default Effort; keng Injektioun wann de Modell net zum Argumentatiounsprozess (Fall-open)
-- Véier real Geschwindegkeetsniveauen: Standard, Fast (eng Effort méi niddreg + Erënnerungen un Tools), Super Fast (méi niddreg Effort + Tools limitéiert op Schreiwen/Web_Search/web_Fetch), Ultra (Gruppdiskussioun)
-- Zënter v1.10 Ultra d'Gruppdiskussioun ausdréckt: Lead allokéiert Rollen → Memberen äntwerten parallel → aktuell Modell synthetiséiert; Members Siicht bleift an kollapsiblen Argumentatioun
-- Basis-Aufwand verhënnert Rattcheting; manuell Schleifschleier Draag-Ressets Geschwindegkeet op Standard; gescheitert Membere ginn ersat an ofkohlen-down-Track, mat Rückgang zum offiziellen Stream
+- D'Rechneverschäffnëngs-Slider spëlt d'Zähler vun der officiellen Menü "reasoning.efforts" an "defaultEffort"; kee Injektion, wann d'Modell Rechneverschäffnëngen lack (fail-open)
+- Vier echte Geschwindegkeitsniveaus: Standard, Schnell (ein Niveau nieder + Werkzeuge-Reminders), Super Schnell (niedrigste Verschäffnëng + Werkzeuge beschränkt op Schreiben/web_search/web_fetch), Ultra (Gruppendiskussion)
+- Säit v1.10: Ultra erzëngt Gruppendiskussion: Lead weist Rëll zu → Mitglieder antwéieren parallele → aktuell Modell sinnert; Mitgliedsersehungen bleiwen in der kollapsiblen Rechneverschäffnëng
+- Baseline Verschäffnëng verhinderet Ratcheting; manueler Slider-Dräi resetzt Geschwindegkeitsniveau zu Standard; fehlende Mitglieder sinn ersetz, koult-geprüft, mat Fallback an der officiellen Stream
 
 ## Schnell Start
 
-Installéiert `dsh-think-speed` aus dem DSH Plugin Panel oder `dsh plugin --profile desktop add dsh-think-speed`.
-Maacht e Modellmenü op, dat fir den Schleifschalter an d'Geschwindegkeet ze gesinn ass; konfiguréiert Ultra Gréisst/Genauegkeet ënner der Säitbalk Méi → Gruppendiskussioun.
-D'Liicht fir fräi Schlëssel muss lokal Bun op Windows (`~/.bun/bin/bun.exe`) hunn, ouni DSH nei ze starten.
+Installéiert `dsh-think-speed` vun der DSH Pluginpanel oder `dsh plugin --profile desktop add dsh-think-speed`.
+Öffne e Model-Menu mat Rechne-Vermögen, fir d'Gliderei an d'Geschwënnegszeile ze sehe; kënscht Ultra Gréisse/Präzision an der Sidebar "More → Group Discussion".
+D'kéier Inferenzstrecke braucht lokal Bun an Windows (`~/.bun/bin/bun.exe`), wéi d'DSH net neie gestart gëtt.
 
 ## D'Erfuerderunge
 
-DeepSeek Harness Desktop an e Modell fir Argumentatiounsaarbechten ze ënnerstëtzen; lokal Bun optional fir gratis Member Lane.
+DeepSeek Harness Desktop an e Model wat Rechne-Vermögen supportéiert; lokal Bun ass optional fir d'kéier Mitgliedstrecke.
 
 ## Notzen
 
-- Geschwindegkeetsselektioun schéckt net OpenAI service_tier (den DSH Adapter huet kee sou Feld); Super Fast beschränkt Tools, also schalt zréck fir Datei Liesen oder Shell Kommandos.
-- Adaptéiert aus Microqian2th/dsh-codex-effort-slider (MIT).
+- D'Geschwënnegsselection sendt kee OpenAI service_tier (d'DSH-Adapter huet d'Field net); Super Fast beschränkt d'Wëssenschaft, d'Wäert fir File-Lesungen oder Shell-Befehle wäert d'Geschwënnegszeile wäert.
+- Adaptéiert vun Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lizenz & Kreditt
 
-[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-effort-slider ass MIT.
+[MIT](../../../LICENSE); d'Ursprung vun Microqian2th/dsh-codex-effort-slider ass MIT.
 
 ---
 

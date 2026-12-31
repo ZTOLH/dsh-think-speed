@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-Pensatzeko abiadura ⁇ Arrazoibideak eta Abiadura Kontrolak
+# dsh-think-speed — DSHren "reasoning" eta "speed" kontrolak
 
-ChatGPT-estiloan pentsamendu sakontasuna eta abiadura kontrolak DeepSeek Harness ereduaren hautaketagailuan zuzenean txertatuta. Microqian2th/dsh-codex-effort-sliderretik (MIT) egokituta, arrazoimendua mugitzeko sliderra eta DOM zubiak mantentzen dituzten bitartean abiadura mailak gehitzen dituzte benetan eskaerak aldatzen dituztenak gehi Ultra taldekako eztabaida.
+ChatGPT-estilako "thinking depth" eta "speed" kontrolak, DeepSeek Harness modeloaren aukeratze menuan egiten dira. Microqian2th/dsh-codex-effort-slider (MIT) bidez sortua da, "reasoning slider" eta DOM bridge mantentzen du, baina "speed levels" gehiago gehitzen ditu, eta "Ultra group discussion" ere.
 
 ## Berezitasunak
 
-- Arrazoibide lerroak menua ofizialaren arrazoibidea islatu du. ahaleginak kontatu eta huts egin da Ahalegin; ereduak arrazoibiderik ez badu, ez dago injekziorik (ez da irekita)
-- Lau abiadura-maila erreal: Standard, Fast (esfortzu bat gutxiago + tresna gogorarazpenak), Super Fast (espertza txikiagoa + idatzi/web_search/web_fetch mugatuta dauden tresnak), Ultra (talde-diskusioa)
-- Ultra-k talde-diskusioa indartzen duenez: liderrak rolak ematen ditu → kideek paraleloan erantzuten dute → egungo eredua sintetizatzen da; kideen ikuspegiak arrazoibide kolapsagarrian geratzen dira
-- Oinarrizko saiakera ez da errotatze bat; eskuzko mugikorra mugitzeko abiadura berreskuratzen da Standarderaino.
+- "Reasoning slider" erabiltzailearen menurako "reasoning.efforts" edo "defaultEffort" balioa egiten du; modeloa ez du "reasoning" ondo egingo baldin bada (fail-open).
+- Zerrendan zehaztutako lau "speed level": Standard, Fast (erabiltzailearen "effort" bat gutxiago + tool reminder), Super Fast (gutxienez "effort" + toolak ez dute esku egiten, web_search/web_fetch), Ultra (group discussion).
+- v1.10 batean, Ultra "group discussion" egiten du: Lead zerbait erabiltzailea sortu → besteak paralelak erantzun → modeloa sinergia egiten du; erabiltzaileen ikuspenak ez dira zehaztutako "reasoning" bidez.
+- Baseline effort ez du ratcheting-ekin; manualeko sliderren zatia "Standard" balioa aldatzen du; huts dagoen erabiltzaileak aldatu eta "cooldown" aztertuta, ordezkatuz "official stream" bidez.
 
 ## Azkar hasi
 
-Instalatu `dsh-think-speed` DSH plugin panel edo `dsh plugin --profile desktop add dsh-think-speed`-tik.
-Ireki eredu-menua arrazoibideak egiteko, irristakorra eta abiadura lerroa ikusteko. Konfiguratzeko Ultra tamaina/prezientzia albo-panelean Gehiago → Talde-eztabaida.
-Irudiketa librearen bidea behar da Windows-eko Local Bun (`~/.bun/bin/bun.exe`), DSH birraikitzeari utzi gabe.
+DSH plugin panela edo `dsh plugin --profile desktop add dsh-think-speed` bidez `dsh-think-speed` instalatu.
+Zerbitzua egiten duen modeloa erabili, zuzenean zehaztutako slider eta azalpena ikusteko; Ultra tamaina/ingurumena konfiguratu sidebarren "Hautatu" → "Gertaera Zerbitzua" bidez.
+Liburua egiten duen zerbitzua Windowsetan Bun lokalak behar du (`~/.bun/bin/bun.exe`), DSH ezin da bereziki aldatu.
 
 ## Beharrezkoak
 
-DeepSeek Harness mahaigaia eta arrazoizko ahaleginak laguntzen dituen eredu bat; bertako Bun aukerako kide doako bidearen aldean.
+DeepSeek Harness desktop eta modeloa egiten duen azalpena; liburua egiteko zerbaita, Bun lokalak behar ez dago.
 
 ## Oharrak
 
-- Abiadura aukeraketa ez du OpenAI service_tier bidaltzen (DSH eraldagailuak ez du horrelako eremu bat); Super Fast tresna mugatzen ditu, beraz, itzuli fitxategi irakurketarako edo shell aginduetarako.
-- Microqian2th/dsh-codex-effort-sliderretik egokitu da.
+- Herrerik ez duen OpenAI service_tier (DSH adaptatzaileak hau ez daukazu); Super Fast eskuak zehaztuta dago, hauen ondoren fitxategiak edo shell komandoak erabili behar ditu.
+- Microqian2th/dsh-codex-effort-slider (MIT) deskonposatua da.
 
 ## Lizentzia eta kredituak
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-esfortzu-slidea MIT da.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider ezberdina MIT da.
 
 ---
 
