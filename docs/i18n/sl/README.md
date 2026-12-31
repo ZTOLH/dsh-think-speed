@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Razumenje in nadzor hitrosti za DSH
+# dsh-think-speed ⁇ Razumevanje in krmiljenje hitrosti za DSH
 
-Kontroli globine in hitrosti v ChatGPT-u so neposredno vgrajeni v izbiralnik modela DeepSeek Harness.
+Poglavitne globine razmišljanja in hitrosti v stilu ChatGPT, nameščene neposredno v DeepSeek Harness modelni izbiralnik.
 
 ## Značilnosti
 
-- Pritiskač razločitve odraža razločevanje uradnega menija.Spremnje se štejejo in neustane
-- Štiri realne hitrostne ravni: Standard, Fast (en napor manj + pripomočki na orodje), Super Fast (najmanjši napor + orodja omejeni za pisanje/web_search/web_fetch), Ultra (grupna razprava)
-- Odkar v 1.10 Ultra uveljavlja skupinsko razpravo: vodilni dodeli vloge → člani odgovarjajo vzporedno → sedanji model sintetizira; članovi pogledi ostanejo v zložljivo razlogi
-- Izhodišče je v skladu z odstavkom 1 (d) člena 2 Uredbe (EU) št. 1303/2013.
+- Vklopnik razlogi odseva razloge uradnega menija. prizadevanja štejejo in privzeto prizadevanje; ni vbrizgavanja, če model nima utemeljitve (neodprto)
+- Štirje realni nivoji hitrosti: Standard, Fast (en napor manj + opomniki orodja), Super Fast (najmanjši napor + orodja omejena na pisanje/web_search/web_fetch), Ultra (skupinska razprava)
+- Od različice 1.10 Ultra uveljavlja skupinsko razpravo: vodja dodeli vloge → člani odgovarjajo vzporedno → trenutni model sintetizira; pogledi članov ostanejo v sklopljivem razmišljanju
+- Izhodiščna moč preprečuje krčenje; ročna drsnost drsnika ponovno nastavi hitrost na standardno; okvarjeni elementi se zamenjajo in sledijo za hlajenje, s pripravo na uradni tok
 
 ## Hitro začetek
 
-Vstavite `dsh-think-speed` iz plošče vklopnikov DSH ali `dsh plugin --profile desktop add dsh-think-speed`.
-Odpri menije modelov, ki omogočajo razlago, da si ogledate slezalnik in vrstica hitrosti; nastavite ultra velikost/precision v stranski vrstici Več → Skupinska pogovor.
-V okviru prostosti za inferenco je potrebno lokalno Bun na Windows (`~/.bun/bin/bun.exe`), brez ponovne zagon DSH.
+Namestite `dsh-think-speed` iz plošče dodatkov DSH ali `dsh plugin --profile desktop add dsh-think-speed`.
+Odprite meni modela, ki je sposoben razmišljanja, da si ogledate drsnik in vrstico hitrosti; nastavite Ultra velikost / natančnost v stranski vrstici Več → Skupinska razprava.
+Brezplačna inferenca potrebuje lokalno Bun na Windows (`~/.bun/bin/bun.exe`), brez ponovne zagona DSH.
 
 ## Zahteve
 
-DeepSeek Harness namizni računalnik in model, ki podpira razloge; lokalna Bun je opcionalna za brezplačno pot članov.
+DeepSeek Harness namizje in model, ki podpira prizadevanja za razmišljanje; lokalni Bun izbirno za brezplačno člansko stezo.
 
 ## Opombe
 
-- Izbira hitrosti ne pošilja OpenAI service_tier (adapter DSH nima takšnega polja); Super Fast omejuje orodje, zato se za branje datoteke ali zapovedi shella vrnite nazaj.
-- Prilagodili so ga iz Microqian2th/dsh-codex-effort-slider (MIT).
+- Izbira hitrosti ne pošlje OpenAI service_tier (DSH adapter nima takega polja); Super Fast omejuje orodja, zato preklopite nazaj za branje datotek ali ukaze lupine.
+- Prilagoditev iz Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licenca in krediti
 
-[MIT](../../../LICENSE); na vzhodni Microqian2th/dsh-codex-up-slide je MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider je MIT.
 
 ---
 
