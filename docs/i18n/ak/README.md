@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ D.S.H. ho adwene a wɔde di dwuma ne ɛkwan a wɔfa so hwɛ tumi
+# dsh-think-speed ⁇ Reasoning & Speed Controls ma DSH
 
-ChatGPT-style adwene a ɛwɔ akyinnyeɛ mu ne ɛkwan a wɔhwɛ so no yɛ adwuma a wɔde hyɛ DeepSeek Harness model picker no mu tẽẽ. Ɛwɔ Microqian2th/dsh codex-effort-slider (MIT) mu, na ɛde ne nsusuiɛ slider ne DOM bridge di dwuma bere a wɔde ɛkwan a ɛsan sesa mmisa ne Ultra kuw nhyehyeɛ ka ho.
+ChatGPT-style thinking depth ne speed controls a wɔde ahyɛ DeepSeek Harness model picker no mu tẽẽ. Ɛfiri Microqian2th/dsh-codex-effort-slider (MIT) so, na ɛkura ne reasoning slider ne DOM bridge bere a ɔde speed levels ka ho a ɛsakyera asrɛdeɛ ankasa ɛne Ultra kuw nkɔmmɔbɔ.
 
 ## Nneɛma a ɛwɔ hɔ
 
-- Adwene a ɛwɔ slide no mu yɛ mmuaeɛ a ɛwɔ official menu no mu.Aboɔbɔ ne defaultNea ɛwɔ mu yɛ den; sɛ ntease nni nhwɛso no mu a, ɛremma kwan (emfa nnyɛ adwuma)
-- Nnannan a wɔde yɛ ntɛm: Standard, Fast (ahoɔden biako a ɛrebrɛ + adwinnifo a wɔkae wɔn ade), Super Fast (ahobrɛase a ɛrebɔ + nnwinnade a wɔde kyerɛw/web_search/web_fetch) Ultra (mmuaeɛ kuw)
-- Efi v1.10 Ultra hyɛ kuw nhyehyeɛ: Lead de dwuma di dwuma → amanfoɔ bua wɔ akyirikyiri → ɛnnɛ nsusuɔ no twe; amanfoɔ adwene kɔ hɔ wɔ nteaseɛ a ɛtumi yɛ faako
-- Asase so mmɔdenbɔ no siw ratchering kwan; nsaano slider drag resets speed to Standard; failed members are replaced and cooldown-tracked, with fallback to the official stream
+- Reasoning slider mirrors the official menu's reasoning.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
+- Nnan a ɛyɛ den ankasa: Standard, Fast (ɔdwuma biako a ɛboro so + nnwinnade ho nkae), Super Fast (nsaano adwuma a ɛnso) + nnwinnan a wɔde kyerɛw/web_search/web_fetch), Ultra (kuw mu nsusuwho)
+- Efi v1.10 no, Ultra hyɛ kuw mu nsusuwso ho: Ɔkannifo de asɛyɛde ma → emu nnipa nyinaa bua wɔ mmirikatene mu → ɛnnɛ yi gyinapɛn yɛ pɛ; emu nnipa adwene gyina hɔ ma ntease a wotumi twe
+- Baseline effort prevents ratcheting; manual slider drag resets speed to Standard; failed members are substituted and cooldown-tracked, with fallback to the official stream
 
 ## Ahyɛase a Ɛtwa Ntɛm
 
-Fa `dsh-think-speed` si hɔ firi DSH plugin panel anaa `dsh plugin --profile desktop add dsh-think-speed`.
-Ma w'ani nhyehyeɛ ho kwan na wubehu slide ne ɛbere a wɔatwa no; twe mpuntuo/precision wɔ sidebar More → Group Discussion ase.
-Free inference lane no hia local Bun wɔ Windows (`~/.bun/bin/bun.exe`), a ɛnnyɛ DSH reset.
+Fa `dsh-think-speed` firi DSH plugin panel anaa `dsh plugin --profile desktop add dsh-think-speed`.
+Bue mfoni a wotumi susuw nsɛm ho menu na hu slider ne speed row no; twe Ultra size/precision wɔ sidebar hɔ More → Group Discussion.
+Free inference lane hia local Bun wɔ Windows (`~/.bun/bin/bun.exe`), a ɛnni sɛ w'asan ahyɛ DSH ase bio.
 
 ## Nsεm a wɔde di dwuma
 
-DeepSeek Harness desktop ne nhwɛso a ɛboa adwene nhyehyeɛ; local Bun yɛ pɛsɛmenkominya ma free member lane.
+DeepSeek Harness kɔmputa dwumadibea ne mfoni a ɛboa adwempa mu mmɔdenbɔ; Local Bun yɛ nea wɔpaw ma wɔn a wɔn ani gye ho.
 
 ## Nkrataa ahodoɔ a etwa sɛ yɛhyehyɛ
 
-- Twenty-speed selection mmfa OpenAI service_tier (deɛ DSH adapter no nni saa nhyehyeɛ); Super Fast twe mpuntuo, enti kɔsan kɔ fa faelo akenkan anaa shell akwankyerɛ.
-- Wɔtwetwee afiri Microqian2th/dsh-codex-effort-slider (MIT) mu.
+- Speed selection ɛnsoma OpenAI service_tier (DSH adapter no nni afedie a ɛtete saa); Super Fast hyɛ nnwinnade so, enti sesa kɔ akyi ma file reads anaa shell commands.
+- Yԑde ato Microqian2th/dsh-codex-effort-slider (MIT) so.
 
 ## Adwumayɛ ho agyinatuo ne nkontaabu
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider a ɛwɔ atifi fam no yɛ MIT.
+[MIT](../../../LICENSE); wɔ soro hɔ no, Microqian2th/dsh-codex-effort-slider yɛ MIT.
 
 ---
 
