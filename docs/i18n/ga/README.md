@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — Cúlcháilteanna agus cíos ag DSH
 
-Rialaithe doimhneachta agus luas smaointeoireachta ar stíl ChatGPT atá leabaithe go díreach sa roghnaitheoir samhla DeepSeek Harness. Oiriúnaithe ó Microqian2th/dsh-codex-effort-slider (MIT), ag coinneáil a sleamhnán réasúnaíochta agus droichead DOM agus leibhéil luas á chur leis a athraíonn iarratais i ndáiríre chomh maith le plé Ultra grúpa.
+Cúlcháilteanna agus cíos leis an t-éiríochta i gcomharáin chun DSH, agus a bhí ar fáilte de Microqian2th/dsh-codex-effort-slider (MIT), agus a bheith ag an sláinte agus an DOM bridge, agus a bheith ag cíos leis an t-éiríochta agus an t-éad seo.
 
 ## Features
 
-- Léiríonn sleamhnáin réasúnaithe réasúnaíocht an roghchlár oifigiúil. comhaireamh iarrachtaí agus réamhshocraithe Effort; gan instealladh nuair nach bhfuil réasúnacht ag an tsamhail (fail-open)
-- Ceithre leibhéal luas fíor: Caighdeánach, Gasta (iarracht amháin níos ísle + cuimhní cinn uirlisí), Super Fast (iarrachtaí is ísle + uirlisí teoranta le scríobh/web_search/web_fetch), Ultra (ghrúpa díospóireacht)
-- Ó v1.10 Ultra cuireann sé plé grúpa i bhfeidhm: Ceannaíonn ceannaire róil → freagraíonn baill san am céanna → déanann samhail reatha sintéis; fanann tuairimí na mball i réasúnaíocht intuigthe
-- Cuidíonn an t-iarracht bhunlíne le ratcheting; athshocraíonn sleamhnán sleamhnáin lámhleabhar luas go caighdeánach; cuirtear comhaltaí a d'fhás as áit agus déantar iad a rianú, le fallback chuig an sruth oifigiúil
+- Tá an sláinte agus an t-éiríochta agus an t-éiríochta i gcomharáin chun an t-éad seo; níor bheith ag an t-éiríochta i gcomharáin leis an t-éiríochta (bheith ag an t-éiríochta).
+- Cúlcháilteanna ar fáilte: Standard, Fast (éiríochta iompair + cíos), Super Fast (éiríochta iompair + cíos leis an t-éiríochta), Ultra (cúlcháilteanna).
+- Leis v1.10, tá Ultra ag baint ar fáilte chun cíos: Tá an t-éiríochta ag fáilte → tá an t-éiríochta ag fáilte → tá an t-éiríochta ag fáilte; tá an t-éiríochta ag fáilte.
+- Tá an éiríochta iompair ag baint ar fáilte; tá an sláinte ag fáilte agus an t-éiríochta ag fáilte; tá an t-éiríochta ag fáilte agus an t-éiríochta ag fáilte, agus tá an t-éiríochta ag fáilte.
 
 ## Tosaíocht Ceart
 
-Install `dsh-think-speed` ó phainéal breiseán DSH nó `dsh plugin --profile desktop add dsh-think-speed`.
-Oscail roghchlár múnla réasúnaithe chun an sleamhnáin agus an tsraith luas a fheiceáil; déan saincheaptha Ultra-mhéid/chruinneas faoi bharr taobhlíne Níos mó → Comhrá Grúpa.
-Teastaíonn Bun áitiúil ar Windows (`~/.bun/bin/bun.exe`) ón léine inference saor in aisce, gan DSH a atosú.
+Bainteach `dsh-think-speed` ón fáilte DSH agus `dsh plugin --profile desktop add dsh-think-speed`.
+Tá an módál agus fós an t-áirde ar fáil agus an ríomhaire agus an bheanáil; cunntaigh an t-últa agus an t-éaglais i nGhaidhleáil → Group Discussion.
+Tá an gceist agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áirde agus an t-áir
 
 ## Requirements
 
-DeepSeek Harness deisce agus samhail a thacaíonn le hiarrachtaí réasúnaithe; Bun áitiúil roghnach do shlí ball saor in aisce.
+DeepSeek Harness desktop agus model leis an fheidhmíochtaí agus fheidhmíochtaí agus Bun agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor agus fíor ag
 
 ## Nótaí
 
-- Ní seolann roghnú luas OpenAI service_tier (níl réimse den sórt sin ag an oiriúnaí DSH); cuireann Super Fast srianta ar uirlisí, mar sin cas ar ais le haghaidh léitheoireachta comhad nó orduithe craiceann.
-- Oiriúnaithe ó Microqian2th/dsh-codex-effort-slider (MIT).
+- Faodh an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhéadfadh an fheabhas Super Fast a chur i gceist ar an dteagann, go leor an fheabhas aonraithe agus d'fhé
+- Baintíodh ó Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Ceadúnas & Creidtí
 
-[MIT](../../../LICENSE); is é MIT an Microqian2th/dsh-codex-effort-slider atá thuas staoin.
+[MIT](../../../LICENSE); agus fós an Microqian2th/dsh-codex-effort-slider é MIT.
 
 ---
 

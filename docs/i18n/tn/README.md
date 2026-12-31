@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# Dsh-think-speed ⁇ Go Tlhaloganya le go Laola Lebelo la DSH
+# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
 
-Go laola botebo le lebelo la go akanya ka mokgwa wa ChatGPT o o tsentsweng ka tlhamalalo mo go sebatli sa mofuta wa DeepSeek Harness. E fetotswe go tswa kwa Microqian2th/dsh-codex-effort-slider (MIT), e boloka sekgoreletsi sa yone sa mabaka le borokho jwa DOM fa e ntse e oketsa maemo a lebelo a a fetolang dikopo tota mmogo le puisano ya setlhopha sa Ultra.
+ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. E tserwe go tswa mo Microqian2th/dsh-codex-effort-slider (MIT), e tshola sekgatshi sa yone sa mabaka le borogo jwa DOM fa e ntse e tsenya maemo a lobelo a tota a fetolang dikopo mmogo le puisano ya setlhopha sa Ultra.
 
 ## Dikarolo
 
-- Slide ya go akgela e bontsha mabaka a menu ya semmuso.Maiteko a a balwang le a a sa rulaganngwangGo leka; ga go na tshupo fa mokgwa o se na mabaka (ga o a bulega)
-- Maemo a le manè a mmatota a lebelo: Standard, Fast (tiro e le nngwe e e kwa tlase + dikgakololo tsa didirisiwa), Super Fast (tirafalo e e kwa tlasetlase+ didirisiwa tse di lekanyeditsweng go kwala/web_search/web_fetch), Ultra (puisano ya setlhopha)
-- Fa e sa le v1.10 Ultra e diragatsa puisano ya setlhopha: Moeteledipele o abela maloko seabe → maloko a araba ka go tshwana → mokgwa wa jaanong o dira gore dikgopolo tsa maloko di nne mo tseleng e e kgonang go menagana
-- Go leka go dira gore thulaganyo ya motheo e se ka ya kgona go tokafatsa; go goga ga sedirisiwa sa go tsamaisa dilo ka seatla go busetsa lebelo la sone kwa tekanyong; maloko a a sa kgoneng go dira sentle a emisediwa mme a latelwa fa a ntse a tsidifala, mme go bo go boela morago mo tseleng ya semmuso
+- Sekgomaretsi sa mabaka se bontsha mabaka a menyu ya semmuso. maiteko a go bala le a a beetsweng pele Maiteko; ga go na tshelo fa mmotlolo o sena mabaka (go retelelwa ke go bulega)
+- Maemo a le mane a lobelo lwa mmatota: Standard, Fast (tiro e le nngwe kwa tlase + dikgakololo tsa sedirisiwa), Super Fast (maatla a a kwa tlase + didiriswa tse di lekanyeditsweng go kwala/web_search/web_fetch), Ultra (puisano ya setlhopha)
+- Fa e sale go tswa mo v1.10 Ultra e dira gore go nne le dipuisano tsa setlhopha: Moeteledipele o abela ditiro → maloko a araba ka nako e le nngwe → mokgwa wa ga jaana o a kopanya; maikutlo a maloko a nna fela mo kakanyong e e sa fetofetogeng
+- Maatla a kwa tshimologong a thibela go kgokgoetsa; sekgomaretsi sa motsamao wa seatla se busetsa lobelo kwa Tekanyetsong; ditokololo tse di reteletsweng di a emisediwa le go latelwa ke go tsidifadiwa, ka go boela morago kwa molatswaneng wa semmuso
 
 ## Simolola ka Bonako
 
-Tsamaisa `dsh-think-speed` go tswa mo paneeleng ya DSH plugins kgotsa `dsh plugin --profile desktop add dsh-think-speed`.
-Bula menyu ya modelo e e kgonang go dira mabaka gore o bone mola wa slide le lebelo; rulaganya bogolo jwa Ultra/ tlhomamo mo karolong ya More → Group Discussion.
-Tsela ya go dira tshwetso e e sa lefelweng e tlhoka gore go dirwe Bun ya mo lefelong la Windows (`~/.bun/bin/bun.exe`), kwantle ga go simolola DSH sesha.
+Tsenya `dsh-think-speed` go tswa mo phanele ya DSH plugin kgotsa `dsh plugin --profile desktop add dsh-think-speed`.
+Bula menyu wa dimotlelara tse di nang le bokgoni jwa go akanya gore o tle o bone sedirisiwa se se gogelang le mola wa lobelo; rulaganya Ultra size/precision ka fa tlase ga sidebar More → Group Discussion.
+Tsela e e gololosegileng ya go akanya e tlhoka Bun wa selegae mo Windows (`~/.bun/bin/bun.exe`), kwa ntle ga go simolola gape DSH.
 
 ## Ditlhokego
 
-DeepSeek Harness desktop le modelo o o tshegetsang maiteko a go akanya; Bun ya mo lefelong la lona e ka dirisiwa fa go buiwa ka tsela ya mahala.
+DeepSeek Harness desktopo le mmotlolo o o tshegetsang maiteko a go akanya; Local Bun e ka tlhophiwa mo tseleng ya maloko a mahala.
 
 ## Dintlha
 
-- Go tlhopha lebelo ga go romele OpenAI service_tier (setlhakore sa DSH ga se na lefelo le le ntseng jalo); Super Fast e thibela didirisiwa, ka jalo o boele morago fa o batla go bala difaele kgotsa ditaelo tsa shell.
-- E fetotswe go tswa mo Microqian2th/dsh-codex-effort-slider (MIT).
+- Tlhopho ya lobelo ga e romele OpenAI service_tier (setsopedi sa DSH ga se na lephata leo); Super Fast e thibela didiriswa, ka jalo busetsa kwa morago go bala faele kgotsa ditaelo tsa shell.
+- E tserwe go tswa mo Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Laesense & Dikadimo
 
-[MIT](../../../LICENSE); go ya kwa godimo ga Microqian2th/dsh-codex-effort-slider ke MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ke MIT.
 
 ---
 
