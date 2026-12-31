@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Kontrol ak vèl konsèy ak vèl pou DSH
+# dsh-pensasyon vitès ⁇ Rezonman & Kontwòl Vitès pou DSH
 
-Kontrol ak profondite ak vèl ChatGPT te genyen direk sou mòdèl pickèr DeepSeek Harness. Adapte sou Microqian2th/dsh-codex-effort-slider (MIT), kote li te genyen slider konsèy ak DOM bridge, men ajoute nivo vèl ki genyen efek sou demand ak grup diskusyon Ultra.
+ChatGPT-style panse gwo twou san fon ak vitès kontwòl enkòpore dirèkteman nan chofè a DeepSeek Harness modèl. Adapte soti nan Microqian2th / dsh-codex-effort-slider (MIT), kenbe li rezònman slider ak pon DOM pandan y ap ajoute nivo vitès ki reyèlman chanje demann plis Ultra diskisyon gwoup.
 
 ## Karakteristik
 
-- Slider konsèy te mèt kote kont konsèy yo nan menu ofisyal ak count reasoning.efforts ak defaultEffort; pas injeksyon kote mòdèl pa genyen konsèy (fail-open)
-- Pèmèt konsèy real: Standard, Fast (nivo konsèy mèt + mèt pou alat), Super Fast (nivo konsèy plis bas + alat limitye ak ekri/web_search/web_fetch), Ultra (diskusyon grup)
-- Depi v1.10 Ultra te genyen diskusyon grup: Lead te atire rol → mèt reponnen paralèl → mòdèl akte te synthesize; vèw mèt te genyen sou konsèy kolapsable
-- Nivo baze te preven ratcheting; drage manjel slider te re-ajuste vèl sou Standard; mèt ki ekip te rempòt ak trak kote koupl, ak fallback sou streem ofisyal
+- Reasoning slider reflete rezònman an nan meni an ofisyèl.effort konte ak defaultEffort; pa gen piki lè modèl la manke rezon (pa louvri)
+- Kat nivo vitès reyèl: Estanda, Vit (yon efò ki pi ba + zouti rapèl), Super Fast (pi ba efò + zouti limite a ekri / web_search/web_fetch), Ultra (diskisyon gwoup)
+- Depi v1.10 Ultra fòse diskisyon gwoup: Lid atribye wòl → manm reponn an paralèl → modèl aktyèl sentèz; opinyon manm rete nan rezonman kolab
+- Efò baz anpeche ratcheting; manyèl glise trennen vitès rèzèt nan Standard; manm echwe yo ranplase ak refwadisman-trace, ak tonbe tounen nan koule ofisyèl la
 
 ## Kòmanse rapid
 
-Instale `dsh-think-speed` sou panèl plugin DSH oswa `dsh plugin --profile desktop add dsh-think-speed`.
-Open mèn kote moun kapab pase konsidere pou jwenn slider ak lòt fèk; konfigure pèmi Ultra/presizyon sou bar "Pou" → "Gruyèt Dijon".
-Lan fèk pou infèrans genyen Bun lokal sou Windows (`~/.bun/bin/bun.exe`), sans re-démarre DSH.
+Enstale `dsh-think-speed` nan panèl la DSH Plugin oswa `dsh plugin --profile desktop add dsh-think-speed`.
+Louvri yon modèl rezon ki kapab meni pou wè gliseur la ak vitès ranje; konfigirasyon Ultra gwosè / presizyon anba bar bò Plis → Diskisyon Gwoup.
+Lan lan lib dediksyon bezwen Bun lokal sou Windows (`~/.bun/bin/bun.exe`), san yo pa rekòmanse DSH.
 
 ## Rechèch
 
-DeepSeek Harness desktop ak mòd pou fè konsidere; Bun lokal se opsyonal pou lan mèn fèk.
+DeepSeek Harness Desktop ak yon modèl ki sipòte efò rezònman; lokal Bun opsyonèl pou lan manm gratis.
 
 ## Nòt
 
-- Sèl kote pou sèl fèk genyen service_tier OpenAI (mèt DSH adaptè a pa gen chak fèk); Super Fast limit lòt, dons rekonvèt pou fèk fayl ak komènd pèmèt.
-- Adapté de Microqian2th/dsh-codex-effort-slider (MIT).
+- Seleksyon vitès pa voye OpenAI service_tier (adaptè DSH a pa gen yon jaden konsa); Super Fast restriksyon zouti, se konsa chanje tounen pou lekti dosye oswa kòmandman Shell.
+- Adapte soti nan Microqian2th / dsh-codex-effort-slider (MIT).
 
 ## Lisans & Kredi
 
-[MIT](../../../LICENSE); mèt Microqian2th/dsh-codex-effort-slider se MIT.
+[MIT](../../../LICENSE); pi wo a Microqian2th / dsh-codex-effort-slider se MIT.
 
 ---
 

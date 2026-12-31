@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Kontrole brzine i razmišljanja za DSH
+# dsh-think-speed ⁇ Razum i kontrola brzine za DSH
 
-Kontrola dubine i brzine razmišljanja u stilu ChatGPT ugrađena direktno u izbor modela DeepSeek Harness. Adaptirano iz Microqian2th/dsh-codex-effort-slider (MIT), sačuvano je razmišljanje glađe i DOM most, a dodatna su brzine koje stvarno menjaju zahtjeve plus grupni diskusiji Ultra.
+Kontroli dubine i brzine razmišljanja ChatGPT-style ugrađeni direktno u DeepSeek Harness model picker. Adaptiran iz Microqian2th / dsh-codex-effort-slider (MIT), održavajući svoj razumski slider i DOM most dok dodaju nivoe brzine koji stvarno menjaju zahtjeve plus Ultra grupne diskusije.
 
 ## Karakteristike
 
-- Glađa za razmišljanje odgovara broju razmišljanja u oficijelnom meniju (reasoning.efforts) i defaultEffort; bez injekcije ako model ne podržava razmišljanje (neuskladno otvorenje)
-- Četiri stvarne brzine: Standardna, Brzina (jedan nivo niže + upozorenja o alatima), Superspredisna (najniži nivo + alati ograničeni samo na pisanje/web_search/web_fetch), Ultra (grupni diskusiji)
-- Od verzije v1.10 Ultra zahtjeva grupni diskusiji: Voditelj dodeljuje uloge → članovi odgovaraju paralelno → trenutni model sintetizira; pogledi članova ostaju u skraćenom razmišljanju
-- Osnovna snaga sprečava ratcheting; ručno pomeranje glađe vraća brzinu na Standardnu; neuspješni članovi se zamjenjuju i praću hladno, sa padom na originalni tok
+- Slizanje razloge odražava raspravu službenog menija.Sfort count and defaultUtrge; nema injekcije kada model nema razloge (ne otvara se)
+- Četiri nivoa realne brzine: Standard, Fast (jedan napora manji + alat podsjeća), Super Fast (najniži napora + alata ograničeni na pisanje/web_search/web_fetch), Ultra (grupna rasprava)
+- Od v1.10 Ultra primjenjuje grupnu raspravu: Voditelj dodjeljuje uloge → članovi odgovore paralelno → trenutni model sintetizira; članovi poglede ostaju u kolabilnom razumu
+- Izvorni napor sprečava usvajanje; ručna preslika u slider prebacivanje restartira brzinu na standard; neuspešne članove se zamjenjuju i pratiju zahlađenje, sa povratom na službeni tok
 
 ## Brz početak
 
-Instalirajte `dsh-think-speed` iz panela dodataka DSH ili `dsh plugin --profile desktop add dsh-think-speed`.
-Otvori meni sa modelom koji ima mogućnost razmišljanja da bi vidjeli slajder i red za brzinu; konfiguriši veličinu ili tačnost Ultra u dijelu "Više" → "Grupa rasprave".
-Slobodna linija inferencije zahtjeva lokalnu Bun na Windowsu (`~/.bun/bin/bun.exe`), bez ponovnog pokretanja DSH.
+Instalirajte `dsh-think-speed` iz DSH plugin panela ili `dsh plugin --profile desktop add dsh-think-speed`.
+Otvorite meni za modele koji mogu da razmotre kako biste videli slider i red brzine; konfigurirajte Ultra veličinu/točnost u sidebar More → Grupni razgovor.
+U liniji slobodne inferencije treba lokalni Bun na Windows (`~/.bun/bin/bun.exe`), bez restartiranja DSH.
 
 ## Zahtjevi
 
-DeepSeek Harness desktop i model koji podržava razmišljanje; lokalna Bun je opcionalna za slobodnu članstvo liniju.
+DeepSeek Harness desktop i model koji podržava raspravljanje; lokalni Bun opcionalno za besplatan član.
 
 ## Uznake
 
-- Izbora brzine ne šalje OpenAI service_tier (adapter DSH nema takvu polje); Super Brz ograničava alate, pa se vratite za čitanje datoteka ili izvršavanje komandi shell-a.
-- Adaptirano iz Microqian2th/dsh-codex-effort-slider (MIT).
+- Izbor brzine ne šalje OpenAI service_tier (DSH adapter nema takvo polje); Super Fast ograničava alate, pa se prebaci za čitanje datoteka ili zapovijedi shella.
+- Adaptiran je iz Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencje i krediti
 
-[MIT](../../../LICENSE); izvorna verzija Microqian2th/dsh-codex-effort-slider je pod MIT licencom.
+[MIT](../../../LICENSE); Upstream Microqian2th/dsh-codex-effort-slider je MIT.
 
 ---
 
