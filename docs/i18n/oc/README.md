@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Razonament e Controls de velocitat per DSH
+# dsh-think-speed ⁇ Reasoning & Speed Controls per DSH
 
-Lo sistèma de control de la prigondor e de la velocitat dins lo estil ChatGPT incorporat dirèctament dins lo picador del modèl DeepSeek Harness. Adaptat a partir del Microqian2th/dsh-codex-effort-slider (MIT), gardant son slider de racionalizacion e ponch DOM en aglutinant los nivèls de velocitat que cambian vertadièrament las demandas e la discussion de grop Ultra.
+Lo modèl DeepSeek Harness utiliza lo sistèma de contraròtle de velocitat e la prigondor del pensament ChatGPT. Adaptat a partir de Microqian2th/dsh-codex-effort-slider (MIT), mantenent son logicial de raisonnement e DOM bridge, alara qu'apond los nivèls de velocitat que cambian las requèstas en mai de la discussion en grop Ultra.
 
 ## Caracteristicas
 
-- Lo slider de racionalizacion reflècta lo racionalizatge del menú oficial.
-- Quatre nivèls de velocitat reals: Standard, Fast (un effort mai bas + remembranças d'instrument), Super Fast (lo mejan effort + instruments limitats a escriure/web_search/web_fetch), Ultra (discussion en grop)
-- Dempuèi la version 1.10 Ultra força la discussion de grop: Lead assegura de ròtles → membres respondon en paralelh → lo modèl actual sintetizèt; las vistas dels membres demòran dins un racionalizacion collapsible
-- L'esforç de basa impede la ratcheting; lo draguer manual desvolopa la velocitat a Standard; los membres falhats son substituits e se seguisson per refrescar, amb un retrach al flux oficial
+- Lo corredor de rasonament rebat lo menú oficial. los esfòrces comptan e son predefinits; pas d'injeccion quand lo modèl a pas de rasonament (fail-open)
+- Quatre nivèls de velocitat reals: Standard, Fast (un esfòrç mai bas + remembranças d'esplech), Super Fast (esfòrç minim + espleches limitats a escriure/web_search/web_fetch), Ultra (discussion en grop)
+- Dempuèi la version 1.10 Ultra impausa una discussion de grop: Lo cap atribuís los ròtles → los membres respondon en parallèl → lo modèl actual sintetizas; las opinions dels membres demòran dins un rasonament collapsible
+- L'esfòrç de basa evitan lo ratcheting; la velocitat es restablida a l'estandard per un deslizador manual; los membres falhats son remplaçats e seguits en refregiment, amb una recaudacion al corrent oficial
 
 ## Començament rapid
 
 Installar `dsh-think-speed` del panèl de plug-in DSH o `dsh plugin --profile desktop add dsh-think-speed`.
-Ouvre un menú de modèl capable de racionalizacion per veire lo slider e la linha de velocitat; configurar la talha/precision Ultra dins la barra laterala Mai → Discussion en grop.
-Lo cors de inferéncia libera necessita Bun local sus Windows (`~/.bun/bin/bun.exe`), sens reiniciar DSH.
+Dobrir un menú de modèl capabla de rasonament per veire lo rodet e la fila de velocitat; configurar Ultra size/precision jos barra laterala Mai → Discussion en grop.
+La carrièra d'inferéncia liura necessita lo Bun local sus Windows (`~/.bun/bin/bun.exe`), sens tornar començar DSH.
 
 ## Requèstas
 
-DeepSeek Harness desktop e un modèl que sosten los esfòrces de racionalizacion; local Bun opcional per la corsia dels membres gratuits.
+DeepSeek Harness de trabalh e un modèl que sosten los esfòrces de rasonament; local Bun opcional per la carrièra dels membres liures.
 
 ## Notas
 
-- La seleccion de velocitat envia pas OpenAI service_tier (l'adaptor DSH a pas d'aquel camp); Super Fast restringís los metòdes, doncas tornatz cambiar per las lecturas de fichièrs o comandas de shell.
-- Adaptat a partir de Microqian2th/dsh-codex-effort-slider (MIT).
+- La seleccion de velocitat envia pas OpenAI service_tier (l'adaptor DSH a pas aquel camp); Super Fast restrenh las aisinas, doncas cambiatz per legir los fichièrs o comandas del shell.
+- Adaptat de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licéncia e credits
 
-[MIT](../../../LICENSE); en amont del Microqian2th/dsh-codex-effort-slider es MIT.
+[MIT]{\displaystyle {\\mathcal {MIT} } LICENSE }; en amont Microqian2th/dsh-codex-effort-slider es lo MIT.
 
 ---
 
