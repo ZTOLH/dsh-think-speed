@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed - Alesan & Kadali Kacepetan pikeun DSH
+# dsh-think-speed — Kontrol Kecepatan & Berpikir kanggo DSH
 
-ChatGPT-gaya pamikiran jero jeung kontrol speed embedded langsung dina DeepSeek Harness model picker. diadaptasi ti Microqian2th/dsh-codex-effort-slider (MIT), ngajaga slide reasoning sarta DOM sasak bari nambahkeun tingkat speed nu bener ngarobah requests tambah sawala grup Ultra.
+Kontrol kedalaman & kecepatan berpikir gaya ChatGPT disisipkan langsung di pilihan model DeepSeek Harness. Diadaptasi dari Microqian2th/dsh-codex-effort-slider (MIT), merta tetapkeun slider berpikir lan jembatan DOM, sarta tambahan tingkat kecepatan yen benar-benar ngubah permintaan plus diskusi kelompok Ultra.
 
 ## Fitur-fitur
 
-- Reasoning slider mirrors the official menu's reasoning.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
-- Opat tingkat laju nyata: Standar, Gancang (salah usaha handap + alat panginget), Super Fast (usaha panghandapna + pakakas diwatesan pikeun nulis / web_search / web_fetch), Ultra (diskusi grup)
-- Kusabab v1.10 Ultra ngalaksanakeun diskusi grup: Kalungguhan nangtukeun kalungguhan → anggota ngajawab sacara paralel → modél ayeuna nyintésis; pamadegan anggota tetep dina alesan anu tiasa dilipat
-- Baseline usaha nyegah ratcheting; geser slider manual resets speed ka Standar; anggota gagal anu diganti jeung cooldown-lacak, kalawan fallback ka stream resmi
+- Slider berpikir mirip jumlah count reasoning.efforts lan defaultEffort di menu resmi; tanpa injeksi kana model tanpa berpikir (gagal terbuka)
+- Empat tingkat kecepatan nyata: Standar, Cepat (satu tingkat kurang dari usaha + pengingat alat), Super Cepat (usaha terendah + alat dibatasi jadi tulis/web_search/web_fetch), Ultra (diskusi kelompok)
+- Sejak v1.10 Ultra mewajibkan diskusi kelompok: Pemimpin menetapkan peran → anggota menjawab secara paralel → model saat ini menyintesis; tampilan anggota tetap di kolapsi berpikir
+- Usaha dasar mencegah peningkatan otomatis; penggeser manuall menyetel kecepatan kana Standar; anggota gagal disubstitusi lan didaftar cooldown, dengen fallback ke aliran resmi
 
 ## Mimiti Gancang
 
 Pasang `dsh-think-speed` tina panel plugin DSH atanapi `dsh plugin --profile desktop add dsh-think-speed`.
-Buka menu modél anu sanggup alesan pikeun ningali slider sareng baris kagancangan; ngonpigurasikeun ukuran Ultra / presisi dina sidebar Langkung → Diskusi Grup.
-Jalur inferensi bébas merlukeun Bun lokal dina Windows (`~/.bun/bin/bun.exe`), tanpa restarting DSH.
+Ngebuka menu model kang bisa ngajak pikiran untuksahe slider éta lan baris kecepatan; ngatur ukuran/keakuratan Ultra di sidebar Leuwih → Group Discussion.
+Jalur inferensi gratis meneuhi Bun lokal di Windows (`~/.bun/bin/bun.exe`), tanpa mewangun DSH.
 
 ## Syarat
 
-DeepSeek Harness desktop jeung modél ngarojong usaha alesan; Bun lokal opsional pikeun jalur anggota bébas.
+DeepSeek Harness desktop lan model kang bisa ngajak pikiran; Bun lokal opsi kanggo jalur anggota gratis.
 
 ## Catetan
 
-- Speed selection teu ngirimkeun OpenAI service_tier (adapter DSH teu boga widang saperti); Super Fast ngawatesan pakakas, jadi pindah deui pikeun maca file atawa paréntah cangkang.
-- Diadaptasi tina Microqian2th/dsh-codex-effort-slider (MIT).
+- Pilihan kecepatan nepi ngirim service_tier OpenAI (adapter DSH tidahe field ieu); Super Fast ngatur tool, jadi balikkeun pikeun baca file atanapi perintah shell.
+- Diadaptasi dari Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Lisénsi & Kredit
 
-[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider nyaéta MIT.
+[MIT](../../../LICENSE); upstream Microqian2th/dsh-codex-effort-slider ieu MIT.
 
 ---
 

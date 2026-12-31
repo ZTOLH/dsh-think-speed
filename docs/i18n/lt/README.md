@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed – DSH samprotavimo ir greičio valdikliai
+# dsh-think-speed — Minties ir greičio valdymas DSH
 
-ChatGPT stiliaus mąstymo gylio ir greičio valdikliai, įterpti tiesiai į „DeepSeek Harness“ modelių rinkiklį. Pritaikytas iš Microqian2th/dsh-codex-effort-slider (MIT), išlaikant savo argumentavimo slankiklį ir DOM tiltą, kartu pridedant greičio lygius, kurie iš tikrųjų keičia užklausas ir Ultra grupės diskusiją.
+ChatGPT stilis minties dydžio ir greičio valdymas įterptas tiesiai į DeepSeek Harness modelių pasirinkimo meniu. Adaptuota iš Microqian2th/dsh-codex-effort-slider (MIT), išsaugojus minties slidinį ir DOM prieką, pridėjus greičio lygius, kurie tiesiogiai keičia prašymus, ir Ultra grupės diskusijas.
 
 ## Įvairūs požymiai
 
-- Samprotavimo slankiklis atspindi oficialų meniu argumentavimą. pastangų skaičius ir numatytasisPastangos; nėra įpurškimo, kai modelyje trūksta motyvų (atsidaryti gedimo)
-- Keturi realūs greičio lygiai: standartinis, greitas (viena pastanga mažiau + įrankių priminimai), ypač greitas (mažiausios pastangos + įrankiai, skirti rašyti / web_search / web_fetch), ypač (grupinė diskusija)
-- Kadangi v1.10 Ultra įgyvendina grupės diskusiją: Vadovas priskiria vaidmenis → nariai atsako lygiagrečiai → dabartinis modelis sintezuoja; narių nuomonės lieka sutraukiamuose samprotavimuose
-- Pradinės pastangos apsaugo nuo reketavimo; rankinis slankiklio tempimas atstato greitį į standartinį; Nepavykę nariai pakeičiami ir stebimi atšaukti, grįžtant prie oficialaus srauto
+- Minties slidinys atitinka oficialaus meniu minties.efforts skaičių ir defaultEffort; nesikreipia, kai modelis nepalaiko minties (pradžioje atidaro)
+- Keturi realūs greičio lygiai: Standartas, Greitas (vienu efektu mažesnis + įrankių pranešimai), Per greitas (nepakankamas efektas + įrankiai išliečiami išrašymui/web_search/web_fetch), Ultra (grupės diskusija)
+- Nuo v1.10 Ultra įgyvendina grupės diskusiją: vadovas priskiria vaidmenis → nariai atsako paraleliai → dabartinis modelis susidaro; narių žiūrėjimo vietos lika kollapsedžio minties
+- Pagrindinis efektas išvengia per daug veiksmų; rankiniu slidinio paskirstymu greičio grąžina į Standartą; nepavykusių narių keičia ir seka atsargą, su atgalinės eilės pakeitimais į oficialią srovę
 
 ## Greitas pradžia
 
-Įdiekite `dsh-think-speed` iš DSH papildinių skydelio arba `dsh plugin --profile desktop add dsh-think-speed`.
-Atidarykite samprotavimo modelio meniu, kad pamatytumėte slankiklį ir greičio eilutę; sukonfigūruokite Ultra dydį / tikslumą šoninėje juostoje Daugiau → Grupinė diskusija.
-Nemokamai išvadų juostai reikia vietinio „Bun“ sistemoje „Windows“ (`~/.bun/bin/bun.exe`), nepaleidžiant DSH iš naujo.
+Instaliuok `dsh-think-speed` iš DSH plugin panelio arba `dsh plugin --profile desktop add dsh-think-speed`.
+Atidaryk modelio meniu, kuris turi galimybę įsivaizduoti, ir nustatyk Ultra dydį/precizumą per „Daugiau“ → „Grupės diskusija“.
+„Nefrakcijos inferencijos kanalas“ reikalauja lokalio Bun (`~/.bun/bin/bun.exe`) Windows eilėje, be DSH paleidimo atnaujinimo.
 
 ## Reikalavimas
 
-DeepSeek Harness darbalaukis ir modelis, palaikantis samprotavimo pastangas; vietinė bandelė neprivaloma nemokama nario juosta.
+DeepSeek Harness desktop ir modelis, kuris palaiko įsivaizduojamą veiklą; lokalus Bun yra opcijos nesvarbu nesvarbu „Nefrakcijos narių kanale“.
 
 ## Pastabos
 
-- Greičio pasirinkimas nesiunčia OpenAI service_tier (DSH adapteris tokio lauko neturi); „Super Fast“ apriboja įrankius, todėl perjunkite atgal, norėdami nuskaityti failus arba atlikti apvalkalo komandas.
+- Greičio pasirinkimas ne siunčia OpenAI service_tier (DSH adapteris neturi tokio laukelio); „Perkūnus greitas“ apriboja įrankius, todėl grįžk į ankstesnę versiją, jei reikia failų skaitymo ar šešėlio komandų.
 - Adaptuota iš Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licencijos ir kreditai
 
-[MIT](../../../LICENSE); prieš srovę Microqian2th/dsh-codex-effort-slider yra MIT.
+[MIT](../../../LICENSE); viršutinė versija Microqian2th/dsh-codex-effort-slider yra MIT.
 
 ---
 

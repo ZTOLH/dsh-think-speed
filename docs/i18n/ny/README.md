@@ -1,25 +1,25 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed - Kukambitsirana & Kuwongolera Kuthamanga kwa DSH
+# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
 
-ChatGPT-kachitidwe kuganiza kuya ndi liwiro amazilamulira ophatikizidwa mwachindunji DeepSeek Harness chitsanzo chosankha. Zosinthidwa kuchokera Microqian2th / dash-codex-mphamvu-slider (MIT), kusunga kulingalira ake slider ndi DOM mlatho pamene kuwonjezera liwiro misinkhu kuti kwenikweni kusintha zopempha kuphatikiza Ultra gulu kukambirana.
+ChatGPT-kachitidwe kuganiza kuzama ndi liwiro amazilamulira ophatikizidwa mwachindunji DeepSeek Harness chitsanzo chosankha. Anazolowera kuchokera Microqian2th / dash-codex-kuyesetsa-slider (MIT), kusunga kulingalira ake slider ndi DOM mlatho pamene kuwonjezera liwiro misinkhu kuti kwenikweni kusintha zopempha kuphatikiza Ultra gulu kukambirana.
 
 ## Zinthu Zake
 
-- Kukambitsirana slider amaonetsa ndime ya menyu.efforts kuwerengera ndi kusakhulupirikaEffort; palibe jekeseni pamene chitsanzo alibe zifukwa (kulephera-lotseguka)
-- Mitundu inayi ya liwiro lenileni: Standard, Fast (kuyesetsa kumodzi kocheperako + zikumbutso za chida), Super Fast (kuyesa kocheperapo + zida zoletsedwa kulemba / web_search / web_fetch), Ultra (zokambirana pagulu)
-- Popeza v1.10 Ultra amakakamiza zokambirana pagulu: Kutsogolera kumapereka maudindo → mamembala amayankha mofananamo → mtundu wapano umaphatikizika; malingaliro am'modzi amakhalabe pamalingaliro osakanikirana
-- Baseline mphamvu kumathandiza kuti ratcheting; Buku slider kukoka resets liwiro Standard; mamembala analephera m'malo ndi cooldown-kutsatiridwa, ndi fallback kwa mtsinje boma
+- Kukambitsirana slider amaonetsa boma menyu a kukambitsirana.efforts kuwerengera ndi kusakhulupirikaEffort; palibe jekeseni pamene chitsanzo akusowa kukambirana (kulephera-lotseguka)
+- Mitundu inayi ya liwiro lenileni: Standard, Fast (ntchito imodzi yocheperako + zikumbutso za chida), Super Fast (kuyesetsa kochepa kwambiri + zida zoletsedwa kulemba / web_search / web_fetch), Ultra (zokambirana pagulu)
+- Popeza v1.10 Ultra amakakamiza kukambirana pagulu: Kutsogolera kumapereka maudindo → mamembala amayankha mofananamo → mtundu wapano umaphatikizika; malingaliro a membala amakhala mu kulingalira kosasunthika
+- Baseline mphamvu amaletsa ratcheting; Buku slider kukoka resets liwiro Standard; mamembala analephera m'malo ndi cooldown-kutsatiridwa, ndi fallback kwa mtsinje boma
 
 ## Yambani Mwamsanga
 
-Ikani `dsh-think-speed` kuchokera DSH pulagi-pulogalamu gulu kapena `dsh plugin --profile desktop add dsh-think-speed`.
-Tsegulani chitsanzo menyu chifukwa-okhoza kuona slider ndi liwiro mzere; sintha Ultra kukula / mwatsatanetsatane pansi sidebar More → Gulu Kukambirana.
+Ikani `dsh-think-speed` kuchokera DSH pulagi gulu kapena `dsh plugin --profile desktop add dsh-think-speed`.
+Tsegulani chitsanzo menyu ndi kulingalira angathe kuona slider ndi liwiro mzere; sintha Ultra kukula / mwatsatanetsatane pansi sidebar More → Gulu Kukambirana.
 The ufulu inference msewu amafuna m'dera Bun pa Mawindo (`~/.bun/bin/bun.exe`), popanda restarting DSH.
 
 ## Zofunika
 
-DeepSeek Harness kompyuta ndi chitsanzo kuthandiza kulingalira khama; m'dera Bun optional kwa ufulu membala msewu.
+DeepSeek Harness desktop ndi chitsanzo chothandizira kulingalira zoyesayesa; Local Bun kusankha kwa membala waulere.
 
 ## Zosonyeza
 
@@ -28,7 +28,7 @@ DeepSeek Harness kompyuta ndi chitsanzo kuthandiza kulingalira khama; m'dera Bun
 
 ## Chilolezo & Zopatsidwa
 
-[MIT](../../../LICENSE); mmwamba mtsinje Microqian2th / dsh-codex-ntchito-slider ndi MIT.
+[MIT](../../../LICENSE); kutsogolo kwa Microqian2th/dsh-codex-effort-slider ndi MIT.
 
 ---
 

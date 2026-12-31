@@ -2,33 +2,33 @@
 
 # dsh-think-speed — Controls de raonament i velocitat per a DSH
 
-Controls de velocitat i profunditat de pensament a l'estil ChatGPT integrats directament al selector de models DeepSeek Harness. Adaptat de Microqian2th/dsh-codex-effort-slider (MIT), mantenint el control lliscant de raonament i el pont DOM alhora que afegeix nivells de velocitat que canvien realment les sol·licituds i la discussió en grup Ultra.
+Controls de profunditat i velocitat de pensament en estil ChatGPT integrats directament al selector de model del DeepSeek Harness. Adaptat de Microqian2th/dsh-codex-effort-slider (MIT), manté el seu controlador de raonament i el pont DOM, afegeix nivells de velocitat que realment canven les sol·licituds més un grup de discusió Ultra.
 
 ## Característiques
 
-- El control lliscant de raonament reflecteix el raonament del menú oficial. Compte d'esforços i esforç per defecte; sense injecció quan el model no té raonament (fail-open)
-- Quatre nivells de velocitat real: Estàndard, Ràpid (un esforç més baix + recordatoris d'eines), Super ràpid (esforç mínim + eines restringides a write/web_search/web_fetch), Ultra (debat en grup)
-- Des de la v1.10 Ultra imposa la discussió en grup: el líder assigna rols → els membres responen en paral·lel → el model actual sintetitza; Les opinions dels membres es mantenen en un raonament plegable
-- L'esforç inicial evita el trinquet; L'arrossegament manual del control lliscant restableix la velocitat a Estàndard; Els membres fallits se substitueixen i es fan un seguiment del temps de reutilització, amb un retorn al flux oficial
+- El controlador de raonament reflecteix el nombre de comptes de raonament.efforts i defaultEffort del menú oficial; no s'injecta quan el model no té raonament (funcionament per defecte).
+- Quatre nivells reals de velocitat: Estàndard, Ràpid (un nivell d'esforç més baix + recordatoris de eines), Molt ràpid (esforç més baix + eines limitades a escriure/web_search/web_fetch), Ultra (discusió en grup).
+- Des de la versió v1.10, l'Ultra obliga a una discusió en grup: el lider assigna roles → els membres responden en paral·lel → el model actual sintetitza; les vises dels membres es mantenen dins del raonament collapsible.
+- L'esforç de base impedeix el ratcheting; un desplaçament manual del controlador resetea la velocitat a Estàndard; els membres que fallin són substituïts i es segueixen amb un sistema de refresc, amb una opció de tornar al flux oficial.
 
 ## Un començament ràpid
 
-Instal·leu `dsh-think-speed` des del tauler de connectors DSH o `dsh plugin --profile desktop add dsh-think-speed`.
-Obriu un menú de model amb capacitat de raonament per veure el control lliscant i la fila de velocitat; configurar Ultra size/precision a la barra lateral Més → Grup de discussió.
-El carril d'inferència lliure necessita Bun local a Windows (`~/.bun/bin/bun.exe`), sense reiniciar DSH.
+Instal·leu `dsh-think-speed` des del panel de plugins de DSH o `dsh plugin --profile desktop add dsh-think-speed`.
+Obre un menú de model amb capacitat de raonament per veure el deslitzador i la fila de velocitat; configura la mida o precisió Ultra a través de "Més → Grup de discussió" al costat.
+La línia d'inferència gratuïta necessita Bun local en Windows (`~/.bun/bin/bun.exe`), sense reiniciar DSH.
 
 ## Requisits
 
-L'escriptori DeepSeek Harness i un model que recolza els esforços de raonament; Bun local opcional per al carril de membres gratuït.
+DeepSeek Harness per a desktop i un model que suporti esforços de raonament; Bun local opcional per a la línia gratuïta del membre.
 
 ## Notes
 
-- La selecció de velocitat no envia OpenAI service_tier (l'adaptador DSH no té aquest camp); Super Fast restringeix les eines, així que torneu a llegir fitxers o ordres de shell.
+- La selecció de velocitat no envia el service_tier d'OpenAI (l'adaptador DSH no té aquest camp); Super Fast restringeix les eines, per tant, canvia per llegir fitxers o executar ordres de shell.
 - Adaptat de Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licència i crèdits
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider aigües amunt és MIT.
+[MIT](../../../LICENSE); l'origen Microqian2th/dsh-codex-effort-slider és MIT.
 
 ---
 

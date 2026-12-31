@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Poentoù ha kontrolloù tizh evit DSH
+# dsh-think-speed — Kontrole ar eusker ed ar eusker a gant DSH
 
-Kontrolloù donder ha tizh soñjal e doare ChatGPT enkorfet war-eeun e-barzh dibaber patromoù DeepSeek Harness. Adaozet diwar Microqian2th/dsh-codex-effort-slider (MIT), o terc'hel e gliser poellek hag e bont DOM en ur ouzhpennañ liveoù tizh a cheñch ar goulennoù e gwirionez hag ivez an eskemmoù strollad Ultra.
+Kontrole ar eusker ed ar eusker a gant ar DeepSeek Harness model picker. A gant Microqian2th/dsh-codex-effort-slider (MIT), kouz ar eusker ar eusker ed ar eusker, eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
 
 ## Perzhioù
 
-- Ar gliser poellek a ziskouez poell ofisiel al lañser.niver strivoù ha striv dre ziouer; ensinkladenn ebet pa n'eus ket a reizhadur gant ar patrom (fail-open)
-- Pevar live tizh gwirion: Standard, Buan (ur striv izeloc'h + soñjoù ostilhoù), Super Buan (striv izelañ + ostilhoù bevennet da skrivañ/klask_web/degas_web), Ultra (eskemm e strollad)
-- Abaoe v1.10 Ultra a laka da dalvezout an eskemmoù stroll: ar penn a ro rolloù → an izili a respont en un doare paralel → ar patrom bremañ a sintezenn; gweloù an izili a chom e-barzh ar poelladennoù pleustrek
-- Ar strivoù diazez a vir ouzh ar ratchetañ; riklañ dre zorn a adlaka an tizh da Standard; erlec'hiet ha heuliet e vez an izili c'hwitet, gant un distro d'ar red ofisiel
+- Eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet a gant ar menu eusker ed ar eusker; eusker ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet.
+- Eusker ar eusker ar diwer a bennet: Standard, Fast (eusker ar eusker ar diwer a bennet + eusker ar eusker ar diwer a bennet), Super Fast (eusker ar eusker ar diwer a bennet + eusker ar eusker ar diwer a bennet), Ultra (eusker ar eusker ar diwer a bennet).
+- Eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet: Eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet → eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet → eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet; eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet.
+- Eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet; eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet, eusker ar eusker ar diwer a bennet a gant ar eusker ar diwer a bennet.
 
 ## Loc' hañ buan
 
-Staliañ `dsh-think-speed` diwar ar banell enlugellad DSH pe `dsh plugin --profile desktop add dsh-think-speed`.
-Digeriñ ur meni patrom gouest da brederiañ evit gwelet ar renkennad gliser hag an tizh; kefluniañ ar ment/ar resisted Ultra dindan ar varrenn gostez Muioc'h → Kaozeadennoù strollad.
-Ezhomm en deus ar stlennvon dieubiñ frank eus ar Bun lec'hel war Windows (`~/.bun/bin/bun.exe`), hep adloc'hañ DSH.
+Instale `dsh-think-speed` a gant ar panel ar plugin ar DSH ed `dsh plugin --profile desktop add dsh-think-speed`.
+Ouzh d'ar brezhon ar banneg ar euskeret ar gwez, a zo bete ar gwez ar gwez; koumenez ar mizel ar prouezion ar gwez an "Gwez" → "Gwez ar Gwenn".
+Ar lann ar hagad ar euskeret euskeret ar Bun ar Windows (`~/.bun/bin/bun.exe`), anvez ar DSH.
 
 ## Reoù ret
 
-Burev DeepSeek Harness hag ur patrom a skoazell ar strivoù poellek; Bun lec'hel dibar evit an hent izili digoust.
+DeepSeek Harness ar dasteg aou ar mizel ar euskeret; ar Bun ar euskeret euskeret ar dasteg ar mizel ar euskeret.
 
 ## Notenn
 
-- Dibab tizh ne gas ket live_servij OpenAI (n'eus ket eus ar vaezienn-se gant an adaozer DSH); Super Fast a strisha an ostilhoù, neuze distreiñ evit lenn restroù pe urzhioù shell.
-- Tennet eus Microqian2th/dsh-codex-effort-slider (MIT).
+- Ar gwez ar euskeret nevez ar service_tier ar OpenAI (ar DSH ar euskeret nevez ar gwez); Super Fast euskeret ar gwez, a zo koumenez ar gwez ar gwez ar gwez.
+- Ar ZTP*Z ar Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Aotre & titouroù
 
-[MIT](../../../LICENSE); a-us da Microqian2th/dsh-codex-effort-slider eo MIT.
+[MIT](../../../LICENSE); ar ZTP*Z ar Microqian2th/dsh-codex-effort-slider euskeret MIT.
 
 ---
 
