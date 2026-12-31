@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Famaranana & Famaranana ny Famaranana amin’ny DSH
+# dsh-think-speed ⁇ Fandresen-dahatra & Fanaraha-maso ny hafainganam-pandeha ho an'ny DSH
 
-Fampahalana ny fahafahana sy ny vondrona ny vondrona ny fahafahana ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny vondrona ny v
+ChatGPT-style fisainana lalina sy ny hafainganam-pandeha fanaraha-maso tafiditra mivantana ao amin'ny DeepSeek Harness modely picker. Nifanaraka tamin'ny Microqian2th / dash-codex-ezaka-slider (MIT), mitandrina ny antony manosika slider sy DOM tetezana raha manampy haingam-pandehan'ny izay tena manova fangatahana miampy Ultra vondrona fifanakalozan-kevitra.
 
 ## Endri-javatra
 
-- Fampahalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny fahalalana ny
-- Ny fahatongavana ny vondrona: Standard, Fast (ny vondrona ny vondrona + ny fahalalana ny vondrona), Super Fast (ny vondrona ny vondrona + ny vondrona ny vondrona), Ultra (ny fahalalana ny vondrona)
-- Ny vondrona v.1.10 Ultra dia nandritra ny fahatongavana: ny fahatongavana dia nandritra ny fahatongavana → ny fahatongavana dia nandritra ny fahatongavana → ny model dia nandritra ny fahatongavana; ny fahatongavana dia nandritra ny fahatongavana
-- Ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana ny fahatongavana
+- Mitovy amin'ny fomba fijerin'ny sakafo ofisialy ny fomba fijeriny. isaina ny ezaka sy ny defaultEffort; tsy misy tsindrona rehefa tsy manana antony ny modely (tsy misokatra)
+- Efatra tena haingam-pandeha ambaratonga: Standard, Fast (ny ezaka iray ambany + fitaovana fampahatsiahivana), Super Fast (ambany indrindra ezaka + fitaovana voafetra ny manoratra / web_search / web_fetch), Ultra (vondrona fifanakalozan-kevitra)
+- Hatramin'ny v1.10 Ultra dia manery ny fifanakalozan-kevitra amin'ny vondrona: Manome andraikitra ny mpitarika → mamaly miaraka ireo mpikambana → mamintina ny maodely ankehitriny; mijanona ao anaty fisainana azo ovaina ny fomba fijerin'ireo mpikambana
+- Baseline ezaka misoroka ratcheting; tanana slider drag resets hafainganam-pandeha ho Standard; tsy nahomby mpikambana dia nosoloina sy cooldown-nanaraka, amin'ny fallback ny ofisialy renirano
 
 ## Manomboka haingana
 
-Famar `dsh-think-speed` anaty amin’ny DSH plugin panel tsy `dsh plugin --profile desktop add dsh-think-speed`.
-Niy ny mampiditra ny fahatongavana an’ny maha-mparitaka ny vondrona sy ny vondrona ny vondrona; nandritra ny fahalalana ny vondrona sy ny vondrona amin’ny fahatongavana ny "More → Group Discussion".
-Ny vondrona ny fahatongavana izay mampiditra ny Bun loharan’i Windows (`~/.bun/bin/bun.exe`) ary dia nandritra ny DSH.
+Ampidiro ny `dsh-think-speed` avy amin'ny tontonana plug-in DSH na `dsh plugin --profile desktop add dsh-think-speed`.
+Sokafy ny menio misy modely afaka misaina mba hahitana ny slider sy ny laharana hafainganam-pandeha; amboary ny haben'ny Ultra / fametrahana mazava tsara eo ambanin'ny sidebar More → Fifanakalozan-kevitra amin'ny vondrona.
+Ny làlan'ny inference maimaim-poana dia mila Bun eo an-toerana amin'ny Windows (`~/.bun/bin/bun.exe`), tsy misy famerenana ny DSH.
 
 ## Fepetra takiana
 
-Ny DeepSeek Harness sy ny maha-mparitaka ny vondrona amin’ny fahatongavana ny vondrona; ny Bun loharan’i Windows dia nandritra ny maha-mparitaka ny vondrona.
+DeepSeek Harness birao sy modely manohana ny ezaka fisainana; Bun eo an-toerana tsy voatery ho an'ny mpikambana malalaka.
 
 ## Fanamarihana
 
-- Ny fahalalana ny vondrona dia tsy mampiditra ny service_tier ny OpenAI (ny fahatongavana ny DSH dia tsy mampiditra ny fahalalana); ny Super Fast dia nandritra ny vondrona, dia tsy nandritra ny vondrona amin’ny fahalalana sy ny vondrona.
-- Nampiditra tamin’ny Microqian2th/dsh-codex-effort-slider (MIT).
+- Tsy mandefa ny OpenAI service_tier (ny adaptatera DSH tsy manana saha toy izany); Super Fast dia mametra ny fitaovana, noho izany miverena any aoriana ho an'ny famakiana rakitra na baiko shell.
+- Mifanaraka amin'ny Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Fahazoan-dàlana sy trosa
 
-[MIT](../../../LICENSE); ny vondrona ny Microqian2th/dsh-codex-effort-slider dia MIT.
+[MIT](../../../LICENSE); ny Microqian2th/dsh-codex-effort-slider any ambony dia MIT.
 
 ---
 

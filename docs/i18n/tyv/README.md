@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Сылдыс болгаш дүргени-биле ажылдаары
+#  ⁇ Reasoning & Speed Controls for DSH
 
-ChatGPT-style думчуктуң тереңи болгаш ылаңгыя тезин удуртуп турар, DeepSeek Harness модельди дорт чиирже шилчиткен. Microqian2th/dsh-codex-effort-slider (MIT) адаптациязы, ооң слайдериниң база DOM bridge-тиң аргументациязын сагып, шынарлыг шиитпирлерни бээр болгаш Ultra топ дискуссияларын чедирер тизигниң деңнелдерин өстүрүп каан.
+ ⁇ ️ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
 
 ## Функциялар
 
-- Реакцияның слайдери офи-циал менюнуң reasoning.efforts count болгаш defaultEffort-тускайлаңын көргүзер; ажыратканы чок болза, модельге реакция чок (файл-опен)
-- Дүрт шын ылаңгыя дүргени: Стандарт, Шынжыр (бир күш-ажыл эвээжедир + курлавырларны сагып каан), Супер шүлүк (күжүн эң чидиг кылдыр кылыр + курлаңга бижиир/веб_чугаа/веби_кадаа бээрге тыпсыр), Ультра (групптуң чугаазы)
-- 1960 чылдан бээр, ол «Азия» солуннуң редактору болуп ажылдап келген.  Амгы үеде «Азиа» солунну Тываның күрүне университединиң филология факультеди организастаан.
-- Базовый күш-ажыл реткешти болбаазырадыр; амгы үениң слайдери ылаңгыя тезин Стандартка шилчидир; чок болганнар орнунга киирер болгаш, чамдыкта албанчы чурумче катап кире бээр
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ‬ ⁇ 🇪 ⁇ ￼ ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 👉 ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
+-  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
 
 ## Шынжыры-биле эгелей бээр
 
-`dsh-think-speed`-ни DSH plugin панелинден азы `dsh plugin --profile desktop add dsh-think-speed`-ден сунуп салыр.
-Модел менюзун ажыткаш, слайдерни болгаш дүргени-биле чартык сапты көөрге; Ultra деңзи/чадаанны Болгаш → Чогаалчылар чөвүлели деп бокталдынган панельге тургус.
-Windows NT 4.0-ге чедир, DSL (Digital Subscriber Line) деп терминни ажыглап келген.
+ ⁇ ️ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
+ ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ 
+ ⁇ ⁇ ⁇ 
 
 ## Негелделер
 
-DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane. (Тыва) «Чаңгыс демниг Россия» партияның сайтызы
+ ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
 
 ## _Чаа
 
-- Шынарлыг чорукту ылгап алырда OpenAI service_tier деп санны бээрге, ол чамдыкта ажыл чок болур (DSH адаптерниң ындыг талазы чок); Чаңгыс-даа шынарлыг болза, амгы үеде инструменттерни хажыткан. Бодангаш файлды номчуурга азы shell командаларны ап шыдавас.
-- 2013 чылдан бээр «Квант-М» (QNX) деп аттыг.
+-  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ Speed selection does not send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands. ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 
+-  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT) ⁇ 
 
 ## Лицензия
 
-[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider үнүшкүзи - MIT.
+ ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
 
 ---
 
