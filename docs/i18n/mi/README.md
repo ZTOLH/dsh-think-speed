@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — Kōrero mō te tīmata me te whakauru mā te DSH
+# dsh-think-speed ⁇ Te whakaaro me te tere Whakahaere mo DSH
 
-Kōrero mō te tīmata me te whakauru o te whakauru kia tūhono i te pātai o te DeepSeek Harness. Hāngai i Microqian2th/dsh-codex-effort-slider (MIT), kua hāngai te pātai o te tīmata me te whakapā, ā, kua hāngai te tīmata mō te whakauru me te tīmata o te whakauru.
+ChatGPT-style whakaaro hohonu me te tere whakahaere whakauru tika i roto i te DeepSeek Harness tauira tīpako. Whakahoutia i Microqian2th / dsh-codex-muri-slider (MIT), pupuri i tona whakaaro slider me DOM piriti, me te tāpiri taumata tere e tino huri tono me Ultra korerorero rōpū.
 
 ## Ngā āhuatanga
 
-- Kāore he pātai i te whakauru o te tīmata; kua hāngai i te tīmata o te whakauru, ā, kua hāngai i te tīmata o te whakauru.
-- Kua hāngai te tīmata mō te whakauru: Standard, Fast (whakauru e hāngai ana i te tīmata + whakapā ki te kōrero), Super Fast (tīmata e hāngai ana i te tīmata + whakapā ki te kōrero), Ultra (kōrero mō te tīmata)
-- I te wā o te v1.10, kua hāngai te tīmata o te whakauru: Kua whakauru i te whakauru → kua whakauru i te kōrero → kua whakauru i te tīmata; kua hāngai i te kōrero mō te whakauru.
-- Kua hāngai te tīmata o te whakauru; kua hāngai i te whakauru o te pātai, ā, kua hāngai i te kōrero mō te whakauru, ā, kua hāngai i te kōrero mō te whakauru.
+- Ko te whakaata i te whakaaro o te tahua mana.Ka tatau nga mahi me te taunoaTaupānga; kaore he werohanga ina kore e whai whakaaro te tauira (kaore e tuwhera)
+- E wha nga taumata tere tūturu: Paerewa, Tere (kotahi te kaha iti + whakamaumahara taputapu), Super Fast (te uaua iti rawa + nga taputapu e aukati ana ki te tuhi / rapu paetukutuku / rapu tukutuku), Ultra (korerorero roopu)
+- Mai i te v1.10 Ultra e whakatinana ana i te korerorero roopu: Ka tohaina e te Kaiarahi nga mahi → ka whakautu nga mema i te ritenga → ka whakauruhia te tauira o naianei; kei te whakaaro tonu nga tirohanga a nga mema
+- Ka aukati i te kaha o te raina taketake; ka whakaturia ano e te kaitautoko te tere ki te paerewa; ka whakakapihia nga mema kua kore, ka whai i te whakawera, me te hoki mai ki te awa mana
 
 ## Te Tīmata Tere
 
-Kua hāngai `dsh-think-speed` i te pātai o te plugin mō te DSH, ā, `dsh plugin --profile desktop add dsh-think-speed`.
-Kī te whakauru o te whāinga e hāngai ana ki te whakamātai, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono, i te tāwhai kia tūhono,
-He tāwhai pātua kāore i te whakauru i te Bun i te Windows (`~/.bun/bin/bun.exe`), i te whakauru i DSH.
+Tāuta `dsh-think-speed` i te rōpū tāpiritanga DSH ranei `dsh plugin --profile desktop add dsh-think-speed`.
+Whakatūwherahia he tahua tauira e taea ana te whakaaro ki te kite i te rārangi whakairi me te tere; whirihora te rahi Ultra / tika i raro i te pae taha More → Kōrerorero Rōpū.
+Ko te ara whakairi noa e hiahia ana ki te Bun rohe i runga i Windows (`~/.bun/bin/bun.exe`), me te kore e tīmata anō DSH.
 
 ## Ngā whakaritenga
 
-DeepSeek Harness desktop me te tāwhai hāngai i te tāwhai hāngai; Bun kōrero pātua e hāngai ana i te kāhui pātua.
+DeepSeek Harness papamahi me te tauira e tautoko ana i nga mahi whakaaro; Bun rohe ko te waahanga mo te ara mema koreutu.
 
 ## Ngā mōhiohio
 
-- Ka tūhono te whakauru o te whakauru i te service_tier o OpenAI (ka tūhono te whakauru i te DSH adapter); Super Fast ka tūhono te whakauru, i te tāwhai kia whakauru i te whakauru i te tāwhai, i te tāwhai kia whakauru i te whakauru i te tāwhai.
-- Whakauru i Microqian2th/dsh-codex-effort-slider (MIT).
+- Kaore te kowhiringa tere e tuku i te ratonga_tier OpenAI (kaore he mara penei i te kaitahuri DSH); Super Fast e aukati ana i nga taputapu, no reira ka hoki ki nga korero kōnae, ki nga whakahau o te kōpae ranei.
+- I whakaritea i te Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Raihana & Ngā Kaupapa
 
-[MIT](../../../LICENSE); tāwhai Microqian2th/dsh-codex-effort-slider i te MIT.
+[MIT](../../../LICENSE); te Microqian2th / dsh-codex-matau-matau i runga ake i te awa ko MIT.
 
 ---
 

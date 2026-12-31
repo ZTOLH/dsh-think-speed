@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed — DSH އުރިއު އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އުރި އ
+# dsh-think-speed — DSH އަށްޓަކައި ހީކުރުމާއި، ބާރުކަން ކޮންޓްރޯލްކުރުން
 
-އުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއ
+ChatGPT-style ވިސްނުމުގެ ފުންމިނާއި ސްޕީޑް ކޮންޓްރޯލްތައް DeepSeek Harness ނަމޫނާ ހޮވާގައި ސީދާ ވަޅުލާފައެވެ. Microqian2th/dsh-codex-effort-slider (MIT) އިން ބަދަލުކޮށް، އޭގެ ތަހުލީލުކުރުމުގެ ސްލައިޑަރު އަދި DOM ބުރިޖު ބަހައްޓައިދޭއިރު އެއަށް އެދުންތައް ހަމަހަމަކަމާއެކު ބަދަލުކުރާ ސްޕަގުރޫޕް ވާހަކަދައްކައިގެނެސްދިނުމުގެ ބާރުމިންވަރު އިތުރުކުރެއެވެ.
 
 ## ސިފަތައް
 
-- Raaeemaa slider iha dhaanu dhaanu dhaanu kalaanu dhaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kalaanu kala
-- 4 kala mudda kala: Standard, Fast (kala kala kala kala + tool kala), Super Fast (kala kala kala kala + toola kala kala kala), Ultra (kala kala kala kala)
-- Civi 1.10 Ultra iku 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3a 3
-- Bāsline āmānī āmānī kārī; kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī k
+- ރުޖޫޢަކުރުމުގެ ސްލައިޑަރ އިން ރަސްމީ މެނުއުގެ reasoning.efforts އަދި defaultEffort ގެ އަދަދު ފާޅުކުރެއެވެ; ރެސިޔޮނިން ނުހުންނަނަމަ މިނެކިރެއް ނުވެއެވެ (ފަށުން-ފެއިލްވުން)
+- ހަތް ސްޕީޑް ދަރަޖަ: ސްޓޭންޑަރޑް، އަވަސް (އެއް މަސައްކަތް ކުޑަ + މިސާލު ހަނދާންކޮށްދިނުމު)، ސުޕަ އަވަސް( އެންމެ ކުޑަ މަސައްކަތާއި ލިޔުމަށް/ވެބް_ސަލްޗް/ވެބު_ފެޓްޗަށް ހުރަސްއަޅާ މިސާލެއް)، އައުޓްރަލް (ގުރޫޕް ވާހަކަ)
+- v1.10 އިން ފެށިގެން ގުރޫޕްގެ މަޝްވަރާތައް އަލުން ހިންގަނީ: ލީޑް ދައުރު ކަނޑައަޅައެވެ → މެންބަރުން އެއްފަހަރާ ޖަވާބުދެއެވެ → މިހާރުގެ ނަމޫނާ އެކުލަވާލެއެވެ; މެންބަރުންގެ ވިސްނުންތައް ކޮމްޕްލެކްސް ރިޒަލްޓްގައި ދެމިހުރެ އެވެ
+- ބެސިލްލައިން މަސައްކަތްތައް ރޭޗޭޓިންގ ހުއްޓުވައެވެ. އަމިއްލަޔަށް ސްލޭޑަރު ދަމައިގަތުމުން ސްޕީޑްގެ މިންވަރު އާއްމު ހާލަތަށް އަނބުރާ ގެންދެއެވެ. ނާކާމިޔާބުވި މެންބަރުން ބަދަލުކޮށް އަދި މަޑުޖައްސާލާފައިވާއިރު، ރަސްމީ ސްޓީމްއަށް އެނބުރި އައުމަށްޓަކައި
 
 ## އަވަސް ފެށުން
 
-`dsh-think-speed` DSH plugin panel igo `dsh plugin --profile desktop add dsh-think-speed` kārī.
-Raa’iyo kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī kārī k
-އުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއުއ
+DSH ޕްލެގްއިން ޕެނަލް ނުވަތަ `dsh plugin --profile desktop add dsh-think-speed` އިން `dsh-think-speed` ހަރުކުރާށެވެ.
+ސްލައިޑަރު އަދި ބާރުމިނުގެ ސަފުތައް ފެނުމައްޓަކައި، ވިސްނުމަށް ކުޅަދާނަ މަންޒަރުގެ މެނޫއެއް ހުޅުވާށެވެ; އިތުރު → ގުރޫޕް ވާހަކަދައްކާ ބައިގެ ދަށުން އެންމެބޮޑު/އިތުރަށް ސާފު މިންވަރު ކޮންފިއުޒްކުރާށެވެ.
+DSH އަލުން ފަށައިނުލާ، ވައިންޑޯސް (`~/.bun/bin/bun.exe`) ގައި ހުންނަ ލޯކަލް ބުން ބޭނުންވެއެވެ.
 
 ## ބޭނުންތެރިކަން
 
-DeepSeek Harness desktop aanu އުރިއު މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އުރި މުރި އު
+DeepSeek Harness ޑިސްކްޓޮޕް އަދި ހީކުރުމުގައި އެހީތެރިވުމަށް ބޭނުންކުރާ ނަމޫނާއެއް؛ މިނިވަން މެމްބަރުން ގެންގުޅޭ މަގަކަށް ދޫކުރެވޭ ބީނު
 
 ## ލިއުންތައް
 
-- Speed selection kān kān OpenAI service_tier (DSH adapter kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān kān k
-- އުންނަ އުންނަ Microqian2th/dsh-codex-effort-slider (MIT) އުންނަ.
+- ސްޕީޑް ޗެކުކުރުމުން OpenAI service_tier ފޮނުވާކަށް ނުވެއެވެ. (DSH އެޑަޕްޓަރުގައި އެފަދަ ބިމެއް ނެތެވެ); ސުޕަފްލައިޓްގެ ސަބަބުން ބޭނުންކުރެވޭ ވަސީލަތްތައް މަނާކުރެއެވެ. ފަހެ، ފައިލްކިޔެވުން ނުވަތަ ޝެލް އަމުރުތަކަށް އަނބުރާ ބަދަލުކުރާށެވެ.
+- މިކްރޯކިއަން2ވަނަ/ޑީއެސްއެޗް-ކޮޑެކްސް-ފެއަރ-ސްލައިޑަރު (އެމްއައިޓީ) އިން ބަދަލުކުރިއެވެ.
 
 ## ހުއްދައާއި، ޘަވާބު
 
-[MIT](../../../LICENSE); udu އުންގެ Microqian2th/dsh-codex-effort-slider i MIT.
+[MIT](../../../LICENSE); މަތީގެ Microqian2th/dsh-codex-effort-slider އަކީ MIT އެވެ.
 
 ---
 
