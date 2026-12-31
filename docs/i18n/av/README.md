@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — DSH-ялъул хIалтIи ва цIикIкIунлъи
 
- ⁇ ️ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
+ChatGPT- алъ хIалтIизе бугеб гIумруялъул ва цIикIкIараб кIваралъул контролал, чIван руго DeepSeek Harness моделазул сайгъатчиялда. ТIаде жубана Microqian2th/ dsh- codex- effort- slider (MIT) - алдаса, захIматаб тIагIамалъул слайдерги DOM Bridge-ги чIвазарун, цIакъго хисулел талабабигун ультрагруппияб гара-чIвари гьабизе рес кьолеб цIикълъи босулеб даражаги гъорлъе бачун.
 
 ## ФункцIиял
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ‬ ⁇ 🇪 ⁇ ￼ ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 👉 ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+- Реакцияялъул гIуцIи-гIусманалъул релълъанхъухъаналъ ресияб менюялда reasoning.efforts count ва defaultEffort; инъекцион гьечIо моделалда реакция гьечIого (файл-опен)
+- 4 реалияб хутIи: Стандарт, ЦIикIкIун (цо хIалтIи цIик1к1уна + алатазул риччарал), Супер ЧIик'кIон (хIалуцараб х1алт1и + алатазда бичизе/веб_хьей гьабизе/веби_гьечIезабизе рес гьеч1о), Ультра (группалъул к1алъай)
+- v1. 10- гIан нахъе Ultra- алъ гуржиязул данделъи хIалтIизабулеб буго: Лидерал ролял кьезе ккола → членазда жаваб кьей параллельно → кIвар бугеб модель синтез гьабизе; членазул ракIарабазулъ чIезе бегьулареб рагIаби
+- Базияб хIаракатчилъи риччазе рес кьола; ручкаялъ сверилеб гIоркьоса тIаде босизе кколев стандарталде; чIваялъулъ унтун рукIарал членал заменяются ва cooldown-tracked, fallback to the official stream
 
 ## ЦIикIкIун байбихьи
 
- ⁇ ️ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
- ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ 
- ⁇ ⁇ ⁇ 
+Установите `dsh-think-speed` с панели DSH-плагина или из `dsh plugin --profile desktop add dsh-think-speed`.
+КIвечIого гIуцIизе рес бугеб моделалъул меню рагьун, цIикIкIараб ва тезгаяб хIалтIи кквеялъе; Ultra size/precision бахчабазул панелалда Бищунго → Группаялъул суал.
+ГIемераб гIарацги биччачIого, Windows 95-алда (Windows NT) ва Windows ME-ялда (Windows 2000), DSH-да репроцессорал рук1уна.
 
 ## Требования
 
- ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
+DeepSeek Harness desktop ва модель, гIуцIараб релълъарал хIалтIаби; локалияб Bun опционал буго чIобого членазул рохьилалъе.
 
 ## Нужные заметки
 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ Speed selection does not send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands. ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 
--  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT) ⁇ 
+- ХучIилъи чIезабизе ккола OpenAI service_tier (DSH адаптералда гьеб бакI гьечIо); Супер хутIилъиялъ алатал цIикIкIине рес кьола, гьединлъидал файлазул хъвазе ва оболочкаялъул командабаздаса нахъе ине бегьула.
+- Адаптировано из Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Лицензиял ва сертификациял
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider яги MIT.
 
 ---
 

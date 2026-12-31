@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-#  ⁇ Reasoning & Speed Controls for DSH
+# dsh-think-speed — ДШ-м и Iуэху зехьэкIэ & купщIафIэхэр
 
- ⁇ ️ ChatGPT-style thinking depth and speed controls embedded directly in the DeepSeek Harness model picker. Adapted from Microqian2th/dsh-codex-effort-slider (MIT), keeping its reasoning slider and DOM bridge while adding speed levels that really change requests plus Ultra group discussion.
+Iэмалхэр
 
 ## Iэмалхэр
 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ‬ ⁇ 🇪 ⁇ ￼ ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ 🏼 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 🔥 ⁇ 🇪 ⁇ ✨ ⁇ 🇪 ⁇ 👉 ⁇ 🇪 ⁇ 🌸 ⁇ 🇪 ⁇ 💙 ⁇ 🇪 ⁇ 💚 ⁇ 🇪 ⁇ 
--  ⁇ ️ ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ 🔥 ⁇ 🇪 ⁇ ⁇ 🇪 ⁇ 💪 ⁇ 🇪 ⁇ 
+- Iэмал иIэ слайдерыр еплъщ мэнуым и официальнэ reasoning.efforts count-м икIи defaultEffort; зы инъекцион дамыгъэ щыIэкъым, моделир иIэщIэкIа нэужь (fail-open)
+- Нэхъыбэм и 4: Стандарт, Фэ (нэIущIэ нэхъ мащIэу + Iэмалхэм я къэумыгъэщIэрэщIэныгъэ), Супер фэфI (фIыщIэ нэхъыбэ дыдэ + Iэмэпсымэхэр щызыхъумэхэр/ web_ search/ web _ fetch), Ультра (гупщхьэ дискуссиер)
+- v1.10-м щыщIэдзауэ Ultra хуит ищIащ зэгухьэныгъэм и дискуссиер: IэщIагъэлIыр ролхэр къыхуагъэув → хэтхэм я псалъэр параллельно → иджырей модель синтез; хэтым и къэхутэныгъэхэмрэ щыIэ мэхъур купщIафIэу зыхищIэн хуейуэ
+- Базэл линэм и ужькIэ, IэщэкIэ щIыIу зытралъхьэр пэжщ; Iэмал имыIэу шхыныгъуэхэр щызыхуэкIуэжыр нэхъ мащIэращ стандартым. Зэхуэсхэм я дежкIи я фIыщIэхэр къагъэсэбэпурэ, я купщIафIэхэм я лъэныкъуэмкIи
 
 ## ПIалъэ кIэщIым и щыхьэт
 
- ⁇ ️ Install `dsh-think-speed` from the DSH plugin panel or `dsh plugin --profile desktop add dsh-think-speed`.
- ⁇ ️ ⁇ ️ ⁇ 🏼 ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 🇪 ⁇ 🇪 ⁇ ️ ⁇ ✨ ⁇ ️ ⁇ 🔥 ⁇ ️ ⁇ 💪 ⁇ ️ ⁇ 
- ⁇ ⁇ ⁇ 
+Файлхэр
+ЩIытелъхьэ-фIэщыгъэцIэ ныкъуэм и менюр къызэщIигъэувэж, IуэрыIуатэрэ телъыджэхэмрэ къэдгъэлъэгъуэн папщIэ; къызэрагъэпэщ Ultra size/precision sidebar More → Group Discussion.
+IэщIагъэлIым и лэжьэкIэм я фIыгъэкIэ, Windows-м (Windows NT) щыхьэт техъуэ программэр щагъэхьэзыращ.
 
 ## Iэмалхэр
 
- ⁇ DeepSeek Harness desktop and a model supporting reasoning efforts; local Bun optional for free member lane.
+DeepSeek IэщIагъэлIым и дэсктопыр икIи зы хьэпшып, ар къызэщIэгъэкъуэну; щIыпIэ-нэхъыбэм щыIэ Iуащхьэхэм я фIэкIа.
 
 ## НэхъыщIэ
 
--  ⁇ ️ ⁇ ️ ⁇ ⁇ ️ ⁇ Speed selection does not send OpenAI service_tier (the DSH adapter has no such field); Super Fast restricts tools, so switch back for file reads or shell commands. ⁇ ️ ⁇ 🏻 ⁇ ️ ⁇ 
--  ⁇ Adapted from Microqian2th/dsh-codex-effort-slider (MIT) ⁇ 
+- IэщIагъэлIыр здынэсыжар зыхищIэнукъым OpenAI service_tier (DSH адаптэрым иIэкъым а полер); Супер Фаст-ыр инструментхэр щахъумэ, ауэ фIы дыдэу къэумыгъэувэж файлхэм я щыхьэтхэм е shell командэхэм.
+- ТекIуэныгъэщ Microqian2th/dsh-codex-effort-slider (MIT) -м и.
 
 ## Лицензэ & Iуэхутхьэбзэхэр
 
- ⁇ LICENSE); upstream Microqian2th/dsh-codex-effort-slider is MIT.
+[MIT](../../../LICENSE); 2-нэ/dsh-codex-effort-slider-ыр MIT-щ.
 
 ---
 
