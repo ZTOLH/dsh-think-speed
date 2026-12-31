@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Koyeba makambo mpe kokɛngɛla vitɛsi ya DSH
+# dsh-think-speed ⁇ Reasoning & Speed Controls mpo na DSH
 
-Ba contrôles ya bozindo mpe ya vitesse ya kokanisa na lolenge ya ChatGPT oyo ezali kotyama polele kati na mobongoli ya ba modèles ya DeepSeek Harness. Ekokanisami na Microqian2th/dsh-codex-effort-slider (MIT), kobomba motambo ya kokanisa mpe DOM bridge wana ezali kobakisa ba niveaux de vitesse oyo ebongolaka mpenza masɛngi plus discussion ya groupe Ultra.
+Na lolenge ya ChatGPT, bozindo mpe vitesi ya kokanisa ekangami na DeepSeek Harness model picker. Ekangami na Microqian2th/dsh-codex-effort-slider (MIT), kobatelaka motango na yango mpe DOM bridge wana ezali kobakisa vitesi oyo ekoki kobongola bosengi na lisanga na masolo ya etuluku Ultra.
 
 ## Bizaleli
 
-- Na esika ya kokoma, okomona ndenge oyo menu ya Leta ezali kokanisa.Mikakatano ezali mingi mpe ezali na mindɔndɔ te; soki modɛlɛ yango ezali na makanisi te, osengeli kotya yango te (ezali polele te)
-- Makambo minei ya sikisiki: Standard, Fast (mosala moko oyo eleki makasi + ba rappelisi ya bisaleli), Super Fast (mosali moke koleka + biloko mosusu oyo ekoki kokoma/búsá-web/bango) mpe Ultra (lisolo na kati ya etuluku)
-- Lokola v1.10 Ultra ezali kotinda na makasi masolo ya bato: Mokambi apesaka mikumba → bandimi bazongisaka na nzela → bazalani bazali kopesa biyano; makanisi ya bato yango ezalaka kaka na makanisi oyo ekoki kobongwana
-- Mosala ya ebandeli epekisaka kobakisa; motambo ya kobeta na nzela ya mansion ezali kozongisa vitɛsi na yango na standard; basangani oyo bazangi makoki ya kosala mosala bazali kozwa esika na bango mpe bazali kolanda ndenge oyo babandi kokita, mpe bazali kozonga lisusu na molɔngɔ ya bato
+- Esika ya kofungola ekokani na oyo ya menu.efforts count and defaultEffort; no injection when the model lacks reasoning (fail-open)
+- Ba niveaux minei ya vitesse: Standard, Fast (effort moko moke + ba rappels ya outil), Super Fast (efforts ya muke + ba outils oyo ezali kaka mpo na kokoma/web_search/web_fetch), Ultra (discussion en groupe)
+- Uta v1.10 Ultra ekotisa bosololi na etuluku: Mokambi apesaka mikumba → basangani bayanolaka nzela moko → modèle ya sika esangisaka; makanisi ya basangani etikala na likanisi oyo ekoki kobaluka
+- Motango ya ebandeli epekisaka kobaluka; motango ya kokita na yango ezongisaka vitesi na Standard; biteni oyo bizali kosala malamu te ekatamaka esika mosusu mpe elandaka nzela ya kokita, na kozonga nsima na molɔngɔ́ ya bosolo
 
 ## Kobanda mbangu
 
-Tombolá `dsh-think-speed` na panɛti ya plugin DSH to `dsh plugin --profile desktop add dsh-think-speed`.
-Fungolá menu ya modèle oyo ekoki kopesa makanisi mpo na komona motambo ya slider mpe vitesse; tyá langi ya monene/ ya sikisiki na nse ya barra ya pembeni More → Group Discussion.
-nzela ya liboma esengeli kozala na Bun local na Windows (`~/.bun/bin/bun.exe`), kozanga kozongisa DSH.
+Kotia `dsh-think-speed` na panneau ya plugin ya DSH to `dsh plugin --profile desktop add dsh-think-speed`.
+Fungola menu ya modele oyo ezali na makoki ya kokanisa mpo omona molongo ya kobaluka mpe ya vitesi; bongisá Ultra size/precision na nse ya barre latérale More → Group Discussion.
+Nzela ya bososoli ya ofele esengi Bun na Windows (`~/.bun/bin/bun.exe`), kozanga kozongisa DSH.
 
 ## Masɛngami
 
-DeepSeek Harness desktop mpe modèle oyo ezali kopesa lisungi na makanisi; local Bun optional mpo na nzela ya basangani ya ofele.
+DeepSeek Harness desktop mpe modele ya kosunga misala ya kokanisa; local Bun optional mpo na ba membres ya ofele.
 
 ## Ba notes
 
-- Pona kopona vitesse, ememi service_tier ya OpenAI te (adapter DSH ezali na domaine yango te); Super Fast epekisi ba outils, bongo kozonga nsima mpo na kotánga ba fichiers to commandes shell.
-- Euti na Microqian2th/dsh codex-effort-slider (MIT).
+- Koponama ya lombangu etindaka te service_tier ya OpenAI (adapteur DSH ezali na esika wana te); Super Fast ekangi bisaleli, yango wana zongá nsima mpo na botangi ba fichier to mitindo ya shell.
+- Euti na Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Licence & Credits
 
-[MIT](../../../LICENSE); na likoló ya microqian2th/dsh-codex-effort-slider ezali MIT.
+[MIT](../../../LICENSE); Microqian2th/dsh-codex-effort-slider ya liboso ezali MIT.
 
 ---
 

@@ -1,34 +1,34 @@
 [简体中文](../../../README.md) · [English](../en/README.md) · [한국어](../ko/README.md) · [日本語](../ja/README.md) · [Русский](../ru/README.md) · [Español](../es/README.md) · [Français](../fr/README.md) · [Deutsch](../de/README.md) · [Português](../pt/README.md) · [Italiano](../it/README.md) · [全部 149 种语言 →](../LANGUAGES.md)
 
-# dsh-think-speed ⁇ Imvo n'imikorere y'ubuhinga bwo kugenzura umuvuduko
+# dsh-think-speed ⁇ Reasoning & Speed Controls for DSH
 
-Ku buryo bwo kwiyumvira, ubuhinga bwa ChatGPT bufasha gucungera uburebure n'ubwihuta bw'ibintu biboneka mu gikoresho co gutora imashini ca DeepSeek Harness.
+Uburyo bwo kuganira mu buryo bwa ChatGPT hamwe n'uburyo bwo kugenzura umuvuduko bwinjijwe mu buryo butaziguye muri DeepSeek Harness model picker. Bivuye kuri Microqian2th/dsh-codex-effort-slider (MIT), igumana uruzitiro rwayo rw'ivyiyumviro na DOM bridge ariko yongerako urwego rw'umuvuduko ruhindura vy'ukuri ibisabwa hamwe n'ibiganiro vyo mu mugwi wa Ultra.
 
 ## Ibimenyetso
 
-- Umutekano wo gutora ivyiyumviro urerekana ukuntu imenyu yemewe itwara ivyiyumviro.Ibigeragezo biraharurwa kandi nivyo vy'uruhendo; nta muco ufatirwa igihe ico kimenyekanisha kitari gitegekanijwe (kutagira aho kija)
-- Ibipimo bine vy'umwanya: Standard, Fast (ugukoresha inguvu imwe hasi+ibikoresho bikwibutsa), Super Fast (ugukora inguvu nkeyi+ibikoreshwa mu kwandika/guharura imbuga/kurondera imbuga/gukurikirana imbuga) Ultra (ibiganiro vyo mu mugwi)
-- Kuva muri v1.10 Ultra iratuma ibiganiro vyo mu mugwi birushiriza gukomera: Umukuru araha uruhara → abanywanyi bitaba mu buryo buhuye → imyimenyerezo y'ubu; ivyiyumviro vy'abanyamuryango biguma mu mvugo ihungabana
-- Ingene intambwe y'intango ituma haba ukutumvikana; igipimo c'urumogi rw'igikorwa co guhagarika gitegerezwa gusubira ku rugero; abagize intambwe batagishoboye barahindurwa, bagaca bagakurikirana ko ibintu bitanguye guhinduka, maze bakagaruka mu ntumbero y'ubutegetsi
+- Imvugo y'ikibanza yerekana imvugo y'igikorwa. utwigoro tuharura kandi tworosheGukoresha; nta kwinjiza igihe igishushanyo kitagira imvugo (gufyonda-gufungura)
+- Ibice bine vy'umuvuduko nyakuri: Standard, Fast (umwete umwe hasi + ivyibutsa vy'igikoresho), Super Fast (umwitwarariko muke + ibikoresho bibujijwe kwandika/web_search/web_fetch), Ultra (ibiganiro mu mugwi)
+- Kuva kuri v1.10 Ultra iharanira ko haba ibiganiro mu mugwi: Umukuru w'umugwi aratanga amabanga → abagize umugwi barishura mu buryo bumwe → ingero z'ubu zirunganirana; ivyiyumviro vy'abanywanyi biguma mu buryo bw'ivyiyumviro
+- Intambamyi yo hasi ibuza gusama; umuduga w'umwobo usubira kugabanya umuvuduko ugashika kuri Standard; ibihimba vyabuze bisubirizwa kandi bigakurikiranwa n'uguhwamuka, bivanye no gusubira mu muriro wemewe
 
 ## Gutangura ningoga
 
-Niwishire `dsh-think-speed` mu ruhome rw'ibikoresho vyo kwinjiza DSH canke `dsh plugin --profile desktop add dsh-think-speed`.
-Niwugurure imenyu y'akarorero ishoboye gutangura kuzirikana kugira ubone urukurikirane rw'ibikoresho vyo kworosha n'ubwiyongere bw'umwanya; niwitegurire urugero/ubuhinga bwa Ultra munsi y'uruhande rw'uruhande rwa More → Group Discussion.
-Inzira y'uguhitamwo ku buntu ikeneye Bun yo mu karere kuri Windows (`~/.bun/bin/bun.exe`), itari bwahagarike DSH.
+Nushireho `dsh-think-speed` uva mu gisata c'inyongera ca DSH canke `dsh plugin --profile desktop add dsh-think-speed`.
+Fungura imbonerahamwe y'ibikoresho bifise ubushobozi bwo kwiyumvira kugira ngo ubone urutonde rw'ibikurikira n'umurongo w'ivyihuta; hindura urugero/uburebure bwa Ultra munsi y'akajambo k'inyuma More → Ikiganiro c'umugwi.
+Umuhanda w'ubuntu ukeneye Bun yo mu karere kuri Windows (`~/.bun/bin/bun.exe`), ata gutangura DSH.
 
 ## Ibisabwa
 
-DeepSeek Harness desktop n'umuduga ushigikira utwigoro two kwiyumvira; Bun yo mu karere ni ihitamwo ku bw'umuntu afise umwidegemvyo wo kuja muri uwo mugwi.
+Ikoranabuhanga rya DeepSeek Harness hamwe n'igicapo gifasha mu kwiyumvira neza; ikoranabuhanga rya Bun ryo mu karere ntirishobora gukoreshwa ku banywanyi.
 
 ## Amanota
 
-- Guhitamwo umuvuduko ntibituma OpenAI service_tier (adapter ya DSH nta kibanza gifise); Super Fast iragabanya ibikoresho, rero hagaruka kugira ngo usome dosiye canke utange amabwirizwa y'igisenge.
-- Yashingiye kuri Microqian2th/dsh-codex-effort-slider (MIT).
+- Guhitamwo umuvuduko ntibirungika OpenAI service_tier (adapter ya DSH nta murima nk'uwo ifise); Super Fast irabuza ibikoresho, rero hindukira inyuma kugirango usome dosiye canke amabwirizwa y'igihimba.
+- Vyakuwe muri Microqian2th/dsh-codex-effort-slider (MIT).
 
 ## Urutonde rw'ibitabu vy'umutsindo
 
-[MIT](../../../LICENSE); imbere y'amazi Microqian2th/dsh-codex-effort-slider ni MIT.
+[MIT](../../../LICENSE); imbere ya Microqian2th/dsh-codex-effort-slider ni MIT.
 
 ---
 
